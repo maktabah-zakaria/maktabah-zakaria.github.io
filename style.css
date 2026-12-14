@@ -2195,6 +2195,7 @@ h1, h2, h3, h4,
 .book-card .thumb__img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
 }
@@ -2676,7 +2677,7 @@ h1, h2, h3, h4,
 /* صفحة المعاينة المجانية */
 .free-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin-top: 1.2rem; }
 .free-card { display: flex; flex-direction: column; border: 1px solid var(--rule-soft); border-radius: 12px; overflow: hidden; background: var(--panel); text-decoration: none; }
-.free-card__img { aspect-ratio: 3 / 4; width: 100%; object-fit: cover; object-position: center top; display: block; }
+.free-card__img { aspect-ratio: 3 / 4; width: 100%; height: auto; object-fit: cover; object-position: center top; display: block; }
 .free-card__body { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px 12px; }
 .free-card__title { font-weight: 700; font-size: 0.95rem; color: var(--ink); line-height: 1.4; }
 .free-card__author { font-size: 0.84rem; color: var(--ink-2); }
