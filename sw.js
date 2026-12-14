@@ -1,9 +1,9 @@
 /* ملف الخدمة: يخلي المتجر يفتح بلا إنترنت، ويقبل التثبيت على الهاتف.
-   النسخة الحالية: v11 — الصفحات والملفات تُجلب من الشبكة أولاً (network-first)،
+   النسخة الحالية: v12 — الصفحات والملفات تُجلب من الشبكة أولاً (network-first)،
    والصور وحدها تُخدَم من الكاش أولاً (cache-first) حيت ما كتتبدلش.
-   إلا بدلت شي حاجة فالموقع، بدل رقم النسخة هنا (v11 → v12). */
+   إلا بدلت شي حاجة فالموقع، بدل رقم النسخة هنا (v12 → v13). */
 
-const CACHE_NAME = "zk-bookshop-v11";
+const CACHE_NAME = "zk-bookshop-v12";
 
 const PRECACHE = [
   "./",
@@ -56,6 +56,12 @@ self.addEventListener("fetch", function (event) {
   }
 
   const url = new URL(event.request.url);
+
+  // ملفات التحقق (Google Search Console وغيرها): دايماً من الشبكة، بلا كاش وبلا fallback
+  if (/google[0-9a-f]+\.html$/.test(url.pathname)) {
+    event.respondWith(fetch(event.request));
+    return;
+  }
 
   // الصور: الكاش أولاً، ومن بعد الشبكة
   if (isImage(event.request, url)) {
