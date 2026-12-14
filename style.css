@@ -1678,6 +1678,26 @@ a.brand {
   color: var(--ink-45);
 }
 
+.book-card__note {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--rubric);
+}
+
+.tag--note {
+  border-color: rgba(155, 44, 44, 0.4);
+  background: rgba(155, 44, 44, 0.07);
+  color: var(--rubric);
+}
+
+.section-note__sample {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--ink-45);
+}
+
 .latest-card__row {
   display: flex;
   align-items: center;
