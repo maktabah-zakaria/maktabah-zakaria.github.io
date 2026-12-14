@@ -2687,7 +2687,7 @@ h1, h2, h3, h4,
 
 /* ---------- البحث ---------- */
 .topsearch { margin-inline-start: auto; }
-.topsearch__input { width: 190px; padding: 6px 10px; border: 1px solid var(--rule-soft); border-radius: 8px; background: var(--panel); color: var(--ink); font-family: var(--font-body); font-size: 12.5px; }
+.topsearch__input { width: 170px; padding: 6px 10px; border: 1px solid var(--rule-soft); border-radius: 8px; background: var(--panel); color: var(--ink); font-family: var(--font-body); font-size: 12.5px; }
 .searchform { margin: 1.1rem 0 0.6rem; }
 .searchform__label { display: block; font-size: 0.9rem; color: var(--ink-2); margin-bottom: 6px; }
 .searchform__row { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -2703,5 +2703,14 @@ h1, h2, h3, h4,
 @media (max-width: 430px) {
   .mainnav { gap: 0 2px; }
   .mainnav__item { font-size: 11.5px; padding: 7px 4px 8px; letter-spacing: 0; }
-  .topsearch__input { width: 130px; font-size: 12px; }
+  .topsearch__input { width: 108px; font-size: 12px; }
 }
+
+/* ---------- فلاتر الفهرس ---------- */
+.filters { margin: 1rem 0 0.4rem; display: grid; gap: 10px; }
+.filters__row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.filters__label { font-size: 0.82rem; color: var(--ink-2); font-weight: 700; min-width: 62px; }
+.chip-link { display: inline-flex; align-items: center; gap: 5px; padding: 5px 9px; border: 1px solid var(--rule-soft); border-radius: 999px; background: var(--panel); color: var(--ink-2); font-size: 12px; text-decoration: none; }
+.chip-link span { color: var(--gold); font-size: 11px; }
+.chip-link.is-on { border-color: var(--gold); color: var(--ink); font-weight: 700; }
+.filters__status { font-size: 0.86rem; color: var(--ink-2); margin: 2px 0 0.4rem; }
