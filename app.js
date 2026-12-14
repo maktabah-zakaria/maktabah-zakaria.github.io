@@ -1389,7 +1389,7 @@ function coverHtml(book, extraClass) {
 
 function shopCardHtml(book) {
   return (
-    '<button class="book-card" type="button" data-book="' + esc(book.id) + '">' +
+    '<a class="book-card" href="./kitab/' + esc(book.id) + '.html" data-book="' + esc(book.id) + '">' +
     '<span class="tag tag--sale">للبيع</span>' +
     (book.thumb
       ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + (book.credit ? " · " + esc(book.credit) : "") + "</span></span>"
@@ -1403,8 +1403,9 @@ function shopCardHtml(book) {
     "</span>" +
     '<span class="book-card__source">' + esc(book.libName) + "</span>" +
     (book.note ? '<span class="book-card__note">' + esc(book.note) + "</span>" : "") +
+    '<span class="book-card__more">صفحة الكتاب ›</span>' +
     "</span>" +
-    "</button>"
+    "</a>"
   );
 }
 
@@ -1484,7 +1485,7 @@ function renderLibrary() {
         '<div class="idx__body">' +
         '<div class="idx__line">' +
         '<span class="idx__num">' + (index + 1) + "</span>" +
-        '<h3 class="idx__title">' + esc(book.title) + "</h3>" +
+        '<h3 class="idx__title"><a class="idx__link" href="./kitab/' + esc(book.id) + '.html" data-book="' + esc(book.id) + '">' + esc(book.title) + "</a></h3>" +
         '<span class="tag tag--free">مجاني</span>' +
         "</div>" +
         '<p class="idx__author">' + esc(book.author) + "</p>" +
@@ -1920,6 +1921,9 @@ document.addEventListener("click", function (event) {
   }
 
   if (target.dataset.book) {
+    if (target.tagName === "A" && target.getAttribute("href")) {
+      event.preventDefault();
+    }
     state.currentId = target.dataset.book;
     showView("book");
     return;

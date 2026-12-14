@@ -546,6 +546,22 @@ a:focus-visible {
   border: 1px solid var(--ink);
 }
 
+/* الروابط المستعملة كأزرار (صفحات الكتاب الثابتة) */
+a.button--primary,
+a.button--primary:visited {
+  color: #f6efe1;
+}
+
+a.button--ghost,
+a.button--ghost:visited {
+  color: var(--ink);
+}
+
+a.button--send,
+a.button--send:visited {
+  color: #241f16;
+}
+
 .button--primary:hover {
   background: #2c261d;
 }
@@ -1759,6 +1775,22 @@ a.brand {
   margin: 0 auto;
 }
 
+.book-card__more {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--gold);
+}
+
+.idx__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.idx__link:hover {
+  text-decoration: underline;
+}
+
 .book-card__note {
   display: block;
   margin-top: 6px;
@@ -1854,6 +1886,21 @@ a.brand {
   text-decoration: underline;
   text-decoration-color: var(--gold);
   text-underline-offset: 3px;
+}
+
+/* داخل صفحات الكتاب: الأزرار تبقى أزراراً، ماشي روابط مسطّرة */
+.page a.button {
+  text-decoration: none;
+}
+
+.page a.button--primary,
+.page a.button--primary:visited {
+  color: #f6efe1;
+}
+
+.page a.button--ghost,
+.page a.button--ghost:visited {
+  color: var(--ink);
 }
 
 /* ---------- اتصل بنا ---------- */
