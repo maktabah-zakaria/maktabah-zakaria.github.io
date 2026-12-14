@@ -2392,14 +2392,14 @@ const TOPIC_MAP = {
   "tabaqat-al-shuara": "أدب",
   "akhbar-al-nisa": "أدب",
   "al-tali-al-said": "تاريخ وتراجم",
-  "al-fihrist": "ببليوغرافيا",
+  "al-fihrist": "فهارس",
   "nukat-al-ziraf": "مواعظ",
   "nihayat-al-asila": "فروسية",
   "qanun-ibn-sina-2": "طب",
   "qusta-al-balgham": "طب",
   "majmu-riyadi": "رياضيات",
   "majmu-khafaji": "أدب",
-  "namadhij-khatt-mir-ali": "دعاء وخط",
+  "namadhij-khatt-mir-ali": "دعاء",
   "mushaf-maghribi-andalusi": "مصاحف",
   "mushaf-muzakhraf": "مصاحف",
   "mushaf-kufi-3": "مصاحف",
@@ -2909,7 +2909,7 @@ function renderHome() {
   const grid = document.getElementById("latest-grid");
   if (!grid) return;
   // مختارات: نسختان للبيع ونسخة مجانية، من مكتبات مختلفة
-  const picks = ["jami-tirmidhi", "itqan-suyuti", "muwatta-malik"]
+  const picks = ["jami-tirmidhi", "itqan-suyuti", "al-shifa-iyad"]
     .map(findBook)
     .filter(Boolean);
   grid.innerHTML = picks
@@ -2922,6 +2922,7 @@ function renderHome() {
         : '<span class="latest-card__free">مجاني · تحميل من المكتبة</span>';
       return (
         '<button class="latest-card" type="button" data-book="' + esc(book.id) + '">' +
+        (book.thumb ? '<span class="latest-card__img"><img src="./' + esc(book.thumb) + '" alt="' + esc(book.title) + '" width="160" height="213" loading="lazy" /></span>' : '') +
         '<span class="latest-card__title">' + esc(book.title) + "</span>" +
         '<span class="latest-card__author">' + esc(book.authorName) + "</span>" +
         '<span class="latest-card__meta">' + esc(book.libName) + (book.shelf ? " · " + esc(book.shelf) : "") + "</span>" +

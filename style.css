@@ -2590,3 +2590,14 @@ h1, h2, h3, h4,
 @media (min-width: 701px) {
   .tools__panel { display: block; }
 }
+
+/* صورة صغيرة فبطاقات «مختارات من الفهرس» */
+.latest-card__img {
+  display: block;
+  margin: 0 0 0.5rem;
+  border: 1px solid var(--rule-soft);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--panel-soft, #efe5d2);
+}
+.latest-card__img img { display: block; width: 100%; height: auto; }
