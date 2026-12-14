@@ -5853,23 +5853,3 @@ if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
   });
   });
 }
-
-/* عدّاد الفلاتر المطبقة فزر «الفلاتر والترتيب» */
-(function () {
-  function updateToolsBadge() {
-    var btn = document.querySelector(".tools__toggle");
-    if (!btn) return;
-    var on = document.querySelectorAll(".chip.is-on, .chip.is-active, .chip[aria-pressed='true']");
-    var n = 0;
-    Array.prototype.forEach.call(on, function (el) {
-      var t = (el.textContent || "").trim();
-      if (t.indexOf("الكل") !== 0 && !el.hasAttribute("data-all")) n++;  // «الكل» ماشي فلتر مطبق
-    });
-    var base = btn.getAttribute("data-base") || btn.textContent.replace(/·.*$/, "").trim();
-    btn.setAttribute("data-base", base);
-    btn.textContent = n ? base + " · " + n : base;
-  }
-  document.addEventListener("click", function () { setTimeout(updateToolsBadge, 0); }, true);
-  window.addEventListener("load", updateToolsBadge);
-  updateToolsBadge();
-})();
