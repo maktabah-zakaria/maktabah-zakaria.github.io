@@ -5079,7 +5079,7 @@ function coverHtml(book, extraClass) {
 function shopCardHtml(book, i) {
   return (
     '<a class="book-card" style="--i:' + Math.min(i || 0, 11) + '" href="./kitab/' + esc(book.id) + '.html" data-book="' + esc(book.id) + '">' +
-    '<span class="tag tag--sale">للبيع</span>' +
+    
     (book.thumb
       ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" decoding="async" width="' + book.thumbW + '" height="' + book.thumbH + '" /><span class="thumb__lib">' + esc(book.libName) + (book.credit ? " · " + esc(book.credit) : "") + "</span></span>"
       : coverHtml(book)) +
@@ -5363,7 +5363,7 @@ function renderBook(id) {
     '<span class="detail__author">' + esc(book.authorName) +
     (book.death ? '<span class="detail__death">' + esc(book.death) + "</span>" : "") + "</span>" +
     '<div class="detail__tags">' +
-    (book.sale ? '<span class="tag tag--sale">للبيع</span>' : '<span class="tag tag--free">مجاني</span>') +
+    (book.sale ? '' : '<span class="tag tag--free">مجاني</span>') +
     (book.shelf ? '<span class="tag tag--shelf">' + esc(book.shelf) + "</span>" : "") +
     (book.sale ? '<span class="badge badge--' + esc(book.format) + '">' + esc(FORMAT_LABEL[book.format]) + "</span>" : "") +
     (book.note ? '<span class="tag tag--note">' + esc(book.note) + "</span>" : "") +
@@ -5853,3 +5853,18 @@ if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
   });
   });
 }
+
+/* عدّاد الفلاتر المطبقة فزر «الفلاتر والترتيب» */
+(function () {
+  function updateToolsBadge() {
+    var btn = document.querySelector(".tools__toggle");
+    if (!btn) return;
+    var n = document.querySelectorAll(".chip.is-on, .chip.is-active, .chip[aria-pressed='true']").length;
+    var base = btn.getAttribute("data-base") || btn.textContent.replace(/·.*$/, "").trim();
+    btn.setAttribute("data-base", base);
+    btn.textContent = n ? base + " · " + n : base;
+  }
+  document.addEventListener("click", function () { setTimeout(updateToolsBadge, 0); }, true);
+  window.addEventListener("load", updateToolsBadge);
+  updateToolsBadge();
+})();
