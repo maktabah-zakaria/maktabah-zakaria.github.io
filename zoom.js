@@ -4,6 +4,24 @@
   "use strict";
   var viewer = null;
 
+  // تحميل OpenSeadragon غير ملي يضغط المستخدم على «كبّر» (242 كيلوبايت ما كيتحملوش بلا فايدة)
+  var osdLoading = false, osdQueue = [];
+  function loadOSD(cb) {
+    if (typeof window.OpenSeadragon === "function") { cb(); return; }
+    osdQueue.push(cb);
+    if (osdLoading) { return; }
+    osdLoading = true;
+    var s = document.createElement("script");
+    s.src = "../vendor/openseadragon.min.js";
+    s.onload = function () {
+      osdLoading = false;
+      osdQueue.forEach(function (f) { f(); });
+      osdQueue = [];
+    };
+    s.onerror = function () { osdLoading = false; osdQueue = []; };
+    document.head.appendChild(s);
+  }
+
   function init(box, infoUrl, title) {
     if (viewer) { return viewer; }
     viewer = OpenSeadragon({
@@ -43,7 +61,9 @@
     box.style.minHeight = "320px";
     box.style.width = "100%";
     btn.setAttribute("aria-expanded", "true");
-    var v = init(box, btn.getAttribute("data-iiif"), btn.getAttribute("data-title") || "");
-    if (v) { v.viewport.goHome(true); }
+    loadOSD(function () {
+      var v = init(box, btn.getAttribute("data-iiif"), btn.getAttribute("data-title") || "");
+      if (v) { v.viewport.goHome(true); }
+    });
   });
 })();
