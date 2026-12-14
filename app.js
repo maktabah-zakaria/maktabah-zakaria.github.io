@@ -6155,6 +6155,7 @@ function orderMessage() {
   items.forEach(function (item, index) {
     lines.push(
       index + 1 + ") " + item.book.title + "، " + item.book.author +
+      "\n   المكتبة: " + item.book.libName + (item.book.shelf ? "، رقم الحفظ " + item.book.shelf : "") +
       "\n   " + FORMAT_LABEL[item.book.format] + "، الكمية " + item.qty + "، الثمن " + money(item.book.price * item.qty)
     );
   });
