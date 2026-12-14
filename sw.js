@@ -1,9 +1,9 @@
 /* ملف الخدمة: يخلي المتجر يفتح بلا إنترنت، ويقبل التثبيت على الهاتف.
-   النسخة الحالية: v84 — الصفحات والملفات تُجلب من الشبكة أولاً (network-first)،
+   النسخة الحالية: v85 — الصفحات والملفات تُجلب من الشبكة أولاً (network-first)،
    والصور وحدها تُخدَم من الكاش أولاً (cache-first) حيت ما كتتبدلش.
    إلا بدلت شي حاجة فالموقع، بدل رقم النسخة هنا (v17 → v18). */
 
-const CACHE_NAME = "zk-bookshop-v84";
+const CACHE_NAME = "zk-bookshop-v85";
 
 const PRECACHE = [
   "./",
@@ -12,9 +12,6 @@ const PRECACHE = [
   "./app.js",
   "./pwa.js",
   "./search.html",
-  "./search.js",
-  "./search-index.js",
-  "./filter.js",
   "./free.html",
   "./archive.html",
   "./fonts/amiri-bold.woff2",
