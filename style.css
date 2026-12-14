@@ -2632,3 +2632,15 @@ h1, h2, h3, h4,
 @media (max-width: 480px) {
   .work-list li { flex: 1 1 100%; }
 }
+
+/* قسم المعاينة المجانية */
+.preview { margin-top: 2.4rem; }
+.preview__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 1rem; }
+.preview__grid a { display: block; border: 1px solid var(--rule-soft); border-radius: 8px; overflow: hidden; background: var(--panel); }
+.preview__grid img { display: block; width: 100%; height: auto; }
+.preview__note { margin-top: 0.9rem; font-size: 0.84rem; color: var(--ink-2); line-height: 1.7; }
+.preview-strip__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin-top: 1rem; }
+.preview-strip__card { display: block; border: 1px solid var(--rule-soft); border-radius: 10px; overflow: hidden; background: var(--panel); text-decoration: none; }
+.preview-strip__card img { display: block; width: 100%; height: auto; }
+.preview-strip__card span { display: block; padding: 8px 10px; font-size: 0.86rem; font-weight: 700; color: var(--ink); }
+.preview-strip__more { display: inline-block; margin-top: 1rem; font-size: 0.9rem; color: var(--gold); font-weight: 700; }
