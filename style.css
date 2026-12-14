@@ -2644,3 +2644,9 @@ h1, h2, h3, h4,
 .preview-strip__card img { display: block; width: 100%; height: auto; }
 .preview-strip__card span { display: block; padding: 8px 10px; font-size: 0.86rem; font-weight: 700; color: var(--ink); }
 .preview-strip__more { display: inline-block; margin-top: 1rem; font-size: 0.9rem; color: var(--gold); font-weight: 700; }
+
+/* شبكة قسم المعاينة: 3 بطاقات فالصف، 2 فالموبايل */
+.preview-strip__cards { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 640px) {
+  .preview-strip__cards { grid-template-columns: repeat(2, 1fr); }
+}

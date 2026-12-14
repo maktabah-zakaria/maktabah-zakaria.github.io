@@ -1,6 +1,6 @@
 {
-  "total": 216,
-  "sale": 216,
+  "total": 212,
+  "sale": 212,
   "free": 0,
   "libraries": [
     {
@@ -30,10 +30,6 @@
     {
       "name": "ULB Sachsen-Anhalt (DMG)",
       "count": 7
-    },
-    {
-      "name": "المكتبة البريطانية (QDL)",
-      "count": 4
     }
   ]
 }
