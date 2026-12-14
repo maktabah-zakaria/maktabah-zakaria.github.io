@@ -1714,6 +1714,42 @@ a.brand {
   margin-top: 14px;
 }
 
+.thumb {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 3px;
+  border: 1px solid var(--rule-soft);
+  background: var(--panel);
+}
+
+.thumb__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: sepia(0.12) contrast(1.02);
+}
+
+.thumb__lib {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 3px 6px;
+  background: rgba(30, 26, 20, 0.62);
+  color: #f6efe2;
+  font-size: 9.5px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.thumb--lg {
+  max-width: 210px;
+  margin: 0 auto;
+}
+
 .book-card__note {
   display: block;
   margin-top: 6px;

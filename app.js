@@ -1072,6 +1072,19 @@ BOOKS.forEach(function (book) {
   book.topic = TOPIC_MAP[book.id] || "غير مصنف";
 });
 
+// صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
+const THUMBS = {
+  "al-jami-fi-al-sharh": "thumbs/bsb-bsb00037511.jpg",
+  "al-luma-ibn-al-hadi": "thumbs/bsb-bsb00118383.jpg",
+  "risala-usul-fiqh": "thumbs/bsb-bsb00135403.jpg",
+  "mushaf-andalusi": "thumbs/bsb-bsb00040328.jpg",
+  "mushaf-ishrun-juz": "thumbs/bsb-bsb00037517.jpg",
+  "mushaf-kufi": "thumbs/bsb-bsb00037515.jpg"
+};
+BOOKS.forEach(function (book) {
+  book.thumb = THUMBS[book.id] || "";
+});
+
 /* ============================================================
    منطق المتجر: البحث، التصفية، صفحة النسخة، السلة، والطلب.
    ============================================================ */
@@ -1316,7 +1329,9 @@ function shopCardHtml(book) {
   return (
     '<button class="book-card" type="button" data-book="' + esc(book.id) + '">' +
     '<span class="tag tag--sale">للبيع</span>' +
-    coverHtml(book) +
+    (book.thumb
+      ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + "</span></span>"
+      : coverHtml(book)) +
     '<span class="book-card__body">' +
     '<span class="book-card__title">' + esc(book.title) + "</span>" +
     '<span class="book-card__author">' + esc(book.authorName) + "</span>" +
@@ -1526,7 +1541,9 @@ function renderBook(id) {
 
   parts.push(
     '<div class="detail__head">' +
-    '<div class="detail__cover">' + coverHtml(book) + "</div>" +
+    '<div class="detail__cover">' + (book.thumb
+      ? '<span class="thumb thumb--lg"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + " · " + esc(book.shelf) + "</span></span>"
+      : coverHtml(book)) + "</div>" +
     '<div class="detail__meta">' +
     '<h2 class="detail__title">' + esc(book.title) + "</h2>" +
     '<span class="detail__author">' + esc(book.authorName) +
