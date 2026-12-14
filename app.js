@@ -2879,10 +2879,14 @@ function updateStats() {
   const total = document.getElementById("stat-total");
   const sale = saleBooks().length;
   const free = BOOKS.length - sale;
+  const put = function (id, value) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = String(value);
+  };
   if (total) {
     total.textContent = String(BOOKS.length);
-    document.getElementById("stat-sale").textContent = String(sale);
-    document.getElementById("stat-free").textContent = String(free);
+    put("stat-sale", sale);
+    put("stat-free", free);
   }
   // شريط الأرقام فقسم البداية
   const libs = {};
@@ -3551,7 +3555,11 @@ if (isApp) {
 
   // إلا ما بقات حتى نسخة مجانية، كنحيدو زر المكتبة من القائمة
   if (!libraryBooks().length) {
-    Array.prototype.forEach.call(document.querySelectorAll('[data-tab="library"]'), function (el) { el.hidden = true; });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-tab="library"]'), function (el) { el.style.display = "none"; });
+    var freeTile = document.getElementById("strip-free");
+    if (freeTile && freeTile.parentElement) freeTile.parentElement.style.display = "none";
+    var freeChip = document.querySelector('.chip[data-kind="free"]');
+    if (freeChip) freeChip.style.display = "none";
   }
 }
 
