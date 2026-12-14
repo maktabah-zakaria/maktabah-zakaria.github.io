@@ -38,6 +38,10 @@
       return;
     }
     box.hidden = false;
+    // أبعاد صريحة باش العارض ياخد بلاصة حتى إلا ما تطبّقش CSS
+    box.style.height = box.style.height || "62vh";
+    box.style.minHeight = "320px";
+    box.style.width = "100%";
     btn.setAttribute("aria-expanded", "true");
     var v = init(box, btn.getAttribute("data-iiif"), btn.getAttribute("data-title") || "");
     if (v) { v.viewport.goHome(true); }
