@@ -490,29 +490,6 @@ const BOOKS = [
     copy: "نسخ 876 هجرية (1472 ميلادية) بخط المؤلف، 39 ورقة.",
   },
   {
-    id: "al-jami-fi-al-sharh",
-    title: "الجامع في الشرح (فقه)",
-    author: "أبو الحسين زيد بن محمد القلاري",
-    authorName: "أبو الحسين زيد بن محمد القلاري",
-    death: "غير مسجل في سجل المكتبة",
-    shelf: "Cod.arab. 1187",
-    folios: "269",
-    copied: "655 هـ (1257 م)",
-    library: "المكتبة الحكومية البافارية، ميونخ",
-    libName: "المكتبة الحكومية البافارية",
-    city: "ميونخ",
-    license: "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
-    kind: "ملك عام (PDM)",
-    link: "https://www.digitale-sammlungen.de/en/view/bsb00037511",
-    sale: true,
-    price: 90,
-    format: "pdf",
-    credit: "Courtesy of Bayerische Staatsbibliothek, München",
-    cover: "leather",
-    note: "نسخة مصورة من ميكروفيلم، جودة أقل",
-    copy: "نسخ 655 هجرية (1257 ميلادية)، 269 ورقة.",
-  },
-  {
     id: "risala-usul-fiqh",
     title: "رسالة في أصول الفقه",
     author: "محمود الخانئ",
@@ -624,8 +601,8 @@ const BOOKS = [
   {
     id: "subul-al-khayrat",
     title: "سبل الخيرات",
-    author: "ابن الفلاس القرطبي، ت 422 هجرية",
-    authorName: "ابن الفلاس القرطبي",
+    author: "أبو الحسين يحيى بن نجاح بن القلاس القرطبي، ت 422 هجرية",
+    authorName: "ابن القلاس القرطبي",
     death: "ت 422 هجرية",
     shelf: "Ar 3107",
     folios: "89",
@@ -640,7 +617,7 @@ const BOOKS = [
     price: 90,
     format: "pdf",
     cover: "parchment",
-    copy: "نسخها عبد الكريم بن عبد الواسع الفركلي التغفرتي سنة 900 هجرية (1495 ميلادية)، 89 ورقة.",
+    copy: "جمع لأحاديث الصحيحين في الوعظ والإرشاد. نسخها عبد الكريم بن عبد الواسع الفركلي التغفرتي سنة 900 هجرية (1495 ميلادية)، 89 ورقة.",
   },
   {
     id: "al-wujuh-wa-al-nazair",
@@ -725,7 +702,7 @@ const BOOKS = [
     price: 90,
     format: "pdf",
     cover: "leather",
-    copy: "101 ورقة، تاريخ النسخ غير مسجل في سجل المكتبة.",
+    copy: "كتاب في أصول علم الفلك وتصحيح نماذجه، لابن الشاطر الفلكي الدمشقي (ت 777 هجرية). 101 ورقة، وتاريخ النسخ غير مسجل في سجل المكتبة.",
   },
   {
     id: "mushaf-juz-leiden",
@@ -1769,6 +1746,116 @@ const BOOKS = [
     cover: "parchment",
     credit: "Courtesy of Chester Beatty Library, Dublin",
     copy: "نسخ 1288 هجرية (1871 ميلادية)، 34 ورقة.",
+  },
+  {
+    id: "zubdat-al-amal-makkah",
+    title: "زبدة الأعمال وخلاصة الأفعال: أخبار مكة والمسجد الحرام، ومعها سيرة النبي ﷺ",
+    author: "علي بن نصر الإسفراييني المكي الشافعي",
+    authorName: "الإسفراييني المكي",
+    death: "تاريخ الوفاة غير مذكور في السجل",
+    shelf: "Ar 3139",
+    folios: "149",
+    copied: "784 هـ (1382 م)",
+    library: "مكتبة تشستر بيتي، دبلن",
+    libName: "مكتبة تشستر بيتي",
+    city: "دبلن",
+    license: "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
+    kind: "CC BY 4.0",
+    link: "https://viewer.cbl.ie/viewer/image/Ar_3139/1/",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "parchment",
+    credit: "Courtesy of Chester Beatty Library, Dublin",
+    copy: "أخبار مكة والمسجد الحرام، ومعها سيرة النبي ﷺ، وفي النسخة خريطتان. نسخ 784 هجرية (1382 ميلادية)، 149 ورقة.",
+  },
+  {
+    id: "suluk-janadi-2",
+    title: "السلوك في طبقات العلماء والملوك، المجلد 2",
+    author: "الجندي، ت 732 هجرية (1332 ميلادية)",
+    authorName: "الجندي",
+    death: "ت 732 هجرية (1332 ميلادية)",
+    shelf: "Ar 3110II",
+    folios: "201",
+    copied: "1051 هـ (1642 م)",
+    library: "مكتبة تشستر بيتي، دبلن",
+    libName: "مكتبة تشستر بيتي",
+    city: "دبلن",
+    license: "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
+    kind: "CC BY 4.0",
+    link: "https://viewer.cbl.ie/viewer/image/Ar_3110II/1/",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "madder",
+    credit: "Courtesy of Chester Beatty Library, Dublin",
+    copy: "المجلد 2، نسخ 1051 هجرية (1642 ميلادية)، 201 ورقة.",
+  },
+  {
+    id: "suwar-al-kawakib-sufi",
+    title: "كتاب صور الكواكب الثابتة",
+    author: "عبد الرحمن الصوفي، ت 376 هجرية (986 ميلادية)، بغداد",
+    authorName: "عبد الرحمن الصوفي",
+    death: "ت 376 هجرية (986 ميلادية)",
+    shelf: "Ar 4222",
+    folios: "173",
+    copied: "1600-1650 م",
+    library: "مكتبة تشستر بيتي، دبلن",
+    libName: "مكتبة تشستر بيتي",
+    city: "دبلن",
+    license: "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
+    kind: "CC BY 4.0",
+    link: "https://viewer.cbl.ie/viewer/image/Ar_4222/1/",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "leather",
+    credit: "Courtesy of Chester Beatty Library, Dublin",
+    copy: "كتالوغ النجوم الثابتة وأسماؤها ومواقعها، وهو علم فلك لا تنجيم. نسخ بين 1600 و1650 ميلادية، 173 ورقة.",
+  },
+  {
+    id: "anwar-muqtabasa",
+    title: "الأنوار المقتبسة من أوار النار (مختارات شعرية)، ومختار من كتاب الحدائق",
+    author: "التنوخي الحلبي، ت 643 هجرية (1245 ميلادية)",
+    authorName: "التنوخي الحلبي",
+    death: "ت 643 هجرية (1245 ميلادية)",
+    shelf: "Ar 3968",
+    folios: "60",
+    copied: "634 هـ (1237 م)، دمشق",
+    library: "مكتبة تشستر بيتي، دبلن",
+    libName: "مكتبة تشستر بيتي",
+    city: "دبلن",
+    license: "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
+    kind: "CC BY 4.0",
+    link: "https://viewer.cbl.ie/viewer/image/Ar_3968/1/",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "ink",
+    credit: "Courtesy of Chester Beatty Library, Dublin",
+    copy: "مختارات شعرية، ومختار من كتاب الحدائق. نسخ 634 هجرية (1237 ميلادية) بدمشق، 60 ورقة.",
+  },
+  {
+    id: "al-wasit-ghazali",
+    title: "الوسيط في الفقه (شافعي)",
+    author: "أبو حامد الغزالي، ت 505 هجرية (1111 ميلادية)",
+    authorName: "أبو حامد الغزالي",
+    death: "ت 505 هجرية (1111 ميلادية)",
+    shelf: "Cod.arab. 1281",
+    folios: "148",
+    copied: "593 هـ (1197 م)",
+    library: "المكتبة الحكومية البافارية، ميونخ",
+    libName: "المكتبة الحكومية البافارية",
+    city: "ميونخ",
+    license: "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+    kind: "ملك عام (PDM)",
+    link: "https://www.digitale-sammlungen.de/en/view/bsb00037551",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "parchment",
+    credit: "Courtesy of Bayerische Staatsbibliothek, München",
+    copy: "كتاب فقه شافعي، نسخ 593 هجرية (1197 ميلادية)، 148 ورقة.",
   }
 ];
 
@@ -1798,17 +1885,16 @@ const TOPIC_MAP = {
   "mudawwana-ibn-qasim": "فقه",
   "risala-ibn-abi-zayd": "فقه",
   "dibaj-al-madhhab": "فقه",
-  "subul-al-khayrat": "فقه",
+  "subul-al-khayrat": "مواعظ",
   "muwatta-shaybani": "فقه",
   "minhaj-talibin": "فقه",
   "al-mughni-ibn-qudama": "فقه",
-  "al-jami-fi-al-sharh": "فقه",
   "al-riaya-al-kubra": "فقه",
   "ihkam-amidi": "أصول الفقه",
   "risala-usul-fiqh": "أصول الفقه",
   "tahrir-al-manqul": "أصول الفقه",
   "usul-fiqh-majhul": "أصول الفقه",
-  "nihayat-al-sual": "أصول الفقه",
+  "nihayat-al-sual": "فلك",
   "mushaf-andalusi": "مصاحف",
   "mushaf-ishrun-juz": "مصاحف",
   "mushaf-kufi": "مصاحف",
@@ -1855,7 +1941,12 @@ const TOPIC_MAP = {
   "suluk-janadi-1": "تاريخ وتراجم",
   "anh-al-manaih": "أدب",
   "fath-al-mutaal": "أدب",
-  "jawahir-jadda": "تاريخ وتراجم"
+  "jawahir-jadda": "تاريخ وتراجم",
+  "zubdat-al-amal-makkah": "تاريخ وتراجم",
+  "suluk-janadi-2": "تاريخ وتراجم",
+  "suwar-al-kawakib-sufi": "فلك",
+  "anwar-muqtabasa": "أدب",
+  "al-wasit-ghazali": "فقه"
 };
 BOOKS.forEach(function (book) {
   book.topic = TOPIC_MAP[book.id] || "غير مصنف";
@@ -1863,7 +1954,6 @@ BOOKS.forEach(function (book) {
 
 // صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
 const THUMBS = {
-  "al-jami-fi-al-sharh": "thumbs/bsb-bsb00037511.jpg",
   "risala-usul-fiqh": "thumbs/bsb-bsb00135403.jpg",
   "mushaf-andalusi": "thumbs/bsb-bsb00040328.jpg",
   "mushaf-ishrun-juz": "thumbs/bsb-bsb00037517.jpg",
@@ -1943,7 +2033,12 @@ const THUMBS = {
   "suluk-janadi-1": "thumbs/suluk-janadi-1.jpg",
   "anh-al-manaih": "thumbs/anh-al-manaih.jpg",
   "fath-al-mutaal": "thumbs/fath-al-mutaal.jpg",
-  "jawahir-jadda": "thumbs/jawahir-jadda.jpg"
+  "jawahir-jadda": "thumbs/jawahir-jadda.jpg",
+  "zubdat-al-amal-makkah": "thumbs/zubdat-al-amal-makkah.jpg",
+  "suluk-janadi-2": "thumbs/suluk-janadi-2.jpg",
+  "suwar-al-kawakib-sufi": "thumbs/suwar-al-kawakib-sufi.jpg",
+  "anwar-muqtabasa": "thumbs/anwar-muqtabasa.jpg",
+  "al-wasit-ghazali": "thumbs/al-wasit-ghazali.jpg"
 };
 BOOKS.forEach(function (book) {
   book.thumb = THUMBS[book.id] || "";
@@ -2215,11 +2310,24 @@ function shopCardHtml(book) {
 
 function updateStats() {
   const total = document.getElementById("stat-total");
-  if (!total) return;
   const sale = saleBooks().length;
-  total.textContent = String(BOOKS.length);
-  document.getElementById("stat-sale").textContent = String(sale);
-  document.getElementById("stat-free").textContent = String(BOOKS.length - sale);
+  const free = BOOKS.length - sale;
+  if (total) {
+    total.textContent = String(BOOKS.length);
+    document.getElementById("stat-sale").textContent = String(sale);
+    document.getElementById("stat-free").textContent = String(free);
+  }
+  // شريط الأرقام فقسم البداية
+  const libs = {};
+  BOOKS.forEach(function (b) { if (b.libName) libs[b.libName] = true; });
+  const set = function (id, value) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = String(value);
+  };
+  set("strip-total", BOOKS.length);
+  set("strip-sale", sale);
+  set("strip-free", free);
+  set("strip-libs", Object.keys(libs).length);
 }
 
 function renderHome() {

@@ -1989,3 +1989,363 @@ a.brand {
     font-size: 30px;
   }
 }
+
+/* ============================================================
+   طبقة التصميم: خطوط محلية، هرمية أوضح، عمق وزخرفة خفيفة
+   كل الخطوط محلية فمجلد fonts/ (رخصة OFL)، بلا أي CDN.
+   ============================================================ */
+
+@font-face {
+  font-family: "Amiri";
+  src: url("fonts/amiri-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Amiri";
+  src: url("fonts/amiri-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  src: url("fonts/noto-naskh.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-body: "Noto Naskh Arabic", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Amiri", "Noto Naskh Arabic", serif;
+  --ink-2: #574c3c;
+  --gold-deep: #8a6a22;
+  --shadow-1: 0 1px 2px rgba(30, 26, 20, 0.06), 0 6px 18px rgba(30, 26, 20, 0.06);
+  --shadow-2: 0 2px 6px rgba(30, 26, 20, 0.08), 0 14px 34px rgba(30, 26, 20, 0.1);
+  --radius: 16px;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.95;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 620px at 50% -12%, #fff8e9 0%, rgba(255, 248, 233, 0) 62%),
+    linear-gradient(180deg, #f6edda 0%, #f3eada 46%, #eee3ce 100%);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, h4,
+.hero__title, .block__title, .detail__title, .facts__title, .brand__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.32;
+  letter-spacing: 0;
+}
+
+/* ---------- البداية ---------- */
+.hero {
+  position: relative;
+  padding: clamp(1.6rem, 5vw, 3.2rem) 1rem clamp(1.2rem, 3vw, 2rem);
+  text-align: center;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23a9822f' stroke-width='1'%3E%3Cpath d='M36 4 68 36 36 68 4 36Z'/%3E%3Cpath d='M36 16 56 36 36 56 16 36Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 72px 72px;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+.hero__kicker {
+  letter-spacing: 0.16em;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--gold-deep);
+}
+.hero__title {
+  font-size: clamp(2rem, 6.4vw, 3.5rem);
+  max-width: 20ch;
+  margin: 0.35rem auto 0.6rem;
+}
+.hero__text {
+  font-size: clamp(1rem, 2.4vw, 1.12rem);
+  color: var(--ink-2);
+  max-width: 48ch;
+  margin: 0 auto;
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  justify-content: center;
+  margin-top: 1.3rem;
+}
+.hero__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin: 1.6rem auto 0;
+  max-width: 660px;
+}
+@media (min-width: 620px) {
+  .hero__stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.stat {
+  background: linear-gradient(180deg, #fffaf0, #f1e5cd);
+  border: 1px solid var(--rule-soft);
+  border-radius: 14px;
+  padding: 0.65rem 0.5rem 0.55rem;
+  box-shadow: var(--shadow-1);
+}
+.stat__num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--gold-deep);
+}
+.stat__label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--ink-2);
+}
+
+/* ---------- الأزرار ---------- */
+.button {
+  border-radius: 12px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  padding: 0.8rem 1.35rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.button--primary {
+  background: linear-gradient(180deg, #2b241a, #14110c);
+  color: #f9f1de;
+  border: 1px solid #0d0b08;
+  box-shadow: var(--shadow-1);
+}
+.button--primary:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-2);
+}
+.button--ghost {
+  background: #fdf6e8;
+  border: 1px solid var(--rule);
+  color: var(--ink);
+}
+.button--ghost:hover {
+  background: #fffdf7;
+  transform: translateY(-1px);
+}
+
+/* ---------- عناوين الأقسام والزخرفة ---------- */
+.block__title {
+  position: relative;
+  padding-bottom: 0.55rem;
+  font-size: clamp(1.35rem, 3.4vw, 1.9rem);
+}
+.block__title::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 8px;
+  margin-top: 0.45rem;
+  background-repeat: repeat-x;
+  background-size: 16px 8px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8' viewBox='0 0 16 8'%3E%3Cpath d='M0 4h4M8 0l4 4-4 4-4-4z' fill='none' stroke='%23a9822f' stroke-width='1'/%3E%3C/svg%3E");
+  opacity: 0.75;
+}
+
+/* ---------- بطاقات الكتب ---------- */
+.grid {
+  gap: 1rem;
+}
+.book-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: linear-gradient(180deg, #fffdf6, #faf3e4);
+  border: 1px solid var(--rule-soft);
+  box-shadow: var(--shadow-1);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.book-card:hover,
+.book-card:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-2);
+}
+.book-card img,
+.book-card .thumb__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.book-card__body {
+  padding: 0.7rem 0.8rem 0.85rem;
+}
+.book-card__title {
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.book-card__author {
+  font-size: 0.86rem;
+  color: var(--ink-2);
+}
+.book-card__source {
+  font-size: 0.78rem;
+  color: var(--ink-45);
+}
+.tag {
+  border-radius: 999px;
+  padding: 0.16rem 0.6rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.tag--sale {
+  background: var(--rubric);
+  color: #fff;
+}
+.tag--free {
+  background: #2f6b4f;
+  color: #fff;
+}
+.tag--shelf {
+  background: rgba(30, 26, 20, 0.06);
+  color: var(--ink-2);
+}
+.badge {
+  border-radius: 8px;
+  font-size: 0.72rem;
+}
+
+/* ---------- شرائح التصفح ---------- */
+.chips {
+  gap: 0.45rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.4rem;
+}
+.chips::-webkit-scrollbar {
+  height: 4px;
+}
+.chips::-webkit-scrollbar-thumb {
+  background: var(--rule-soft);
+  border-radius: 4px;
+}
+.chip {
+  scroll-snap-align: start;
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.88rem;
+}
+
+/* ---------- صفحة الكتاب ---------- */
+.detail__head {
+  display: grid;
+  gap: 1.1rem;
+}
+@media (min-width: 760px) {
+  .detail__head {
+    grid-template-columns: 320px minmax(0, 1fr);
+    align-items: start;
+    gap: 1.6rem;
+  }
+}
+.thumb--lg .thumb__img,
+.thumb--lg img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--rule-soft);
+  box-shadow: var(--shadow-2);
+}
+.detail__title {
+  font-size: clamp(1.6rem, 4.4vw, 2.3rem);
+}
+.detail__price {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  font-weight: 700;
+  color: var(--ink);
+}
+.zone {
+  background: linear-gradient(180deg, #fffaf0, #f4e9d3);
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  box-shadow: var(--shadow-1);
+}
+.zone__label {
+  font-size: 1.05rem;
+  color: var(--gold-deep);
+}
+.facts__grid {
+  display: grid;
+  gap: 0.55rem;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+.fact {
+  background: #fffdf6;
+  border: 1px solid var(--rule-soft);
+  border-radius: 12px;
+  padding: 0.55rem 0.7rem;
+}
+.fact__k {
+  font-size: 0.76rem;
+  letter-spacing: 0;
+  color: var(--ink-45);
+}
+.fact__v {
+  font-weight: 600;
+}
+.detail__desc {
+  font-size: 1.05rem;
+  line-height: 2;
+}
+
+/* ---------- الموبايل ---------- */
+@media (max-width: 640px) {
+  body {
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+  .hero__title {
+    max-width: 100%;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.7rem;
+  }
+  .book-card__title {
+    font-size: 0.98rem;
+  }
+  .book-card__body {
+    padding: 0.55rem 0.6rem 0.7rem;
+  }
+  .detail__price {
+    font-size: 1.7rem;
+  }
+}
