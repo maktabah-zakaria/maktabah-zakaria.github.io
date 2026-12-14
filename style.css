@@ -2322,8 +2322,15 @@ h1, h2, h3, h4,
   font-weight: 600;
 }
 .detail__desc {
-  font-size: 1.05rem;
-  line-height: 2;
+  font-size: 1.02rem;
+  line-height: 1.95;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+}
+.zone--desc .detail__desc {
+  margin: 0;
+  color: var(--ink-2);
 }
 
 /* ---------- الموبايل ---------- */

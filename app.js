@@ -2511,7 +2511,7 @@ function renderBook(id) {
   }
 
   parts.push(factsHtml(book));
-  parts.push('<p class="detail__desc">' + esc(displayCopy(book)) + "</p>");
+  parts.push('<section class="zone zone--desc"><h2 class="zone__label">الوصف</h2><p class="detail__desc">' + esc(displayCopy(book)) + "</p></section>");
 
   parts.push(
     '<a class="button button--primary button--block share-wa" target="_blank" rel="noopener" href="' + waShareHref(book) + '">' +
