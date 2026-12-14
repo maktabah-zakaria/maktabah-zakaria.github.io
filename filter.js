@@ -23,11 +23,15 @@
 
   function apply() {
     var a = active();
+    var seen = {};
     var shown = 0;
     items.forEach(function (li) {
       var ok = keys.every(function (k) { return !a[k] || li.getAttribute("data-" + k) === a[k]; });
       li.hidden = !ok;
-      if (ok) shown++;
+      // نفس النسخة كتظهر فجوج لوائح (حسب المكتبة وحسب الموضوع) — كنعدوها مرة وحدة
+      var link = li.querySelector("a");
+      var id = link ? link.getAttribute("href") : "";
+      if (ok && id && !seen[id]) { seen[id] = 1; shown++; }
     });
 
     // خبي العناوين (المكتبة/الموضوع) اللي ما بقاش فيها حتى شي نسخة
