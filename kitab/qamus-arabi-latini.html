@@ -45,13 +45,22 @@
         </a>
       </div>
       <nav class="mainnav" aria-label="التنقل">
-        <a href="../index.html" class="mainnav__link">الرئيسية</a>
-        <a href="../index.html#shop" class="mainnav__link">المتجر</a>
-        <a href="../index.html#library" class="mainnav__link">المكتبة</a>
-        <a href="../archive.html" class="mainnav__link">فهرس النسخ</a>
-        <a href="../about.html" class="mainnav__link">من نحن</a>
-        <a href="../contact.html" class="mainnav__link">اتصل بنا</a>
+        <a class="mainnav__item" href="../index.html">الرئيسية</a>
+        <a class="mainnav__item" href="../index.html#shop">المتجر</a>
+        <a class="mainnav__item" href="../index.html#library">المكتبة</a>
+        <a class="mainnav__item" href="../free.html">المعاينة المجانية</a>
+        <a class="mainnav__item" href="../archive.html">فهرس النسخ</a>
+        <a class="mainnav__item" href="../about.html">من نحن</a>
+        <a class="mainnav__item" href="../contact.html">اتصل بنا</a>
       </nav>
+
+      <div class="ornament" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1">
+          <rect x="4.6" y="4.6" width="14.8" height="14.8" />
+          <rect x="4.6" y="4.6" width="14.8" height="14.8" transform="rotate(45 12 12)" />
+          <circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none" />
+        </svg>
+      </div>
     </header>
 
     <main class="page">
@@ -109,7 +118,7 @@
     <section class="preview" id="preview">
       <h2 class="zone__label">معاينة مجانية: أول 12 صفحة</h2>
       <div class="zoom">
-        <button class="button button--ghost zoom__btn" type="button" aria-expanded="false" data-iiif="https://api.digitale-sammlungen.de/iiif/image/v2/bsb00023899_00003/info.json" data-title="قاموس عربي-لاتيني">زوم على الصفحة الأولى</button>
+        <button class="button button--ghost zoom__btn" type="button" aria-expanded="false" data-iiif="https://api.digitale-sammlungen.de/iiif/image/v2/bsb00023899_00006/info.json" data-title="قاموس عربي-لاتيني">زوم على الصفحة الأولى</button>
         <div class="zoom__viewer" id="osd" hidden></div>
       </div>
       <p class="preview__note">تقراها هنا بلا تسجيل وبلا حساب. الصور من النسخة الأصلية عند المكتبة الحافظة، والنسخة ملك عام.</p>
