@@ -2806,6 +2806,105 @@ BOOKS.forEach(function (book) {
   book.thumb = THUMBS[book.id] || "";
 });
 
+/* أبعاد حقيقية لكل صورة غلاف (لتجنّب اهتزاز التخطيط قبل تحميل الصورة) */
+const THUMB_DIMS = {
+  "ahadith-al-kahhal": [400, 533],
+  "ajayib-makhluqat-farsi-tusi": [420, 627],
+  "ajayib-makhluqat-qazwini": [420, 631],
+  "akhbar-al-nisa": [400, 515],
+  "al-aqsam-wa-al-khisal": [400, 595],
+  "al-fashush-ibn-mammati": [800, 1101],
+  "al-fihrist": [420, 525],
+  "al-iqtirah-ibn-jamaa": [400, 516],
+  "al-mughni-ibn-qudama": [420, 604],
+  "al-nashr-ibn-al-jazari": [400, 593],
+  "al-rawd-al-unuf": [400, 552],
+  "al-riaya-al-kubra": [420, 570],
+  "al-shifa-iyad": [420, 529],
+  "al-tali-al-said": [420, 562],
+  "al-wujuh-wa-al-nazair": [400, 613],
+  "anh-al-manaih": [400, 517],
+  "anwar-muqtabasa": [420, 570],
+  "anwar-suhayli-kashifi": [420, 714],
+  "athar-al-bilad-qazwini": [420, 636],
+  "baburnama-walters-w596": [420, 642],
+  "bidaya-wa-nihaya": [400, 549],
+  "dibaj-al-madhhab": [400, 493],
+  "diwan-ibn-nubata-2": [420, 619],
+  "dustur-risala-shihabiyya": [420, 630],
+  "fath-al-mutaal": [400, 589],
+  "hall-al-mujiz-aqsarai": [420, 872],
+  "hashiya-baydawi-kemalpashazade": [420, 661],
+  "hilyat-al-abrar": [400, 524],
+  "intikhab-samaat-silafi": [400, 521],
+  "jami-qurtubi": [400, 545],
+  "jawahir-jadda": [420, 587],
+  "kalila-dimna-1310": [420, 602],
+  "kalila-dimna-musawwara": [420, 604],
+  "kitab-al-bayzarah-or8187": [800, 1084],
+  "kitab-al-ilm-abu-khaythama": [400, 541],
+  "kitab-al-ukar-thaodosius": [800, 1245],
+  "majmu-khafaji": [420, 553],
+  "majmu-riyadi": [420, 641],
+  "majmua-shiriyya-yusuf": [420, 581],
+  "masabih-sunna": [420, 605],
+  "miat-kalima-walters-w615": [420, 600],
+  "misbah-munir-fayyumi": [420, 706],
+  "mudawwana-ibn-qasim": [400, 507],
+  "mudawwana-sahnun": [420, 540],
+  "mushaf-2647": [420, 629],
+  "mushaf-andalusi": [420, 469],
+  "mushaf-halle-12a22": [800, 1119],
+  "mushaf-ila-surat-al-masad": [420, 613],
+  "mushaf-juz-leiden": [400, 410],
+  "mushaf-kufi": [420, 291],
+  "mushaf-kufi-3": [420, 290],
+  "mushaf-kufi-5": [420, 291],
+  "mushaf-mamluki-mudhahhab": [420, 546],
+  "mushaf-muzakhraf": [420, 627],
+  "mushaf-walters-w552": [420, 286],
+  "mushaf-walters-w553": [420, 296],
+  "mushaf-walters-w557": [420, 687],
+  "mushaf-walters-w563": [420, 549],
+  "namadhij-khatt-mir-ali": [420, 664],
+  "nihayat-al-asila": [400, 578],
+  "nihayat-al-sual": [400, 577],
+  "nukat-al-ziraf": [420, 567],
+  "qanun-ibn-sina-2": [420, 651],
+  "qanun-ibn-sina-qdl": [800, 1285],
+  "qistas-al-muadala": [400, 690],
+  "qusta-al-balgham": [420, 581],
+  "risala-ibn-abi-zayd": [400, 551],
+  "risala-usul-fiqh": [420, 632],
+  "risalat-damanhuri-kam-wa-kain": [800, 1093],
+  "sahih-bukhari-cbl": [420, 590],
+  "sharh-al-jami-al-saghir": [420, 739],
+  "sharh-al-muqarrib": [400, 560],
+  "sharh-mulhat-al-i3rab-ramli": [800, 1043],
+  "shifa-walters-w586": [420, 681],
+  "suluk-janadi-1": [400, 571],
+  "suluk-janadi-2": [420, 592],
+  "suwar-al-kawakib-sufi": [420, 647],
+  "tabaqat-al-shuara": [400, 508],
+  "tadhkirat-al-sanhaji": [420, 608],
+  "tafsir-gharib-al-quran": [400, 565],
+  "tahrir-al-manqul": [420, 561],
+  "takmila-quduri-ibn-makki": [420, 542],
+  "tarikh-wassaf-halle": [800, 1071],
+  "thalath-rasail-tibbiyya-or5620": [800, 1364],
+  "usul-fiqh-majhul": [400, 621],
+  "uyun-al-tawarikh-19": [400, 541],
+  "zad-al-mudhakkirin-halle": [800, 943],
+  "zahrat-al-as-halle": [800, 877],
+  "zubdat-al-amal-makkah": [400, 549],
+  "zubdat-al-laban-suyuti": [420, 567]
+};
+BOOKS.forEach(function (book) {
+  const d = THUMB_DIMS[book.id];
+  book.thumbW = d ? d[0] : 400;
+  book.thumbH = d ? d[1] : 533;
+});
+
 /* ============================================================
    منطق المتجر: البحث، التصفية، صفحة النسخة، السلة، والطلب.
    ============================================================ */
@@ -3093,7 +3192,7 @@ function shopCardHtml(book, i) {
     '<a class="book-card" style="--i:' + Math.min(i || 0, 11) + '" href="./kitab/' + esc(book.id) + '.html" data-book="' + esc(book.id) + '">' +
     '<span class="tag tag--sale">للبيع</span>' +
     (book.thumb
-      ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + (book.credit ? " · " + esc(book.credit) : "") + "</span></span>"
+      ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" decoding="async" width="' + book.thumbW + '" height="' + book.thumbH + '" /><span class="thumb__lib">' + esc(book.libName) + (book.credit ? " · " + esc(book.credit) : "") + "</span></span>"
       : coverHtml(book)) +
     '<span class="book-card__body">' +
     '<span class="book-card__title">' + esc(book.title) + "</span>" +
@@ -3159,7 +3258,7 @@ function renderHome() {
         : '<span class="latest-card__free">مجاني · تحميل من المكتبة</span>';
       return (
         '<button class="latest-card" type="button" data-book="' + esc(book.id) + '">' +
-        (book.thumb ? '<span class="latest-card__img"><img src="./' + esc(book.thumb) + '" alt="' + esc(book.title) + '" width="160" height="213" loading="lazy" /></span>' : '') +
+        (book.thumb ? '<span class="latest-card__img"><img src="./' + esc(book.thumb) + '" alt="' + esc(book.title) + '" width="160" height="213" loading="lazy" decoding="async" /></span>' : '') +
         '<span class="latest-card__title">' + esc(book.title) + "</span>" +
         '<span class="latest-card__author">' + esc(book.authorName) + "</span>" +
         '<span class="latest-card__meta">' + esc(book.libName) + (book.shelf ? " · " + esc(book.shelf) : "") + "</span>" +
@@ -3371,7 +3470,7 @@ function renderBook(id) {
   parts.push(
     '<div class="detail__head">' +
     '<div class="detail__cover">' + (book.thumb
-      ? '<span class="thumb thumb--lg"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + " · " + esc(book.shelf) + "</span></span>" +
+      ? '<span class="thumb thumb--lg"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" decoding="async" width="' + book.thumbW + '" height="' + book.thumbH + '" /><span class="thumb__lib">' + esc(book.libName) + " · " + esc(book.shelf) + "</span></span>" +
         (book.credit ? '<span class="thumb__credit">' + esc(book.credit) + "</span>" : "")
       : coverHtml(book)) + "</div>" +
     '<div class="detail__meta">' +

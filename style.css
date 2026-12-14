@@ -2624,3 +2624,11 @@ h1, h2, h3, h4,
 .work-list li { border: 1px solid var(--rule-soft); border-radius: 6px; background: #fffdf6; padding: 9px 12px; }
 .work-list a { display: block; font-weight: 700; font-size: 0.92rem; color: var(--ink); text-decoration: none; }
 .work-list span { display: block; margin-top: 2px; font-size: 0.76rem; color: var(--ink-2); }
+
+/* صفحة فهرس النسخ (archive.html) */
+.page__lead { max-width: 60ch; margin: 0.6rem 0 0.2rem; color: var(--ink-2); line-height: 1.9; }
+.archive__sub { margin: 1.1rem 0 0.2rem; font-size: 1rem; font-weight: 700; color: var(--ink); display: flex; align-items: baseline; gap: 8px; }
+.archive__count { font-size: 0.76rem; font-weight: 400; color: var(--ink-2); border: 1px solid var(--rule-soft); border-radius: 999px; padding: 1px 8px; }
+@media (max-width: 480px) {
+  .work-list li { flex: 1 1 100%; }
+}
