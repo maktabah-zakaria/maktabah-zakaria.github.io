@@ -2797,7 +2797,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .book-card__title { font-size: 1.06rem; line-height: 1.38; font-weight: 700; }
 
 /* ---------- بطاقات النسخ: أفقية فالتيليفون ---------- */
-@media (max-width: 700px) {
+@media (max-width: 560px) {
   .shop-grid, .latest, #latest-grid { display: grid; gap: 12px; }
   .book-card {
     display: grid;
@@ -2830,7 +2830,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .book-card__row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
 /* الهيدر فالتيليفون: خانة البحث فسطر بوحدها، بلا ما تزاحم الشعار */
-@media (max-width: 700px) {
+@media (max-width: 560px) {
   .topbar__row { flex-wrap: wrap; gap: 8px; }
   .topsearch { order: 3; flex: 1 1 100%; margin: 6px 0 0; }
   .topsearch__input { width: 100%; height: 40px; font-size: 13px; }
@@ -2841,15 +2841,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 /* المتجر فالتيليفون: عمود واحد وبطاقات أفقية */
-@media (max-width: 700px) {
+@media (max-width: 560px) {
   #shop-grid.grid, #latest-grid.grid, .grid { grid-template-columns: 1fr !important; }
   .book-card { grid-template-columns: 104px 1fr; }
   .book-card__title { font-size: 1.04rem; }
 }
 
 /* إصلاح: شبكة المتجر فالتيليفون = عمود واحد */
-@media (max-width: 700px) {
+@media (max-width: 560px) {
   .grid { display: grid !important; grid-template-columns: 1fr !important; }
   .grid > .book-card { flex: none !important; max-width: 100% !important; width: 100% !important; }
   #latest-grid > .book-card { max-width: 100% !important; }
+}
+
+/* لوح: عمودين */
+@media (min-width: 561px) and (max-width: 900px) {
+  .grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .grid > .book-card { max-width: 100% !important; width: 100% !important; }
 }
