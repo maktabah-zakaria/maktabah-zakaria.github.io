@@ -1,6 +1,6 @@
 {
  "note": "نسخ محيّدة من الموقع. البيانات محفوظة هنا باش نقدرو نرجعوها.",
- "count": 17,
+ "count": 23,
  "items": [
   {
    "id": "jami-tirmidhi",
@@ -273,6 +273,96 @@
    "reason": "المخطوط فارسي — خارج قاعدة المحتوى (بلا فارسي)",
    "license_verified": "الملك العام كيتطبق على النسخة، ولكن المحتوى خارج القاعدة",
    "restore": "يرجع بضغطة واحدة من app.js إلا تبدلت القاعدة."
+  },
+  {
+   "id": "mushaf-andalusi",
+   "title": "مصحف أندلسي",
+   "author": "نسخة مصحفية",
+   "library": "مكتبة ولاية بافاريا",
+   "shelf": "Cod.arab. 1",
+   "lang": "ar",
+   "price": 90,
+   "license_recorded": "ملك عام (PDM)",
+   "license_recorded_text": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+   "held_at": "2026-12-14",
+   "reason": "تكرار: نفس السجل ونفس الرقمنة بحال quran-1-bsb (Cod.arab. 1)",
+   "license_verified": "الملك العام كيتطبق، ولكن النسخة مكررة",
+   "restore": "يرجع بضغطة واحدة من app.js إلا تبدل السبب."
+  },
+  {
+   "id": "mushaf-muzakhraf",
+   "title": "مصحف مزخرف (نسخة فاخرة)",
+   "author": "مجهول",
+   "library": "مكتبة ولاية بافاريا",
+   "shelf": "Cod.arab. 8",
+   "lang": "ar",
+   "price": 90,
+   "license_recorded": "ملك عام (PDM)",
+   "license_recorded_text": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+   "held_at": "2026-12-14",
+   "reason": "تكرار: نفس السجل ونفس الرقمنة بحال quran-8-bsb (Cod.arab. 8)",
+   "license_verified": "الملك العام كيتطبق، ولكن النسخة مكررة",
+   "restore": "يرجع بضغطة واحدة من app.js إلا تبدل السبب."
+  },
+  {
+   "id": "mushaf-ila-surat-al-masad",
+   "title": "مصحف إلى سورة المسد",
+   "author": "مجهول",
+   "library": "مكتبة ولاية بافاريا",
+   "shelf": "Cod.arab. 29",
+   "lang": "ar",
+   "price": 90,
+   "license_recorded": "ملك عام (PDM)",
+   "license_recorded_text": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+   "held_at": "2026-12-14",
+   "reason": "تكرار: نفس السجل ونفس الرقمنة بحال quran-29-bsb (Cod.arab. 29)",
+   "license_verified": "الملك العام كيتطبق، ولكن النسخة مكررة",
+   "restore": "يرجع بضغطة واحدة من app.js إلا تبدل السبب."
+  },
+  {
+   "id": "mushaf-mamluki-mudhahhab",
+   "title": "مصحف مملوكي مذهّب",
+   "author": "مجهول",
+   "library": "مكتبة ولاية بافاريا",
+   "shelf": "Cod.arab. 1113",
+   "lang": "ar",
+   "price": 90,
+   "license_recorded": "ملك عام (PDM)",
+   "license_recorded_text": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+   "held_at": "2026-12-14",
+   "reason": "تكرار: نفس السجل ونفس الرقمنة بحال quran-1113-bsb (Cod.arab. 1113)",
+   "license_verified": "الملك العام كيتطبق، ولكن النسخة مكررة",
+   "restore": "يرجع بضغطة واحدة من app.js إلا تبدل السبب."
+  },
+  {
+   "id": "husn-maqsid-bsb",
+   "title": "حسن المقصد في عمل المولد",
+   "author": "السيوطي",
+   "library": "مكتبة ولاية بافاريا",
+   "shelf": "Cod.arab. 1653",
+   "lang": "ar",
+   "price": 90,
+   "license_recorded": "ملك عام (PDM)",
+   "license_recorded_text": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+   "held_at": "2026-12-14",
+   "reason": "ترخيص BSB للنسخة CC BY-NC-SA 4.0 = غير تجاري، ما كيسمحش بالبيع",
+   "license_verified": "CC BY-NC-SA 4.0 — غير تجاري، ما يقدرش يتباع",
+   "restore": "يرجع بضغطة واحدة من app.js إلا تبدل السبب."
+  },
+  {
+   "id": "takmila-razi-bsb",
+   "title": "التكملة",
+   "author": "الرازي",
+   "library": "مكتبة ولاية بافاريا",
+   "shelf": "Cod.arab. 259",
+   "lang": "ar",
+   "price": 90,
+   "license_recorded": "ملك عام (PDM)",
+   "license_recorded_text": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+   "held_at": "2026-12-14",
+   "reason": "تكرار: نفس السجل ونفس الرقمنة بحال takmila-quduri-ibn-makki (Cod.arab. 259)",
+   "license_verified": "الملك العام كيتطبق، ولكن النسخة مكررة",
+   "restore": "يرجع بضغطة واحدة من app.js إلا تبدل السبب."
   }
  ]
 }
