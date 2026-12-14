@@ -3045,6 +3045,16 @@ const THUMB_DIMS = {
   "zubdat-al-amal-makkah": [400, 549],
   "zubdat-al-laban-suyuti": [420, 567]
 };
+/* خريطة العمل: عدة نسخ تحت نفس العمل. الافتراضي كل مدخل عمل مستقل. */
+const WORK_MAP = {
+  "mudawwana-sahnun": "mudawwana-sahnun",
+  "mudawwana-ibn-qasim": "mudawwana-sahnun",
+  "qanun-ibn-sina-3": "qanun-ibn-sina-3",
+  "qanun-ibn-sina-qdl": "qanun-ibn-sina-3",
+  "kawakib-durriya-busiri-cbl": "kawakib-durriya",
+  "kawakib-durriya-cbl-4169": "kawakib-durriya",
+};
+
 BOOKS.forEach(function (book) {
   const d = THUMB_DIMS[book.id];
   book.thumbW = d ? d[0] : 400;
@@ -3558,14 +3568,6 @@ function citationText(book) {
 // نسخ أخرى من نفس الكتاب (مجموعات محددة بيد، بلا تخمين على العناوين)
 /* العمل الواحد كيجمع عدة نسخ: كل نسخة عندها صفحتها، والصفحة كتوري النسخ الأخرى.
    الافتراضي: كل مدخل عمل مستقل (book.work = book.id) إلا إلا كان هنا فالخريطة. */
-const WORK_MAP = {
-  "mudawwana-sahnun": "mudawwana-sahnun",
-  "mudawwana-ibn-qasim": "mudawwana-sahnun",
-  "qanun-ibn-sina-3": "qanun-ibn-sina-3",
-  "qanun-ibn-sina-qdl": "qanun-ibn-sina-3",
-  "kawakib-durriya-busiri-cbl": "kawakib-durriya",
-  "kawakib-durriya-cbl-4169": "kawakib-durriya",
-};
 
 function sameWorkBooks(book) {
   const key = book.work || book.id;
