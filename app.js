@@ -2003,6 +2003,9 @@ if (isApp) {
 // تسجيل ملف الخدمة: يخلي المتجر يفتح بلا إنترنت ويقبل التثبيت على الهاتف.
 if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
   window.addEventListener("load", function () {
-    navigator.serviceWorker.register("./sw.js").catch(function () {});
+    navigator.serviceWorker.register("./sw.js").then(function (reg) {
+      // كيخلي الهاتف يجيب النسخة الجديدة من ملف الخدمة فكل زيارة
+      if (reg && reg.update) reg.update();
+    }).catch(function () {});
   });
 }

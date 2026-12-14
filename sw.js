@@ -1,10 +1,11 @@
-/* ملف الخدمة: يخزن صفحات المتجر في الهاتف، فيفتح بسرعة وبلا إنترنت.
-   وهو أيضاً شرط باش يقبل كروم تثبيت المتجر على الشاشة الرئيسية.
-   ما تحتاجش تبدل هذا الملف. */
+/* ملف الخدمة: يخلي المتجر يفتح بلا إنترنت، ويقبل التثبيت على الهاتف.
+   النسخة: v2 — الصفحات والملفات تُجلب من الشبكة أولاً (network-first)،
+   والصور وحدها تُخدَم من الكاش أولاً (cache-first) حيت ما كتتبدلش.
+   إلا بدلت شي حاجة فالموقع، بدل رقم النسخة هنا (v2 → v3). */
 
-const CACHE_NAME = "zk-bookshop-v1";
+const CACHE_NAME = "zk-bookshop-v2";
 
-const FILES = [
+const PRECACHE = [
   "./",
   "./index.html",
   "./style.css",
@@ -18,7 +19,7 @@ const FILES = [
 self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(CACHE_NAME).then(function (cache) {
-      return cache.addAll(FILES);
+      return cache.addAll(PRECACHE);
     }).then(function () {
       return self.skipWaiting();
     })
@@ -41,22 +42,53 @@ self.addEventListener("activate", function (event) {
   );
 });
 
+function isImage(request, url) {
+  return (
+    request.destination === "image" ||
+    /\/thumbs\//.test(url.pathname) ||
+    /\/icons\//.test(url.pathname)
+  );
+}
+
 self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET") {
     return;
   }
-  event.respondWith(
-    caches.match(event.request).then(function (cached) {
-      if (cached) {
-        return cached;
-      }
-      return fetch(event.request).then(function (response) {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then(function (cache) {
-          cache.put(event.request, copy);
+
+  const url = new URL(event.request.url);
+
+  // الصور: الكاش أولاً، ومن بعد الشبكة
+  if (isImage(event.request, url)) {
+    event.respondWith(
+      caches.match(event.request).then(function (cached) {
+        if (cached) {
+          return cached;
+        }
+        return fetch(event.request).then(function (response) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(function (cache) {
+            cache.put(event.request, copy);
+          });
+          return response;
         });
-        return response;
-      }).catch(function () {
+      })
+    );
+    return;
+  }
+
+  // الصفحات والملفات: الشبكة أولاً، وإلا فشلت رجع للكاش
+  event.respondWith(
+    fetch(event.request).then(function (response) {
+      const copy = response.clone();
+      caches.open(CACHE_NAME).then(function (cache) {
+        cache.put(event.request, copy);
+      });
+      return response;
+    }).catch(function () {
+      return caches.match(event.request).then(function (cached) {
+        if (cached) {
+          return cached;
+        }
         return caches.match("./index.html");
       });
     })
