@@ -2007,5 +2007,12 @@ if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
       // كيخلي الهاتف يجيب النسخة الجديدة من ملف الخدمة فكل زيارة
       if (reg && reg.update) reg.update();
     }).catch(function () {});
+  // ملي ياخد ملف الخدمة الجديد السيطرة، كنعاودو تحميل الصفحة مرة وحدة باش الزائر يشوف النسخة الجديدة
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener("controllerchange", function () {
+    if (reloaded) return;
+    reloaded = true;
+    location.reload();
+  });
   });
 }
