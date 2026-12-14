@@ -132,9 +132,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS17325",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 120,
     format: "pdf",
@@ -189,9 +191,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS2364",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 90,
     format: "pdf",
@@ -264,9 +268,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS26484",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 80,
     format: "pdf",
@@ -876,9 +882,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح — Princeton University Library.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS3056",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 90,
     format: "pdf",
@@ -897,9 +905,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح — Princeton University Library.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS17323",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 90,
     format: "pdf",
@@ -919,9 +929,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح — Princeton University Library.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS6478",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 90,
     format: "pdf",
@@ -941,9 +953,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح — Princeton University Library.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS2350",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 90,
     format: "pdf",
@@ -962,9 +976,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح — Princeton University Library.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS29600",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 90,
     format: "pdf",
@@ -983,9 +999,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح — Princeton University Library.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS17339",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 90,
     format: "pdf",
@@ -1005,9 +1023,11 @@ const BOOKS = [
     library: "جامعة برينستون، الولايات المتحدة",
     libName: "جامعة برينستون",
     city: "الولايات المتحدة",
-    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح — Princeton University Library.",
-    kind: "ملك عام (PDM)",
+    license: "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
+    kind: "استعمال حر (سياسة پرينستون)",
     link: "https://search.digital-scriptorium.org/catalog/DS17334",
+    credit: "Courtesy of Princeton University Library",
+    policy: "https://library.princeton.edu/about/policies/special-collections-copyright-credit-and-citation-guidelines",
     sale: true,
     price: 90,
     format: "pdf",
@@ -1372,7 +1392,7 @@ function shopCardHtml(book) {
     '<button class="book-card" type="button" data-book="' + esc(book.id) + '">' +
     '<span class="tag tag--sale">للبيع</span>' +
     (book.thumb
-      ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + "</span></span>"
+      ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + (book.credit ? " · " + esc(book.credit) : "") + "</span></span>"
       : coverHtml(book)) +
     '<span class="book-card__body">' +
     '<span class="book-card__title">' + esc(book.title) + "</span>" +
@@ -1584,7 +1604,8 @@ function renderBook(id) {
   parts.push(
     '<div class="detail__head">' +
     '<div class="detail__cover">' + (book.thumb
-      ? '<span class="thumb thumb--lg"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + " · " + esc(book.shelf) + "</span></span>"
+      ? '<span class="thumb thumb--lg"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + " · " + esc(book.shelf) + "</span></span>" +
+        (book.credit ? '<span class="thumb__credit">' + esc(book.credit) + "</span>" : "")
       : coverHtml(book)) + "</div>" +
     '<div class="detail__meta">' +
     '<h2 class="detail__title">' + esc(book.title) + "</h2>" +
@@ -1639,6 +1660,9 @@ function renderBook(id) {
     (book.link
       ? '<a class="button button--ghost button--block" href="' + esc(book.link) + '" target="_blank" rel="noopener">فتح صفحة المكتبة</a>'
       : '<span class="idx__none">لا يوجد رابط رقمي متحقق</span>') +
+    (book.policy
+      ? '<a class="linkish" href="' + esc(book.policy) + '" target="_blank" rel="noopener">سياسة الاستعمال والاستشهاد (پرينستون)</a>'
+      : "") +
     "</section>"
   );
 

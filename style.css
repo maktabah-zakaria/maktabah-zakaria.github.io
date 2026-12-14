@@ -1745,6 +1745,15 @@ a.brand {
   text-align: center;
 }
 
+.thumb__credit {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--ink-45);
+  text-align: center;
+}
+
 .thumb--lg {
   max-width: 210px;
   margin: 0 auto;
