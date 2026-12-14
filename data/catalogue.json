@@ -1,7 +1,7 @@
 {
- "version": "c28e1844297a",
- "updated": "2026-12-14T22:47:51Z",
- "count": 201,
+ "version": "bd347bebb946",
+ "updated": "2026-12-14T22:50:04Z",
+ "count": 195,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
   {
@@ -37,40 +37,6 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3806/files/images/Ar3806_032.jpg/full/!600,600/0/default.jpg"
    ],
    "image": ""
-  },
-  {
-   "id": "ajayib-makhluqat-farsi-tusi",
-   "title": "عجائب المخلوقات (النسخة الفارسية المصورة)",
-   "author": "زكريا القزويني",
-   "library": "متحف والترز",
-   "shelf": "W.593",
-   "copied": "القرن 10 الهجري (16 ميلادي)، تركيا",
-   "copyist": "",
-   "death": "ت 682 هجرية (1283 ميلادية)",
-   "folios": "481",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
-   "price": 90,
-   "sale": true,
-   "topic": "جغرافيا",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "481",
-   "url": "https://maktabah-zakaria.github.io/kitab/ajayib-makhluqat-farsi-tusi.html",
-   "preview": "https://maktabah-zakaria.github.io/kitab/ajayib-makhluqat-farsi-tusi.html#preview",
-   "previews": [
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000003_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000006_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000009_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000012_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000016_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000020_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000025_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000030_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000040_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W593/data/W.593/sap/W593_000050_sap.jpg"
-   ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-ajayib-makhluqat-farsi-tusi.jpg"
   },
   {
    "id": "ajayib-makhluqat-qazwini",
@@ -754,40 +720,6 @@
    "image": "https://maktabah-zakaria.github.io/thumbs/auto-anwar-muqtabasa.jpg"
   },
   {
-   "id": "anwar-suhayli-kashifi",
-   "title": "أنوار سهيلي (كليلة ودمنة بالفارسية، مصورة)",
-   "author": "حسين واعظ الكاشفي",
-   "library": "متحف والترز",
-   "shelf": "W.599",
-   "copied": "26 جمادى الأولى 1264 هـ (1847 م)، إيران",
-   "copyist": "",
-   "death": "ت 910 هجرية (1504 ميلادية)",
-   "folios": "398",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
-   "price": 90,
-   "sale": true,
-   "topic": "أدب",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "398",
-   "url": "https://maktabah-zakaria.github.io/kitab/anwar-suhayli-kashifi.html",
-   "preview": "https://maktabah-zakaria.github.io/kitab/anwar-suhayli-kashifi.html#preview",
-   "previews": [
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000003_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000006_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000009_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000012_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000016_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000020_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000025_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000030_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000040_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W599/data/W.599/sap/W599_000050_sap.jpg"
-   ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-anwar-suhayli-kashifi.jpg"
-  },
-  {
    "id": "anwar-tanzil-hd180",
    "title": "أنوار التنزيل وأسرار التأويل",
    "author": "البيضاوي",
@@ -892,40 +824,6 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4163/files/images/Ar4163_380.jpg/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/thumbs/auto-athar-al-bilad-qazwini.jpg"
-  },
-  {
-   "id": "baburnama-walters-w596",
-   "title": "بابورنامة (مذكرات بابر، النسخة الفارسية المصورة)",
-   "author": "ظهير الدين محمد بابر",
-   "library": "متحف والترز",
-   "shelf": "W.596",
-   "copied": "القرن 10 الهجري (16 ميلادي)، الهند المغولية",
-   "copyist": "",
-   "death": "866-937 هجرية (1483-1530 ميلادية)",
-   "folios": "114",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
-   "price": 90,
-   "sale": true,
-   "topic": "تاريخ وتراجم",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "114",
-   "url": "https://maktabah-zakaria.github.io/kitab/baburnama-walters-w596.html",
-   "preview": "https://maktabah-zakaria.github.io/kitab/baburnama-walters-w596.html#preview",
-   "previews": [
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000003_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000006_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000009_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000012_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000016_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000020_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000025_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000030_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000040_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W596/data/W596/sap/W596_000050_sap.jpg"
-   ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-baburnama-walters-w596.jpg"
   },
   {
    "id": "banat-suad",
@@ -2972,39 +2870,6 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4326/files/images/Ar4326_632.jpg/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/thumbs/auto-masabih-sunna.jpg"
-  },
-  {
-   "id": "miat-kalima-walters-w615",
-   "title": "مائة كلمة (صد كلمه)، بترجمة فارسية شعرية",
-   "author": "رشيد الدين الوطواط",
-   "library": "متحف والترز",
-   "shelf": "W.615",
-   "copied": "القرن 9 الهجري (15 ميلادي)، إيران",
-   "copyist": "",
-   "death": "الوطواط: ت نحو 578 هجرية",
-   "folios": "58",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
-   "price": 90,
-   "sale": true,
-   "topic": "أدب",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "58",
-   "url": "https://maktabah-zakaria.github.io/kitab/miat-kalima-walters-w615.html",
-   "preview": "https://maktabah-zakaria.github.io/kitab/miat-kalima-walters-w615.html#preview",
-   "previews": [
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000003_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000006_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000009_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000012_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000016_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000020_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000025_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000030_sap.jpg",
-    "https://thedigitalwalters.org/Data/WaltersManuscripts/W615/data/W615/sap/W615_000040_sap.jpg"
-   ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-miat-kalima-walters-w615.jpg"
   },
   {
    "id": "minhat-al-suluk-hd138",
@@ -6544,29 +6409,6 @@
    "image": "https://maktabah-zakaria.github.io/img/tarikh-misr-fakhiri.webp"
   },
   {
-   "id": "tarikh-wassaf-halle",
-   "title": "تاريخ وصاف",
-   "author": "وصاف الحضرة",
-   "library": "ULB Sachsen-Anhalt (DMG)",
-   "shelf": "D Pers. Hs. 14",
-   "copied": "1339 م",
-   "copyist": "",
-   "death": "ت 730 هجرية (1329 ميلادية)",
-   "folios": "222",
-   "kind": "CC BY 4.0",
-   "license": "CC BY 4.0: يُسمح بالاستعمال والبيع مع ذكر المصدر. Credit: ULB Sachsen-Anhalt، مجموعة الجمعية الشرقية الألمانية (DMG)",
-   "price": 90,
-   "sale": true,
-   "topic": "تاريخ وتراجم",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "222",
-   "url": "https://maktabah-zakaria.github.io/kitab/tarikh-wassaf-halle.html",
-   "preview": "",
-   "previews": [],
-   "image": "https://maktabah-zakaria.github.io/img/tarikh-wassaf-halle.webp"
-  },
-  {
    "id": "tawdih-hd136",
    "title": "التوضيح في حل غوامض التنقيح",
    "author": "المحبوبي",
@@ -6845,29 +6687,6 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8zNDMuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NzIwIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/yatimah-dahr-or23b.webp"
-  },
-  {
-   "id": "zad-al-mudhakkirin-halle",
-   "title": "زاد المذكرين",
-   "author": "محمد بن حسن الواعظ",
-   "library": "ULB Sachsen-Anhalt (DMG)",
-   "shelf": "D Pers. Hs. 1",
-   "copied": "1779 م",
-   "copyist": "",
-   "death": "غير مسجل",
-   "folios": "305",
-   "kind": "CC BY 4.0",
-   "license": "CC BY 4.0: يُسمح بالاستعمال والبيع مع ذكر المصدر. Credit: ULB Sachsen-Anhalt، مجموعة الجمعية الشرقية الألمانية (DMG)",
-   "price": 90,
-   "sale": true,
-   "topic": "مواعظ",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "305",
-   "url": "https://maktabah-zakaria.github.io/kitab/zad-al-mudhakkirin-halle.html",
-   "preview": "",
-   "previews": [],
-   "image": "https://maktabah-zakaria.github.io/img/zad-al-mudhakkirin-halle.webp"
   },
   {
    "id": "zahr-al-kimam-hd75",

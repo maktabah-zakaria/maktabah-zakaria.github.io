@@ -1,6 +1,6 @@
 {
-  "total": 201,
-  "sale": 201,
+  "total": 195,
+  "sale": 195,
   "free": 0,
   "libraries": [
     {
@@ -16,16 +16,16 @@
       "count": 50
     },
     {
-      "name": "متحف والترز",
-      "count": 12
-    },
-    {
       "name": "مكتبة جامعة ليدن",
       "count": 10
     },
     {
+      "name": "متحف والترز",
+      "count": 8
+    },
+    {
       "name": "ULB Sachsen-Anhalt (DMG)",
-      "count": 7
+      "count": 5
     }
   ]
 }
