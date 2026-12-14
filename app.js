@@ -2785,7 +2785,8 @@ const state = {
   lib: "all",
   topic: "all",
   sort: "default",
-  author: "all"
+  author: "all",
+  century: "all"
 };
 
 /* ---------- أدوات صغيرة ---------- */
@@ -2890,12 +2891,15 @@ function librariesList() {
     });
 }
 
-function matches(book) {
-  if (state.kind === "sale" && !book.sale) return false;
-  if (state.kind === "free" && book.sale) return false;
-  if (state.lib !== "all" && book.libName !== state.lib) return false;
-  if (state.topic !== "all" && book.topic !== state.topic) return false;
-  if (state.author !== "all" && book.authorName !== state.author) return false;
+function matches(book, skip) {
+  if (skip !== "kind") {
+    if (state.kind === "sale" && !book.sale) return false;
+    if (state.kind === "free" && book.sale) return false;
+  }
+  if (skip !== "lib" && state.lib !== "all" && book.libName !== state.lib) return false;
+  if (skip !== "topic" && state.topic !== "all" && book.topic !== state.topic) return false;
+  if (skip !== "author" && state.author !== "all" && book.authorName !== state.author) return false;
+  if (skip !== "century" && state.century !== "all" && String(centuryBucket(book)) !== state.century) return false;
 
   const query = norm(state.query.trim());
   if (!query) return true;
@@ -2915,6 +2919,15 @@ function centuryOf(book) {
   const roman = text.match(/القرن\s*(\d{1,2})/);
   if (roman) return Number(roman[1]) * 100;
   return 9999;
+}
+
+function centuryBucket(book) {
+  const text = String(book.copied || "");
+  const hijri = text.match(/(\d{2,4})\s*هـ/);
+  if (hijri) return Math.ceil(Number(hijri[1]) / 100);
+  const roman = text.match(/القرن\s*(\d{1,2})/);
+  if (roman) return Number(roman[1]);
+  return 0;
 }
 
 function sortBooks(books) {
@@ -2942,13 +2955,15 @@ function renderTools() {
 
   const libChips = document.getElementById("chips-lib");
   const all = librariesList();
+  const libTotal = BOOKS.filter(function (b) { return matches(b, "lib"); }).length;
   libChips.innerHTML =
-    '<button class="chip" type="button" data-lib="all" aria-pressed="' + String(state.lib === "all") + '">كل المكتبات</button>' +
+    '<button class="chip" type="button" data-lib="all" aria-pressed="' + String(state.lib === "all") + '">كل المكتبات <span class="chip__n">' + libTotal + "</span></button>" +
     all
       .map(function (library) {
+        const n = BOOKS.filter(function (b) { return b.libName === library.name && matches(b, "lib"); }).length;
         return (
           '<button class="chip" type="button" data-lib="' + esc(library.name) + '" aria-pressed="' +
-          String(state.lib === library.name) + '">' + esc(library.name) + " " + library.count + "</button>"
+          String(state.lib === library.name) + '">' + esc(library.name) + ' <span class="chip__n">' + n + "</span></button>"
         );
       })
       .join("");
@@ -2957,16 +2972,43 @@ function renderTools() {
   if (topicChips) {
     const counts = {};
     BOOKS.forEach(function (book) {
+      if (!matches(book, "topic")) return;
       counts[book.topic] = (counts[book.topic] || 0) + 1;
     });
+    const topicTotal = BOOKS.filter(function (b) { return matches(b, "topic"); }).length;
     topicChips.innerHTML =
-      '<button class="chip" type="button" data-topic="all" aria-pressed="' + String(state.topic === "all") + '">كل المواضيع</button>' +
+      '<button class="chip" type="button" data-topic="all" aria-pressed="' + String(state.topic === "all") + '">كل المواضيع <span class="chip__n">' + topicTotal + "</span></button>" +
       Object.keys(counts)
         .sort(function (a, b) { return counts[b] - counts[a]; })
         .map(function (name) {
           return (
             '<button class="chip" type="button" data-topic="' + esc(name) + '" aria-pressed="' +
-            String(state.topic === name) + '">' + esc(name) + " " + counts[name] + "</button>"
+            String(state.topic === name) + '">' + esc(name) + ' <span class="chip__n">' + counts[name] + "</span></button>"
+          );
+        })
+        .join("");
+  }
+
+  const centuryChips = document.getElementById("chips-century");
+  if (centuryChips) {
+    const buckets = {};
+    BOOKS.forEach(function (book) {
+      if (!matches(book, "century")) return;
+      const c = centuryBucket(book);
+      buckets[c] = (buckets[c] || 0) + 1;
+    });
+    const keys = Object.keys(buckets)
+      .map(Number)
+      .filter(function (k) { return k > 0; })
+      .sort(function (a, b) { return a - b; });
+    const centuryTotal = BOOKS.filter(function (b) { return matches(b, "century"); }).length;
+    centuryChips.innerHTML =
+      '<button class="chip" type="button" data-century="all" aria-pressed="' + String(state.century === "all") + '">كل القرون <span class="chip__n">' + centuryTotal + "</span></button>" +
+      keys
+        .map(function (k) {
+          return (
+            '<button class="chip" type="button" data-century="' + k + '" aria-pressed="' +
+            String(state.century === String(k)) + '">ق' + k + 'هـ <span class="chip__n">' + buckets[k] + "</span></button>"
           );
         })
         .join("");
@@ -3009,9 +3051,9 @@ function coverHtml(book, extraClass) {
 
 /* ---------- قسم البيع ---------- */
 
-function shopCardHtml(book) {
+function shopCardHtml(book, i) {
   return (
-    '<a class="book-card" href="./kitab/' + esc(book.id) + '.html" data-book="' + esc(book.id) + '">' +
+    '<a class="book-card" style="--i:' + Math.min(i || 0, 11) + '" href="./kitab/' + esc(book.id) + '.html" data-book="' + esc(book.id) + '">' +
     '<span class="tag tag--sale">للبيع</span>' +
     (book.thumb
       ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" width="400" height="533" /><span class="thumb__lib">' + esc(book.libName) + (book.credit ? " · " + esc(book.credit) : "") + "</span></span>"
@@ -3059,6 +3101,7 @@ function updateStats() {
 
 function renderHome() {
   updateStats();
+  renderNew();
   const grid = document.getElementById("latest-grid");
   if (!grid) return;
   // مختارات: نسختان للبيع ونسخة مجانية، من مكتبات مختلفة
@@ -3082,6 +3125,15 @@ function renderHome() {
         "</button>"
       );
     })
+    .join("");
+}
+
+function renderNew() {
+  const grid = document.getElementById("new-grid");
+  if (!grid) return;
+  grid.innerHTML = BOOKS.slice(-6)
+    .reverse()
+    .map(shopCardHtml)
     .join("");
 }
 
@@ -3312,9 +3364,14 @@ function renderBook(id) {
     "</section>"
   );
 
+  if (window.PREVIEWS && window.PREVIEWS[book.id] && window.PREVIEWS[book.id].length > 1) {
+    parts.push('<section class="preview" data-preview="' + esc(book.id) + '" data-title="' + esc(book.title) + '"></section>');
+  }
+
   parts.push(relatedHtml(book));
 
   host.innerHTML = parts.join("");
+  if (window.ZKPreview) window.ZKPreview.init();
 }
 
 /* ---------- السلة ---------- */
@@ -3506,7 +3563,7 @@ document.addEventListener("click", function (event) {
     return;
   }
 
-  const target = event.target.closest("[data-go], [data-tab], [data-book], [data-add], [data-qty], [data-remove], [data-kind], [data-lib], [data-topic], [data-copy], [data-reset]");
+  const target = event.target.closest("[data-go], [data-tab], [data-book], [data-add], [data-qty], [data-remove], [data-kind], [data-lib], [data-topic], [data-century], [data-copy], [data-reset], [data-tools]");
   if (!target) {
     return;
   }
@@ -3532,12 +3589,28 @@ document.addEventListener("click", function (event) {
     return;
   }
 
+  if (target.dataset.tools) {
+    const panel = document.getElementById("tools-panel");
+    if (!panel) return;
+    const open = panel.classList.toggle("is-open");
+    target.setAttribute("aria-expanded", String(open));
+    document.body.classList.toggle("sheet-open", open);
+    return;
+  }
+
+  if (target.dataset.century) {
+    state.century = target.dataset.century;
+    refresh();
+    return;
+  }
+
   if (target.dataset.reset) {
     state.query = "";
     state.kind = "all";
     state.lib = "all";
     state.topic = "all";
     state.author = "all";
+    state.century = "all";
     document.getElementById("search-input").value = "";
     refresh();
     return;

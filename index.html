@@ -117,8 +117,21 @@
         </div>
         <div class="latest" id="latest-grid"></div>
       </section>
+
+      <section class="block">
+        <div class="block__head">
+          <h2 class="block__title">وصل جديد</h2>
+          <button class="linkish" type="button" data-tab="shop">كل المتجر</button>
+        </div>
+        <div class="grid grid--new" id="new-grid"></div>
+      </section>
     </section>
     <!-- البحث والتصفية: كيخدمو فالقسمين -->
+    <button class="tools__toggle" type="button" data-tools="1" aria-expanded="false" aria-controls="tools-panel">
+      <span class="tools__toggle-ico" aria-hidden="true">≡</span>
+      الفلاتر والترتيب
+    </button>
+
     <div class="tools">
       <div class="search">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
@@ -128,6 +141,7 @@
         <input id="search-input" type="search" placeholder="ابحث في العنوان، المؤلف، أو رقم الحفظ" autocomplete="off" aria-label="بحث" />
       </div>
 
+      <div class="tools__panel" id="tools-panel">
       <div class="chips" id="chips-kind" role="group" aria-label="نوع النسخة">
         <button class="chip" type="button" data-kind="all" aria-pressed="true">الكل</button>
         <button class="chip" type="button" data-kind="sale" aria-pressed="false">للبيع</button>
@@ -137,6 +151,8 @@
       <div class="chips chips--topic" id="chips-topic" role="group" aria-label="الموضوع"></div>
 
       <div class="chips chips--lib" id="chips-lib" role="group" aria-label="المكتبة الحافظة"></div>
+
+      <div class="chips chips--century" id="chips-century" role="group" aria-label="قرن النسخ"></div>
 
       <div class="sortbar">
         <label class="sortbar__field">
@@ -158,6 +174,7 @@
       </div>
 
       <p class="stats" id="stats"></p>
+      </div>
     </div>
 
     <!-- المتجر: النسخ التي يُسمح ببيعها -->
@@ -289,6 +306,8 @@
       <span>مكتبة زكرياء، المغرب.</span>
     </footer>
   </div>
+  <script src="./previews.js?v=1"></script>
+  <script src="./preview.js?v=1"></script>
   <script src="./app.js?v=3a82164"></script>
 </body>
 </html>
