@@ -2828,3 +2828,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   border: 1px solid rgba(169, 130, 47, 0.35);
 }
 .book-card__row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+/* الهيدر فالتيليفون: خانة البحث فسطر بوحدها، بلا ما تزاحم الشعار */
+@media (max-width: 700px) {
+  .topbar__row { flex-wrap: wrap; gap: 8px; }
+  .topsearch { order: 3; flex: 1 1 100%; margin: 6px 0 0; }
+  .topsearch__input { width: 100%; height: 40px; font-size: 13px; }
+  .brand { order: 1; }
+  .cart-button { order: 2; margin-inline-start: auto; }
+  .hero__trust { gap: 4px 10px; }
+  .hero__trust span + span::before { content: "·"; margin-inline-end: 8px; color: var(--gold); }
+}
