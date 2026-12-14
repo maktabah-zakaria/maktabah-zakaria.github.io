@@ -75,4 +75,4 @@ nav a:hover{color:var(--gold)}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 26px}
 .btn.sec{border-color:var(--line);color:var(--ink2)}
 .btn.sec:hover{background:var(--ink2);border-color:var(--ink2);color:#fff}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);gap:16px}.row{grid-template-columns:70px 1fr auto}.row img{width:70px;height:93px}.hctl{margin-inline-start:0}.free{display:none}.ctas{gap:10px}.btn{padding:13px 22px;font-size:14px}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);gap:16px}.row{grid-template-columns:70px 1fr auto}.row img{width:70px;height:93px}.hctl{margin-inline-start:0}.free{display:inline-block;font-size:12px;margin-inline-start:4px}.ctas{gap:10px}.btn{padding:13px 22px;font-size:14px}}
