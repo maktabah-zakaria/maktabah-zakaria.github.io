@@ -2649,6 +2649,74 @@ const BOOKS = [
     credit: "Courtesy of Chester Beatty, Dublin",
     copy: "74 لوحة (نحو 37 ورقة)، نسخ حوالي 1350 م، عربي، في المدح النبوي: الكواكب الدرية للبوصيري، ويليها تخميس البردة للفيومي. صفحة الافتتاح مذهّبة بخط الثلث. رقم الحفظ Ar 4177.",
   },
+  {
+    id: "kawakib-durriya-cbl-4169",
+    title: "الكواكب الدرية في مدح خير البرية",
+    author: "البوصيري، ت 1294 ميلادية",
+    authorName: "البوصيري",
+    death: "ت 1294 م",
+    shelf: "Ar 4169",
+    folios: "35 ورقة (70 لوحة)",
+    copied: "877 هجرية / 1472–1473 م",
+    library: "مكتبة تشستر بيتي، دبلن",
+    libName: "مكتبة تشستر بيتي",
+    city: "دبلن",
+    license: "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
+    kind: "ملك عام (PD)",
+    link: "https://viewer.cbl.ie/viewer/image/Ar_4169/1/LOG_0000/",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "parchment",
+    credit: "Courtesy of Chester Beatty, Dublin",
+    copy: "70 لوحة (نحو 35 ورقة)، نسخ 877 هجرية / 1472–1473 م، بخط النسخ والريحان. نسخة ثانية من الكواكب الدرية، صفحة افتتاح مذهّبة. رقم الحفظ Ar 4169.",
+  },
+  {
+    id: "majmal-al-tawarikh-cbl",
+    title: "مجمل التواريخ والقصص",
+    author: "مؤلف مجهول",
+    authorName: "مؤلف مجهول",
+    death: "",
+    shelf: "Per 322",
+    folios: "136 ورقة (272 لوحة)",
+    copied: "823 هجرية / 1420 م",
+    lang: "fa",
+    library: "مكتبة تشستر بيتي، دبلن",
+    libName: "مكتبة تشستر بيتي",
+    city: "دبلن",
+    license: "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
+    kind: "ملك عام (PD)",
+    link: "https://viewer.cbl.ie/viewer/image/Per_322/1/LOG_0000/",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "parchment",
+    credit: "Courtesy of Chester Beatty, Dublin",
+    copy: "272 لوحة (نحو 136 ورقة)، نسخ 823 هجرية / 1420 م، بالفارسية، في التاريخ العام. رقم الحفظ Per 322.",
+  },
+  {
+    id: "futuh-al-haramayn-lari",
+    title: "فتوح الحرمين",
+    author: "محيي الدين عبد الرحمن اللاري، ت 1527 ميلادية",
+    authorName: "اللاري",
+    death: "ت 1527 م",
+    shelf: "Per 192",
+    folios: "74 ورقة (148 لوحة)",
+    copied: "بين 1525 و1550 م",
+    lang: "fa",
+    library: "مكتبة تشستر بيتي، دبلن",
+    libName: "مكتبة تشستر بيتي",
+    city: "دبلن",
+    license: "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
+    kind: "ملك عام (PD)",
+    link: "https://viewer.cbl.ie/viewer/image/Per_192/1/LOG_0000/",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "parchment",
+    credit: "Courtesy of Chester Beatty, Dublin",
+    copy: "148 لوحة (نحو 74 ورقة)، نسخ بين 1525 و1550 م، بالفارسية بخط النستعليق، في رحلة الحرمين وتاريخهما. رقم الحفظ Per 192.",
+  },
 ];
 
 // تصنيف كل نسخة (يُستعمل في شرائح التصفح)
@@ -2667,6 +2735,9 @@ const TOPIC_MAP = {
   "futuh-ibn-atham-cbl": "تاريخ وتراجم",
   "uyun-al-haqaiq-cbl": "أصول الفقه",
   "kawakib-durriya-busiri-cbl": "مدح نبوي",
+  "kawakib-durriya-cbl-4169": "مدح نبوي",
+  "majmal-al-tawarikh-cbl": "تاريخ وتراجم",
+  "futuh-al-haramayn-lari": "سيرة",
   "jami-tirmidhi": "حديث",
   "masabih-sunna": "حديث",
   "sahih-bukhari-cbl": "حديث",
@@ -2868,6 +2939,9 @@ const THUMBS = {
   "futuh-ibn-atham-cbl": "img/futuh-ibn-atham-cbl.webp",
   "uyun-al-haqaiq-cbl": "img/uyun-al-haqaiq-cbl.webp",
   "kawakib-durriya-busiri-cbl": "img/kawakib-durriya-cbl.webp",
+  "kawakib-durriya-cbl-4169": "img/kawakib-durriya-cbl-4169.webp",
+  "majmal-al-tawarikh-cbl": "img/majmal-al-tawarikh-cbl.webp",
+  "futuh-al-haramayn-lari": "img/futuh-al-haramayn-cbl.webp",
   "usul-fiqh-majhul": "thumbs/cbl-Ar_4397.jpg",
   "uyun-al-tawarikh-19": "thumbs/uyun-al-tawarikh-19.jpg",
   "zad-al-mudhakkirin-halle": "img/zad-al-mudhakkirin-halle.webp",
@@ -2975,6 +3049,8 @@ BOOKS.forEach(function (book) {
   const d = THUMB_DIMS[book.id];
   book.thumbW = d ? d[0] : 400;
   book.thumbH = d ? d[1] : 533;
+  book.lang = book.lang || "ar";
+  book.work = WORK_MAP[book.id] || book.id;
 });
 
 /* ============================================================
@@ -2982,6 +3058,7 @@ BOOKS.forEach(function (book) {
    ============================================================ */
 
 const FORMAT_LABEL = { paper: "ورقي", pdf: "PDF" };
+const LANG_LABEL = { ar: "عربي", fa: "فارسي" };
 
 const state = {
   view: "shop",
@@ -2990,6 +3067,7 @@ const state = {
   customer: { name: "", phone: "", city: "", address: "", note: "" },
   query: "",
   kind: "all",
+  lang: "all",
   lib: "all",
   topic: "all",
   sort: "default",
@@ -3104,6 +3182,7 @@ function matches(book, skip) {
     if (state.kind === "sale" && !book.sale) return false;
     if (state.kind === "free" && book.sale) return false;
   }
+  if (skip !== "lang" && state.lang !== "all" && book.lang !== state.lang) return false;
   if (skip !== "lib" && state.lib !== "all" && book.libName !== state.lib) return false;
   if (skip !== "topic" && state.topic !== "all" && book.topic !== state.topic) return false;
   if (skip !== "author" && state.author !== "all" && book.authorName !== state.author) return false;
@@ -3160,6 +3239,23 @@ function renderTools() {
   document.querySelectorAll("[data-kind]").forEach(function (chip) {
     chip.setAttribute("aria-pressed", String(chip.dataset.kind === state.kind));
   });
+
+  const langChips = document.getElementById("chips-lang");
+  if (langChips) {
+    const langs = ["ar", "fa"].filter(function (code) {
+      return BOOKS.some(function (b) { return b.lang === code; });
+    });
+    langChips.innerHTML =
+      '<button class="chip" type="button" data-lang="all" aria-pressed="' + String(state.lang === "all") + '">كل اللغات</button>' +
+      langs
+        .map(function (code) {
+          const n = BOOKS.filter(function (b) { return b.lang === code && matches(b, "lang"); }).length;
+          return '<button class="chip" type="button" data-lang="' + code + '" aria-pressed="' +
+            String(state.lang === code) + '">' + esc(LANG_LABEL[code] || code) +
+            ' <span class="chip__n">' + n + "</span></button>";
+        })
+        .join("");
+  }
 
   const libChips = document.getElementById("chips-lib");
   const all = librariesList();
@@ -3460,18 +3556,22 @@ function citationText(book) {
 }
 
 // نسخ أخرى من نفس الكتاب (مجموعات محددة بيد، بلا تخمين على العناوين)
-const WORK_GROUPS = [
-  ["mudawwana-sahnun", "mudawwana-ibn-qasim"],
-  ["qanun-ibn-sina-3", "qanun-ibn-sina-qdl"],
-];
+/* العمل الواحد كيجمع عدة نسخ: كل نسخة عندها صفحتها، والصفحة كتوري النسخ الأخرى.
+   الافتراضي: كل مدخل عمل مستقل (book.work = book.id) إلا إلا كان هنا فالخريطة. */
+const WORK_MAP = {
+  "mudawwana-sahnun": "mudawwana-sahnun",
+  "mudawwana-ibn-qasim": "mudawwana-sahnun",
+  "qanun-ibn-sina-3": "qanun-ibn-sina-3",
+  "qanun-ibn-sina-qdl": "qanun-ibn-sina-3",
+  "kawakib-durriya-busiri-cbl": "kawakib-durriya",
+  "kawakib-durriya-cbl-4169": "kawakib-durriya",
+};
 
 function sameWorkBooks(book) {
-  for (var i = 0; i < WORK_GROUPS.length; i++) {
-    if (WORK_GROUPS[i].indexOf(book.id) !== -1) {
-      return WORK_GROUPS[i].filter(function (id) { return id !== book.id; }).map(findBook).filter(Boolean);
-    }
-  }
-  return [];
+  const key = book.work || book.id;
+  return BOOKS.filter(function (other) {
+    return other.id !== book.id && (other.work || other.id) === key;
+  });
 }
 
 function sameWorkHtml(book) {
@@ -3827,6 +3927,12 @@ document.addEventListener("click", function (event) {
     return;
   }
 
+  if (target.dataset.lang) {
+    state.lang = target.dataset.lang;
+    refresh();
+    return;
+  }
+
   if (target.dataset.lib) {
     state.lib = target.dataset.lib;
     refresh();
@@ -3857,6 +3963,7 @@ document.addEventListener("click", function (event) {
   if (target.dataset.reset) {
     state.query = "";
     state.kind = "all";
+    state.lang = "all";
     state.lib = "all";
     state.topic = "all";
     state.author = "all";
