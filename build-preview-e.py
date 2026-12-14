@@ -404,11 +404,13 @@ home = """
 <div class="cat"><b>3. توصلك النسخة</b><span>ملفات الصور كاملة بجودة المكتبة + صفحة تعريف بالمصدر.</span></div>
 <div class="cat"><b>الترخيص واضح</b><span>كل نسخة معاها نص الترخيص اللي كيسمح بالبيع.</span></div>
 <div class="cat"><b>بلا اشتراك</b><span>كتخلّص مرة واحدة، والملف ديالك.</span></div></div></div></section>
+<section class="blk"><div class="wrap"><div class="sh"><h2>أحدث الإضافات</h2><span class="ln"></span><a href="archive.html">كل النسخ (%(n)s) ←</a></div><div class="rows">%(rows16)s</div></div></section>
 <section class="blk"><div class="wrap"><div class="sh"><h2>من نحن</h2><span class="ln"></span><a href="about.html">التفصيل ←</a></div>
 <p>كنجمعو نسخ رقمية من مخطوطات عربية محفوظة في مكتبات عالمية، وكنبيعوها بترخيص كيسمح بالاستعمال التجاري مع ذكر المصدر. %(n)s نسخة من %(nl)s مكتبات و%(nau)s مؤلف، وكل واحدة فيها رقم حفظها وترخيصها ونصها. اللي ما كيسمحش ترخيصه بالبيع ما كاينش هنا.</p></div></section>
 """ % {'site': SITE, 'n': N, 'nl': NLIB, 'nsec': NSEC, 'nau': NAU, 'np': NPRICE,
        'secs': secs_html, 'recent': ''.join(card(b, 0) for b in recent),
        'libs': libs_html, 'cents': cents_html, 'shelf': shelf,
+       'rows16': ''.join(row(x) for x in sorted(books, key=lambda b: -len(b.get('previews') or []))[:16]),
        'perlib': ''.join(card(v[0], 0) for k, v in sorted(libs.items(), key=lambda kv: -len(kv[1]))) + ''.join(card(v[1], 0) for k, v in sorted(libs.items(), key=lambda kv: -len(kv[1]))[:2])}
 
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(
