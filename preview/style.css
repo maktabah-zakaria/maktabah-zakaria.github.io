@@ -2846,3 +2846,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .book-card { grid-template-columns: 104px 1fr; }
   .book-card__title { font-size: 1.04rem; }
 }
+
+/* إصلاح: شبكة المتجر فالتيليفون = عمود واحد */
+@media (max-width: 700px) {
+  .grid { display: grid !important; grid-template-columns: 1fr !important; }
+  .grid > .book-card { flex: none !important; max-width: 100% !important; width: 100% !important; }
+  #latest-grid > .book-card { max-width: 100% !important; }
+}
