@@ -1,6 +1,6 @@
 {
-  "total": 199,
-  "sale": 199,
+  "total": 206,
+  "sale": 206,
   "free": 0,
   "libraries": [
     {
@@ -8,12 +8,12 @@
       "count": 63
     },
     {
-      "name": "مكتبة تشستر بيتي",
-      "count": 50
+      "name": "مكتبة جامعة هايدلبرغ",
+      "count": 51
     },
     {
-      "name": "مكتبة جامعة هايدلبرغ",
-      "count": 48
+      "name": "مكتبة تشستر بيتي",
+      "count": 50
     },
     {
       "name": "متحف والترز",
@@ -24,12 +24,12 @@
       "count": 10
     },
     {
-      "name": "ULB Sachsen-Anhalt (DMG)",
-      "count": 7
+      "name": "مكتبة جامعة ليدن",
+      "count": 9
     },
     {
-      "name": "مكتبة جامعة ليدن",
-      "count": 5
+      "name": "ULB Sachsen-Anhalt (DMG)",
+      "count": 7
     },
     {
       "name": "المكتبة البريطانية (QDL)",
