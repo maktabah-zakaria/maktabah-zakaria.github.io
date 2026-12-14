@@ -27,6 +27,12 @@
 | `icons/` | أيقونات التطبيق (192، 512، maskable، apple-touch) |
 | `card.png` | صورة كبيرة للاستعمال في الإعلانات إن احتجت |
 | `sitemap.xml` و`robots.txt` | ملفات محركات البحث |
+| `archive.html` | فهرس كل النسخ، مرتبة حسب المكتبة وحسب الموضوع |
+| `build-sources.py` | يعدّ النسخ حسب المكتبة ويولّد `sources.json` (جدول المصادر) |
+| `build-archive.py` | يولّد `archive.html` من الكاتالوغ |
+| `build-sitemap.py` | يولّد `sitemap.xml` من الكاتالوغ |
+| `kitab/` | صفحة HTML لكل نسخة (تتولّد بـ`gen_pages.py`) |
+| `thumbs/` و`img/` | صور الأغلفة المحفوظة عندنا |
 
 ---
 
