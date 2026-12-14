@@ -577,9 +577,9 @@ const BOOKS = [
   {
     id: "risala-ibn-abi-zayd",
     title: "الرسالة",
-    author: "ابن أبي زيد القيرواني، ت 386 هجرية (996 ميلادية)",
-    authorName: "ابن أبي زيد القيرواني",
-    death: "ت 386 هجرية (996 ميلادية)",
+    author: "ابن الفخار الجذامي (الشارح)، ونص «الرسالة» لابن أبي زيد داخله",
+    authorName: "ابن الفخار الجذامي",
+    death: "غير معروف",
     shelf: "MS Or 515",
     folios: "204 صفحات",
     copied: "نحو 998 هـ (1590 م)",
@@ -3112,11 +3112,11 @@ const BOOKS = [
     copy: "168 ورقة، نسخ بين القرنين 17 و18 م، شرح مشارق الأنوار في الحديث. رقم الحفظ Cod. Heid. Orient. 175.",
   },
   {
-    id: "risala-ibn-abi-zayd-bsb342",
-    title: "الرسالة (ومعها نصح المقالة في شرحها)",
-    author: "ابن أبي زيد القيرواني، ت 386 هجرية (996 ميلادية)",
-    authorName: "ابن أبي زيد القيرواني",
-    death: "ت 386 هجرية (996 ميلادية)",
+    id: "nash-al-maqala-bsb342",
+    title: "نصح المقالة في شرح الرسالة",
+    author: "ابن الفخار الجذامي (الشارح)، ونص «الرسالة» لابن أبي زيد داخله",
+    authorName: "ابن الفخار الجذامي",
+    death: "غير معروف",
     shelf: "Cod.arab. 342",
     folios: "197 ورقة",
     copied: "893 هـ (1488 م)",
@@ -3131,7 +3131,7 @@ const BOOKS = [
     format: "pdf",
     credit: "Courtesy of Bayerische Staatsbibliothek, München",
     cover: "madder",
-    copy: "197 ورقة، نسخ 893 هجرية (1488 م)، بخط مغربي. النسخة فيها «الرسالة» لابن أبي زيد، ومعها «نصح المقالة في شرح الرسالة»، وسجل المكتبة ينسب الشرح لابن الفخار الجزامي. رقم الحفظ Cod.arab. 342.",
+    copy: "197 ورقة، نسخ 893 هجرية (1488 م)، بخط مغربي. شرح مالكي على «الرسالة» لابن أبي زيد، ونص الرسالة داخل الشرح. سجل المكتبة يعنونه «نصح المقالة في شرح الرسالة». رقم الحفظ Cod.arab. 342.",
   },
   {
     id: "riyad-al-salihin-bsb128",
@@ -3403,11 +3403,11 @@ const TOPIC_MAP = {
   "fath-al-yanbu-hd119": "المذهب المالكي",
   "shifa-hd151": "المذهب المالكي",
   "tuhfat-al-hukkam-hd247": "المذهب المالكي",
-  "risala-ibn-abi-zayd-bsb342": "المذهب المالكي",
+  "nash-al-maqala-bsb342": "المذهب المالكي",
   "riyad-al-salihin-bsb128": "حديث",
-  "faraid-ashnahiya-bsb367": "فقه",
+  "faraid-ashnahiya-bsb367": "فقه شافعي",
   "sahih-muslim-bsb118": "حديث",
-  "tuhfat-sail-bsb358": "فقه",
+  "tuhfat-sail-bsb358": "فقه شافعي",
   "muwatta-shaybani": "المذهب المالكي",
   "qamus-muhit-hd152": "لغة",
   "sharh-alfiyya-muradi-hd161": "نحو",
@@ -3641,7 +3641,7 @@ const THUMBS = {
   "mabariq-azhar-hd175": "img/mabariq-azhar-hd175.webp",
   "bayzara-cbl-3831": "img/bayzara-cbl-3831.webp",
   "tuhfat-al-hukkam-hd247": "img/tuhfat-al-hukkam-hd247.webp",
-  "risala-ibn-abi-zayd-bsb342": "img/risala-ibn-abi-zayd-bsb342.webp",
+  "nash-al-maqala-bsb342": "img/nash-al-maqala-bsb342.webp",
   "riyad-al-salihin-bsb128": "img/riyad-al-salihin-bsb128.webp",
   "faraid-ashnahiya-bsb367": "img/faraid-ashnahiya-bsb367.webp",
   "sahih-muslim-bsb118": "img/sahih-muslim-bsb118.webp",
@@ -3785,7 +3785,7 @@ const THUMB_DIMS = {
   "mabariq-azhar-hd175": [800, 1126],
   "bayzara-cbl-3831": [800, 1261],
   "tuhfat-al-hukkam-hd247": [800, 1133],
-  "risala-ibn-abi-zayd-bsb342": [800, 1254],
+  "nash-al-maqala-bsb342": [800, 1254],
   "riyad-al-salihin-bsb128": [800, 1135],
   "faraid-ashnahiya-bsb367": [800, 1100],
   "sahih-muslim-bsb118": [800, 1150],
@@ -3804,8 +3804,6 @@ const WORK_MAP = {
   "qanun-ibn-sina-qdl": "qanun-ibn-sina-3",
   "kawakib-durriya-busiri-cbl": "kawakib-durriya",
   "kawakib-durriya-cbl-4169": "kawakib-durriya",
-  "risala-ibn-abi-zayd": "risala-ibn-abi-zayd",
-  "risala-ibn-abi-zayd-bsb342": "risala-ibn-abi-zayd",
   "al-shifa-iyad": "al-shifa",
   "shifa-hd151": "al-shifa",
   "kitab-al-bayzarah-or8187": "al-bayzarah",
@@ -3817,7 +3815,7 @@ const SCRIPT_MAP = {
   maghribi: [
     "jami-tirmidhi", "akhbar-al-nisa", "mushaf-maghribi-andalusi",
     "sharh-alfiyyat-ibn-malik-majhul", "qanun-ibn-sina-3", "zahrat-al-as-halle",
-    "dalail-al-khayrat-cbl", "risala-ibn-abi-zayd-bsb342"
+    "dalail-al-khayrat-cbl", "nash-al-maqala-bsb342"
   ],
   kufi: ["mushaf-kufi", "mushaf-kufi-3", "mushaf-kufi-5", "mushaf-walters-w552", "mushaf-walters-w553"],
   nastaliq: ["namadhij-khatt-mir-ali", "baburnama-walters-w596"],
@@ -4216,7 +4214,7 @@ function renderHome() {
   const grid = document.getElementById("latest-grid");
   if (!grid) return;
   // مختارات: نسختان للبيع ونسخة مجانية، من مكتبات مختلفة
-  const picks = ["risala-ibn-abi-zayd-bsb342", "jami-tirmidhi", "al-shifa-iyad"]
+  const picks = ["nash-al-maqala-bsb342", "jami-tirmidhi", "al-shifa-iyad"]
     .map(findBook)
     .filter(Boolean);
   grid.innerHTML = picks
