@@ -2601,3 +2601,19 @@ h1, h2, h3, h4,
   background: var(--panel-soft, #efe5d2);
 }
 .latest-card__img img { display: block; width: 100%; height: auto; }
+
+/* نسخ أخرى من نفس الكتاب */
+.related--work .related__list { display: flex; flex-wrap: wrap; gap: 8px; }
+.related__item {
+  display: block;
+  text-align: right;
+  padding: 9px 12px;
+  border: 1px solid var(--rule-soft);
+  border-radius: 6px;
+  background: #fffdf6;
+  font: inherit;
+  cursor: pointer;
+}
+.related__item:hover { border-color: var(--gold); }
+.related__name { display: block; font-weight: 700; font-size: 0.92rem; color: var(--ink); }
+.related__meta { display: block; margin-top: 2px; font-size: 0.76rem; color: var(--ink-2); }

@@ -3,7 +3,7 @@
    والصور وحدها تُخدَم من الكاش أولاً (cache-first) حيت ما كتتبدلش.
    إلا بدلت شي حاجة فالموقع، بدل رقم النسخة هنا (v17 → v18). */
 
-const CACHE_NAME = "zk-bookshop-v30";
+const CACHE_NAME = "zk-bookshop-v31";
 
 const PRECACHE = [
   "./",

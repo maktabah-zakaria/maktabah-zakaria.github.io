@@ -3025,6 +3025,40 @@ function citationText(book) {
   return book.title + "، " + book.author + "، " + book.libName + shelf + (book.link ? ". " + ltr(book.link) : ".");
 }
 
+// نسخ أخرى من نفس الكتاب (مجموعات محددة بيد، بلا تخمين على العناوين)
+const WORK_GROUPS = [
+  ["mudawwana-sahnun", "mudawwana-ibn-qasim"],
+];
+
+function sameWorkBooks(book) {
+  for (var i = 0; i < WORK_GROUPS.length; i++) {
+    if (WORK_GROUPS[i].indexOf(book.id) !== -1) {
+      return WORK_GROUPS[i].filter(function (id) { return id !== book.id; }).map(findBook).filter(Boolean);
+    }
+  }
+  return [];
+}
+
+function sameWorkHtml(book) {
+  const items = sameWorkBooks(book);
+  if (!items.length) return "";
+  return (
+    '<section class="related related--work">' +
+    '<h3 class="related__title">نسخ أخرى من نفس الكتاب</h3>' +
+    '<div class="related__list">' +
+    items.map(function (other) {
+      return (
+        '<button class="related__item" type="button" data-book="' + esc(other.id) + '">' +
+        '<span class="related__name">' + esc(other.title) + '</span>' +
+        '<span class="related__meta">' + esc(other.libName) + (other.shelf ? " · " + esc(other.shelf) : "") + '</span>' +
+        '</button>'
+      );
+    }).join("") +
+    '</div>' +
+    '</section>'
+  );
+}
+
 function relatedHtml(book) {
   const items = BOOKS.filter(function (other) {
     return other.id !== book.id && other.libName === book.libName;
@@ -3150,6 +3184,8 @@ function renderBook(id) {
   parts.push(relatedHtml(book));
 
   host.innerHTML = parts.join("");
+  const workBox = document.getElementById("work-copies");
+  if (workBox) workBox.innerHTML = sameWorkHtml(book);
   if (window.ZKPreview) window.ZKPreview.init();
 }
 
