@@ -5,30 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>مكتبة زكرياء، نسخ رقمية من المخطوطات</title>
   <meta name="description" content="فهرس نسخ رقمية من المخطوطات: نسخ للبيع، ومكتبة مجانية من مكتبات العالم. الطلب عبر واتساب." />
-
   <meta name="theme-color" content="#f3eada" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
-
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="مكتبة زكرياء" />
-
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
   <div class="shell">
 
-    <!-- الشريط العلوي: اسم المتجر وزر السلة -->
     <header class="topbar">
       <div class="topbar__row">
-        <div class="brand">
+        <a class="brand" href="./index.html">
           <span class="brand__name" id="store-name">مكتبة زكرياء</span>
-          <span class="brand__tag">نسخ رقمية من المخطوطات، والطلب عبر واتساب</span>
-        </div>
-        <button class="cart-button" type="button" data-go="cart">
+          <span class="brand__tag">نسخ رقمية من المخطوطات</span>
+        </a>
+        <button class="cart-button" type="button" data-go="cart" aria-label="السلة">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <path d="M6 7h12l-1.2 12.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z" />
             <path d="M9 7V6a3 3 0 0 1 6 0v1" />
@@ -37,6 +32,14 @@
           <span class="cart-button__count" id="cart-count">0</span>
         </button>
       </div>
+
+      <nav class="mainnav" aria-label="التنقل">
+        <button class="mainnav__item" type="button" data-tab="home">الرئيسية</button>
+        <button class="mainnav__item" type="button" data-tab="shop">المتجر <span class="mainnav__count" id="shop-count">3</span></button>
+        <button class="mainnav__item" type="button" data-tab="library">المكتبة <span class="mainnav__count" id="library-count">16</span></button>
+        <a class="mainnav__item" href="./about.html">من نحن</a>
+        <a class="mainnav__item" href="./contact.html">اتصل بنا</a>
+      </nav>
 
       <div class="ornament" aria-hidden="true">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1">
@@ -47,18 +50,49 @@
       </div>
     </header>
 
-    <!-- قسمان: المتجر والمكتبة -->
-    <nav class="tabs" aria-label="أقسام المتجر">
-      <button class="tab" type="button" data-tab="shop" aria-pressed="true">
-        المتجر
-        <span class="tab__count" id="shop-count">3</span>
-      </button>
-      <button class="tab" type="button" data-tab="library" aria-pressed="false">
-        المكتبة
-        <span class="tab__count" id="library-count">16</span>
-      </button>
-    </nav>
+    <section id="view-home">
+      <div class="hero">
+        <p class="hero__kicker">مكتبة رقمية مغربية</p>
+        <h1 class="hero__title">نسخ من المخطوطات، موثقة من مكتبات العالم</h1>
+        <p class="hero__text">
+          فهرس من 19 نسخة رقمية: ثلاث نسخ للبيع، وست عشرة نسخة مجانية تُحمَّل من المكتبة التي تحفظها.
+          لكل نسخة اسم المكتبة ورقم حفظها وترخيصها.
+        </p>
+        <div class="hero__actions">
+          <button class="button button--primary" type="button" data-tab="shop">تصفح المتجر</button>
+          <button class="button button--ghost" type="button" data-tab="library">المكتبة المجانية</button>
+        </div>
+      </div>
 
+      <section class="block">
+        <h2 class="block__title">كيف يعمل الطلب</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <span class="step__title">تختار النسخة</span>
+            <span class="step__text">من المتجر، وتضيفها إلى السلة.</span>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <span class="step__title">ترسل الطلب على واتساب</span>
+            <span class="step__text">السلة تصير رسالة جاهزة فيها الكتب والمجموع.</span>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <span class="step__title">نرسل لك الملف</span>
+            <span class="step__text">بعد تأكيد الطلب، على نفس رقم واتساب.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block">
+        <div class="block__head">
+          <h2 class="block__title">مختارات من الفهرس</h2>
+          <button class="linkish" type="button" data-tab="library">الفهرس كامل</button>
+        </div>
+        <div class="latest" id="latest-grid"></div>
+      </section>
+    </section>
     <!-- البحث والتصفية: كيخدمو فالقسمين -->
     <div class="tools">
       <div class="search">
@@ -193,12 +227,21 @@
       </p>
     </section>
 
+
     <footer class="footer">
+      <nav class="footer__nav" aria-label="روابط">
+        <a href="./index.html">الرئيسية</a>
+        <a href="./index.html#shop">المتجر</a>
+        <a href="./index.html#library">المكتبة</a>
+        <a href="./about.html">من نحن</a>
+        <a href="./contact.html">اتصل بنا</a>
+        <a href="./faq.html">الأسئلة الشائعة</a>
+        <a href="./terms.html">الشروط والخصوصية</a>
+      </nav>
       <span>نسخ المخطوطات تُحمَّل من المكتبات المذكورة عند كل نسخة. ملفات PDF المدفوعة تُرسل بعد تأكيد الطلب.</span>
       <span>مكتبة زكرياء، المغرب.</span>
     </footer>
   </div>
-
   <script src="./app.js"></script>
 </body>
 </html>

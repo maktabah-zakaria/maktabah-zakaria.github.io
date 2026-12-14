@@ -556,6 +556,35 @@ function shopCardHtml(book) {
   );
 }
 
+/* ---------- الرئيسية ---------- */
+
+function renderHome() {
+  const grid = document.getElementById("latest-grid");
+  if (!grid) return;
+  // مختارات: نسختان للبيع ونسخة مجانية، من مكتبات مختلفة
+  const picks = ["jami-tirmidhi", "itqan-suyuti", "muwatta-malik"]
+    .map(findBook)
+    .filter(Boolean);
+  grid.innerHTML = picks
+    .map(function (book) {
+      const tail = book.sale
+        ? '<span class="latest-card__row">' +
+          '<span class="latest-card__price">' + money(book.price) + "</span>" +
+          '<span class="latest-card__free latest-card__free--sale">للبيع · ' + esc(FORMAT_LABEL[book.format]) + "</span>" +
+          "</span>"
+        : '<span class="latest-card__free">مجاني · تحميل من المكتبة</span>';
+      return (
+        '<button class="latest-card" type="button" data-book="' + esc(book.id) + '">' +
+        '<span class="latest-card__title">' + esc(book.title) + "</span>" +
+        '<span class="latest-card__author">' + esc(book.authorName) + "</span>" +
+        '<span class="latest-card__meta">' + esc(book.libName) + (book.shelf ? " · " + esc(book.shelf) : "") + "</span>" +
+        tail +
+        "</button>"
+      );
+    })
+    .join("");
+}
+
 function renderShop() {
   const grid = document.getElementById("shop-grid");
   const list = visible(saleBooks());
@@ -901,9 +930,12 @@ function validate() {
 
 /* ---------- التنقل ---------- */
 
-const VIEWS = ["shop", "library", "book", "cart", "checkout"];
+const VIEWS = ["home", "shop", "library", "book", "cart", "checkout"];
 
 function showView(view) {
+  if (!document.getElementById("view-home")) {
+    return;
+  }
   state.view = view;
   VIEWS.forEach(function (name) {
     document.getElementById("view-" + name).hidden = name !== view;
@@ -916,7 +948,9 @@ function showView(view) {
   renderTools();
   window.scrollTo(0, 0);
 
-  if (view === "shop") {
+  if (view === "home") {
+    renderHome();
+  } else if (view === "shop") {
     renderShop();
   } else if (view === "library") {
     renderLibrary();
@@ -931,7 +965,9 @@ function showView(view) {
 
 function refresh() {
   renderTools();
-  if (state.view === "shop") {
+  if (state.view === "home") {
+    renderHome();
+  } else if (state.view === "shop") {
     renderShop();
   } else if (state.view === "library") {
     renderLibrary();
@@ -1077,10 +1113,18 @@ document.getElementById("copy-order").addEventListener("click", function () {
   }
 });
 
-// تشغيل
-document.getElementById("store-name").textContent = STORE_NAME;
-document.getElementById("cart-count").textContent = cartCount();
-showView("shop");
+// تشغيل: غير فالصفحة الرئيسية ديال المتجر (الصفحات الثابتة ما فيهاش العرض)
+const isApp = Boolean(document.getElementById("view-home"));
+
+if (isApp) {
+  document.getElementById("store-name").textContent = STORE_NAME;
+  document.getElementById("cart-count").textContent = cartCount();
+
+  // روابط عميقة: index.html#shop / #library / #cart
+  const startView = (location.hash || "").replace("#", "");
+  const allowed = ["shop", "library", "cart"];
+  showView(allowed.indexOf(startView) !== -1 ? startView : "home");
+}
 
 // تسجيل ملف الخدمة: يخلي المتجر يفتح بلا إنترنت ويقبل التثبيت على الهاتف.
 if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {

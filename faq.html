@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>الأسئلة الشائعة | مكتبة زكرياء</title>
+  <meta name="description" content="أسئلة شائعة حول الملفات، إعادة التحميل، والإرجاع." />
+  <meta name="theme-color" content="#f3eada" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="مكتبة زكرياء" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="shell">
+
+    <header class="topbar">
+      <div class="topbar__row">
+        <a class="brand" href="./index.html">
+          <span class="brand__name">مكتبة زكرياء</span>
+          <span class="brand__tag">نسخ رقمية من المخطوطات</span>
+        </a>
+        <a class="cart-button" href="./index.html#cart" id="cart-link" aria-label="السلة">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 7h12l-1.2 12.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z" />
+            <path d="M9 7V6a3 3 0 0 1 6 0v1" />
+          </svg>
+          <span>السلة</span>
+          <span class="cart-button__count" id="cart-count">0</span>
+        </a>
+      </div>
+
+      <nav class="mainnav" aria-label="التنقل">
+        <a class="mainnav__item" href="./index.html">الرئيسية</a>
+        <a class="mainnav__item" href="./index.html#shop">المتجر</a>
+        <a class="mainnav__item" href="./index.html#library">المكتبة</a>
+        <a class="mainnav__item" href="./about.html" aria-current="page">من نحن</a>
+        <a class="mainnav__item" href="./contact.html">اتصل بنا</a>
+      </nav>
+
+      <div class="ornament" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1">
+          <rect x="4.6" y="4.6" width="14.8" height="14.8" />
+          <rect x="4.6" y="4.6" width="14.8" height="14.8" transform="rotate(45 12 12)" />
+          <circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none" />
+        </svg>
+      </div>
+    </header>
+
+    <main class="page">
+      <h1 class="page__title">الأسئلة الشائعة</h1>
+
+      <details class="faq" open>
+        <summary class="faq__q">هل الملفات أصلية؟</summary>
+        <p class="faq__a">لا. الملفات نسخ رقمية من النسخ المحفوظة في المكتبات المذكورة عند كل كتاب، وليست النسخ الورقية الأصلية. كل بطاقة تذكر المكتبة ورقم الحفظ، ورابط النسخة في تلك المكتبة.</p>
+      </details>
+
+      <details class="faq">
+        <summary class="faq__q">كيف يصلني الملف بعد الطلب؟</summary>
+        <p class="faq__a">بعد تأكيد الطلب في واتساب نرسل لك ملف PDF على نفس الرقم. الطلب يمرّ أولاً إلى واتساب كرسالة جاهزة فيها الكتب والمجموع.</p>
+      </details>
+
+      <details class="faq">
+        <summary class="faq__q">هل يمكنني إعادة التحميل لاحقاً؟</summary>
+        <p class="faq__a">نعم. الملف الذي أرسلناه يبقى في محادثة واتساب، وإن ضاع أو حُذف اكتب لنا ونعيد إرساله. أما نسخ المكتبة المجانية فتُحمَّل مباشرة من موقع المكتبة في أي وقت.</p>
+      </details>
+
+      <details class="faq">
+        <summary class="faq__q">هل هناك حق الإرجاع؟</summary>
+        <p class="faq__a">الملفات الرقمية لا تُرجع بعد إرسالها. إن وصل الملف ناقصاً أو مخالفاً لوصفه نستبدله أو نعيد الثمن، وتُراجع الحالة في واتساب قبل أي اتفاق.</p>
+      </details>
+
+      <details class="faq">
+        <summary class="faq__q">من أين تأتي النسخ؟</summary>
+        <p class="faq__a">من مكتبات عالمية موثقة، مثل المكتبة الوطنية الفرنسية، وجامعة برينستون، ومكتبة السليمانية، والمكتبة الظاهرية، والمكتبة الوطنية النمساوية. كل نسخة مذكورة بمكتبتها ورقم حفظها وترخيصها.</p>
+      </details>
+
+      <details class="faq">
+        <summary class="faq__q">لماذا بعض النسخ مجانية وبعضها بثمن؟</summary>
+        <p class="faq__a">لأن الترخيص هو الفيصل: النسخة التي يسمح ترخيصها بالبيع نعرضها في المتجر، وما لا يسمح بذلك يبقى مجاناً مع رابط التحميل من المكتبة الأصلية.</p>
+      </details>
+    </main>
+
+    <footer class="footer">
+      <nav class="footer__nav" aria-label="روابط">
+        <a href="./index.html">الرئيسية</a>
+        <a href="./index.html#shop">المتجر</a>
+        <a href="./index.html#library">المكتبة</a>
+        <a href="./about.html">من نحن</a>
+        <a href="./contact.html">اتصل بنا</a>
+        <a href="./faq.html">الأسئلة الشائعة</a>
+        <a href="./terms.html">الشروط والخصوصية</a>
+      </nav>
+      <span>نسخ المخطوطات تُحمَّل من المكتبات المذكورة عند كل نسخة. ملفات PDF المدفوعة تُرسل بعد تأكيد الطلب.</span>
+      <span>مكتبة زكرياء، المغرب.</span>
+    </footer>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
