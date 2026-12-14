@@ -1,0 +1,1090 @@
+/* ============================================================
+   مكتبة زكرياء: بيانات النسخ، ومنطق المتجر.
+   كل النسخ هنا: العناوين، المؤلفون، أرقام الحفظ، المكتبات،
+   التراخيص، والروابط. ما كتبيعش إلا النسخة اللي ترخيصها
+   كيسمح بالبيع، والباقي كيتحمّل من المكتبة مجاناً.
+   ============================================================ */
+
+// ← رقم واتساب مؤقت، بدّله برقمك
+const WHATSAPP_NUMBER = "212713147521";
+
+// ← اسم المتجر
+const STORE_NAME = "مكتبة زكرياء";
+
+const BOOKS = [
+  {
+    id: "muwatta-malik",
+    title: "الموطأ",
+    author: "مالك بن أنس، ت 179 هجرية (795 ميلادية)",
+    authorName: "مالك بن أنس",
+    death: "ت 179 هجرية (795 ميلادية)",
+    shelf: "Arabe 675",
+    folios: "154",
+    copied: "726 هـ (1326 م)",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b10892290t",
+    sale: false,
+    copy: "رقّ أندلسي، نسخ 726 هجرية (1326 ميلادية)، 154 ورقة، عناوين مذهّبة. رقم الحفظ Arabe 675.",
+  },
+  {
+    id: "muwatta-qanabi",
+    title: "الموطأ، رواية القعنبي",
+    author: "مالك بن أنس، ت 179 هجرية (795 ميلادية)",
+    authorName: "مالك بن أنس",
+    death: "ت 179 هجرية (795 ميلادية)",
+    shelf: "Cârullah 428",
+    folios: "",
+    copied: "802 هـ (1400 م)",
+    library: "مكتبة السليمانية، إستانبول",
+    libName: "مكتبة السليمانية",
+    city: "إستانبول",
+    license: "الترخيص غير متحقق، ولا يوجد رابط رقمي.",
+    kind: "غير متحقق",
+    link: "",
+    sale: false,
+    copy: "Cârullah 428، نسخ 802 هجرية (1400 ميلادية). النسخة الوحيدة الباقية من هذه الرواية.",
+  },
+  {
+    id: "muwatta-shaybani",
+    title: "الموطأ، رواية محمد بن الحسن الشيباني",
+    author: "مالك بن أنس، ت 179 هجرية (795 ميلادية)",
+    authorName: "مالك بن أنس",
+    death: "ت 179 هجرية (795 ميلادية)",
+    shelf: "أحمد الثالث 526",
+    folios: "239",
+    copied: "",
+    library: "مكتبة أحمد الثالث، طوپقاپي، إستانبول",
+    libName: "مكتبة أحمد الثالث، طوپقاپي",
+    city: "إستانبول",
+    license: "الترخيص غير متحقق، ولا يوجد رابط رقمي.",
+    kind: "غير متحقق",
+    link: "",
+    sale: false,
+    copy: "أحمد الثالث، رقم الحفظ 526، 239 ورقة، نسخ عمر بن مهدي.",
+  },
+  {
+    id: "muwatta-zuhri",
+    title: "الموطأ، رواية أبي مصعب الزهري",
+    author: "مالك بن أنس، ت 179 هجرية (795 ميلادية)",
+    authorName: "مالك بن أنس",
+    death: "ت 179 هجرية (795 ميلادية)",
+    shelf: "",
+    folios: "319",
+    copied: "",
+    library: "المكتبة غير محددة في المصادر",
+    libName: "غير محددة في المصادر",
+    city: "",
+    license: "الترخيص غير متحقق، ولا يوجد رابط رقمي.",
+    kind: "غير متحقق",
+    link: "",
+    sale: false,
+    copy: "319 ورقة، النسخة التي تُنشر عند الباحثين.",
+  },
+  {
+    id: "muwatta-bukayr",
+    title: "الموطأ، رواية يحيى بن بكير",
+    author: "مالك بن أنس، ت 179 هجرية (795 ميلادية)",
+    authorName: "مالك بن أنس",
+    death: "ت 179 هجرية (795 ميلادية)",
+    shelf: "",
+    folios: "426",
+    copied: "",
+    library: "المكتبة الظاهرية، دمشق",
+    libName: "المكتبة الظاهرية",
+    city: "دمشق",
+    license: "الترخيص غير متحقق، ولا يوجد رابط رقمي.",
+    kind: "غير متحقق",
+    link: "",
+    sale: false,
+    copy: "426 ورقة، من المكتبة الظاهرية بدمشق.",
+  },
+  {
+    id: "muwatta-papyrus",
+    title: "بردية الموطأ (PERF 731)",
+    author: "مالك بن أنس، ت 179 هجرية (795 ميلادية)",
+    authorName: "مالك بن أنس",
+    death: "ت 179 هجرية (795 ميلادية)",
+    shelf: "PERF 731",
+    folios: "",
+    copied: "القرن 2 هـ",
+    library: "المكتبة الوطنية النمساوية، فيينا",
+    libName: "المكتبة الوطنية النمساوية",
+    city: "فيينا",
+    license: "الترخيص غير متحقق، ولا يوجد رابط رقمي.",
+    kind: "غير متحقق",
+    link: "",
+    sale: false,
+    copy: "قطعة بردية من النصف الثاني للقرن الثاني الهجري، باب الترهيب في الصدقة.",
+  },
+  {
+    id: "tarikh-baghdad",
+    title: "تاريخ بغداد",
+    author: "الخطيب البغدادي، ت 463 هجرية (1071 ميلادية)",
+    authorName: "الخطيب البغدادي",
+    death: "ت 463 هجرية (1071 ميلادية)",
+    shelf: "Arabe 2128",
+    folios: "",
+    copied: "633 هـ (1235 م)",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b10035158b",
+    sale: false,
+    copy: "المجلد الأول، نسخ 633 هجرية (1235 ميلادية)، مقابَل بعناية. رقم الحفظ Arabe 2128.",
+  },
+  {
+    id: "sahih-bukhari",
+    title: "صحيح البخاري",
+    author: "محمد بن إسماعيل البخاري، ت 256 هجرية (870 ميلادية)",
+    authorName: "محمد بن إسماعيل البخاري",
+    death: "ت 256 هجرية (870 ميلادية)",
+    shelf: "Arabe 687",
+    folios: "",
+    copied: "القرن 13 م",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b110004709",
+    sale: false,
+    copy: "نسخة من القرن 13 الميلادي، 3 مجلدات. رقم الحفظ Arabe 687.",
+  },
+  {
+    id: "sahih-muslim",
+    title: "صحيح مسلم",
+    author: "مسلم بن الحجاج، ت 261 هجرية (875 ميلادية)",
+    authorName: "مسلم بن الحجاج",
+    death: "ت 261 هجرية (875 ميلادية)",
+    shelf: "Arabe 704",
+    folios: "",
+    copied: "غير مؤرخة",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b11000485z",
+    sale: false,
+    copy: "نسخة غير مؤرخة، رقم الحفظ Arabe 704.",
+  },
+  {
+    id: "sunan-ibn-maja",
+    title: "سنن ابن ماجه",
+    author: "ابن ماجه القزويني، ت 273 هجرية (887 ميلادية)",
+    authorName: "ابن ماجه القزويني",
+    death: "ت 273 هجرية (887 ميلادية)",
+    shelf: "Arabe 706",
+    folios: "301",
+    copied: "14 ذي الحجة 730 هـ",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b11000313s",
+    sale: false,
+    copy: "نسخ 14 ذي الحجة 730 هجرية، 301 ورقة. رقم الحفظ Arabe 706.",
+  },
+  {
+    id: "sunan-abi-dawud",
+    title: "سنن أبي داود",
+    author: "أبو داود السجستاني، ت 275 هجرية (889 ميلادية)",
+    authorName: "أبو داود السجستاني",
+    death: "ت 275 هجرية (889 ميلادية)",
+    shelf: "Arabe 707",
+    folios: "",
+    copied: "القرن 12 م",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b11000355b",
+    sale: false,
+    copy: "نسخة من القرن 12 الميلادي. رقم الحفظ Arabe 707.",
+  },
+  {
+    id: "jami-tirmidhi",
+    title: "الجامع الكبير (سنن الترمذي)",
+    author: "أبو عيسى الترمذي، ت 279 هجرية (892 ميلادية)",
+    authorName: "أبو عيسى الترمذي",
+    death: "ت 279 هجرية (892 ميلادية)",
+    shelf: "Garrett no. 1322Y",
+    folios: "54",
+    copied: "516 هـ، دمشق",
+    library: "جامعة برينستون، الولايات المتحدة",
+    libName: "جامعة برينستون",
+    city: "الولايات المتحدة",
+    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح.",
+    kind: "ملك عام (PDM)",
+    link: "https://search.digital-scriptorium.org/catalog/DS17325",
+    sale: true,
+    price: 120,
+    format: "pdf",
+    cover: "leather",
+    copy: "الجزء الثاني، نسخ 516 هجرية بدمشق، خط مغربي، 54 ورقة. Garrett no. 1322Y.",
+  },
+  {
+    id: "kashshaf",
+    title: "الكشاف عن حقائق التنزيل",
+    author: "الزمخشري، ت 538 هجرية (1144 ميلادية)",
+    authorName: "الزمخشري",
+    death: "ت 538 هجرية (1144 ميلادية)",
+    shelf: "Arabe 6796",
+    folios: "",
+    copied: "726 هـ",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b100301234",
+    sale: false,
+    copy: "نسخ 726 هجرية. رقم الحفظ Arabe 6796.",
+  },
+  {
+    id: "ihkam-amidi",
+    title: "الإحكام في أصول الأحكام",
+    author: "سيف الدين الآمدي، ت 631 هجرية (1233 ميلادية)",
+    authorName: "سيف الدين الآمدي",
+    death: "ت 631 هجرية (1233 ميلادية)",
+    shelf: "Arabe 791",
+    folios: "289",
+    copied: "القرن 15 م",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b11000554n",
+    sale: false,
+    copy: "نسخة من القرن 15 الميلادي، 289 ورقة. رقم الحفظ Arabe 791.",
+  },
+  {
+    id: "jami-qurtubi",
+    title: "الجامع لأحكام القرآن",
+    author: "القرطبي، ت 671 هجرية (1273 ميلادية)",
+    authorName: "القرطبي",
+    death: "ت 671 هجرية (1273 ميلادية)",
+    shelf: "Garrett no. 650H",
+    folios: "231",
+    copied: "شوال 720 هـ (1320 م)",
+    library: "جامعة برينستون، الولايات المتحدة",
+    libName: "جامعة برينستون",
+    city: "الولايات المتحدة",
+    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح.",
+    kind: "ملك عام (PDM)",
+    link: "https://search.digital-scriptorium.org/catalog/DS2364",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "parchment",
+    copy: "الجزء الثاني، نسخ شوال 720 هجرية (1320 ميلادية)، 231 ورقة. Garrett no. 650H.",
+  },
+  {
+    id: "minhaj-talibin",
+    title: "منهاج الطالبين",
+    author: "يحيى النووي، ت 676 هجرية (1277 ميلادية)",
+    authorName: "يحيى النووي",
+    death: "ت 676 هجرية (1277 ميلادية)",
+    shelf: "Arabe 4546",
+    folios: "",
+    copied: "940 هـ (1533 م)",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b11004015x",
+    sale: false,
+    copy: "نسخ 940 هجرية (1533 ميلادية). رقم الحفظ Arabe 4546.",
+  },
+  {
+    id: "tahdhib-kamal",
+    title: "تهذيب الكمال في أسماء الرجال",
+    author: "جمال الدين المزي، ت 742 هجرية (1341 ميلادية)",
+    authorName: "جمال الدين المزي",
+    death: "ت 742 هجرية (1341 ميلادية)",
+    shelf: "Arabe 2091",
+    folios: "",
+    copied: "القرن 14 م",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b110026394",
+    sale: false,
+    copy: "مجلد من القرن 14 الميلادي. رقم الحفظ Arabe 2091.",
+  },
+  {
+    id: "fath-al-bari",
+    title: "فتح الباري بشرح صحيح البخاري",
+    author: "ابن حجر العسقلاني، ت 852 هجرية (1449 ميلادية)",
+    authorName: "ابن حجر العسقلاني",
+    death: "ت 852 هجرية (1449 ميلادية)",
+    shelf: "Arabe 697",
+    folios: "355",
+    copied: "شعبان 1001 هـ (1592 م)",
+    library: "المكتبة الوطنية الفرنسية، باريس",
+    libName: "المكتبة الوطنية الفرنسية",
+    city: "باريس",
+    license: "ملك عام: الاستعمال غير التجاري مجاني بذكر المصدر.",
+    kind: "ملك عام",
+    link: "https://gallica.bnf.fr/ark:/12148/btv1b11000478w",
+    sale: false,
+    copy: "نسخ شعبان 1001 هجرية (1592 ميلادية)، 355 ورقة. رقم الحفظ Arabe 697.",
+  },
+  {
+    id: "itqan-suyuti",
+    title: "الإتقان في علوم القرآن",
+    author: "جلال الدين السيوطي، ت 911 هجرية (1505 ميلادية)",
+    authorName: "جلال الدين السيوطي",
+    death: "ت 911 هجرية (1505 ميلادية)",
+    shelf: "Garrett no. 1232Y",
+    folios: "",
+    copied: "878 هـ (1474 م)",
+    library: "جامعة برينستون، الولايات المتحدة",
+    libName: "جامعة برينستون",
+    city: "الولايات المتحدة",
+    license: "ملك عام (Public Domain Mark): بلا إذن وبلا رسوم، والبيع مسموح.",
+    kind: "ملك عام (PDM)",
+    link: "https://search.digital-scriptorium.org/catalog/DS26484",
+    sale: true,
+    price: 80,
+    format: "pdf",
+    cover: "madder",
+    copy: "نسخ 878 هجرية (1474 ميلادية)، أي في حياة المؤلف. Garrett no. 1232Y.",
+  }
+];
+
+/* ============================================================
+   منطق المتجر: البحث، التصفية، صفحة النسخة، السلة، والطلب.
+   ============================================================ */
+
+const FORMAT_LABEL = { paper: "ورقي", pdf: "PDF" };
+
+const state = {
+  view: "shop",
+  currentId: null,
+  cart: {},
+  customer: { name: "", phone: "", city: "", address: "", note: "" },
+  query: "",
+  kind: "all",
+  lib: "all"
+};
+
+/* ---------- أدوات صغيرة ---------- */
+
+function esc(value) {
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function money(amount) {
+  return amount + " د.م";
+}
+
+// وصف النسخة بلا الجملة الأخيرة اللي كتذكر رقم الحفظ (رقم الحفظ كيبان فبطاقة النسخة)
+function displayCopy(book) {
+  return String(book.copy)
+    .replace(/\s*(رقم الحفظ[^.]*\.|Garrett no\.[^.]*\.)\s*$/, "")
+    .trim();
+}
+
+function findBook(id) {
+  return BOOKS.find(function (book) {
+    return book.id === id;
+  });
+}
+
+function saleBooks() {
+  return BOOKS.filter(function (book) {
+    return book.sale;
+  });
+}
+
+function libraryBooks() {
+  return BOOKS.filter(function (book) {
+    return !book.sale;
+  });
+}
+
+function cartItems() {
+  return Object.keys(state.cart)
+    .map(function (id) {
+      return { book: findBook(id), qty: state.cart[id] };
+    })
+    .filter(function (item) {
+      return item.book && item.qty > 0;
+    });
+}
+
+function cartCount() {
+  return cartItems().reduce(function (sum, item) {
+    return sum + item.qty;
+  }, 0);
+}
+
+function cartTotal() {
+  return cartItems().reduce(function (sum, item) {
+    return sum + item.book.price * item.qty;
+  }, 0);
+}
+
+function hasPdf() {
+  return cartItems().some(function (item) {
+    return item.book.format === "pdf";
+  });
+}
+
+function needsAddress() {
+  return cartItems().some(function (item) {
+    return item.book.format === "paper";
+  });
+}
+
+/* ---------- البحث والتصفية ---------- */
+
+// تجاهل التشكيل وأشكال الألف، باش البحث يلقى الكلمة كيفما كُتبت
+function norm(text) {
+  return String(text)
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, "")
+    .replace(/[أإآٱ]/g, "ا")
+    .replace(/ى/g, "ي")
+    .replace(/ة/g, "ه")
+    .toLowerCase();
+}
+
+function librariesList() {
+  const map = {};
+  BOOKS.forEach(function (book) {
+    if (!map[book.libName]) {
+      map[book.libName] = { name: book.libName, count: 0 };
+    }
+    map[book.libName].count += 1;
+  });
+  return Object.keys(map)
+    .map(function (key) {
+      return map[key];
+    })
+    .sort(function (a, b) {
+      return b.count - a.count;
+    });
+}
+
+function matches(book) {
+  if (state.kind === "sale" && !book.sale) return false;
+  if (state.kind === "free" && book.sale) return false;
+  if (state.lib !== "all" && book.libName !== state.lib) return false;
+
+  const query = norm(state.query.trim());
+  if (!query) return true;
+
+  const haystack = norm(
+    [book.title, book.authorName, book.author, book.shelf, book.library, book.copied, book.copy].join(" ")
+  );
+  return haystack.indexOf(query) !== -1;
+}
+
+function visible(books) {
+  return books.filter(matches);
+}
+
+function renderTools() {
+  document.querySelectorAll("[data-kind]").forEach(function (chip) {
+    chip.setAttribute("aria-pressed", String(chip.dataset.kind === state.kind));
+  });
+
+  const libChips = document.getElementById("chips-lib");
+  const all = librariesList();
+  libChips.innerHTML =
+    '<button class="chip" type="button" data-lib="all" aria-pressed="' + String(state.lib === "all") + '">كل المكتبات</button>' +
+    all
+      .map(function (library) {
+        return (
+          '<button class="chip" type="button" data-lib="' + esc(library.name) + '" aria-pressed="' +
+          String(state.lib === library.name) + '">' + esc(library.name) + " " + library.count + "</button>"
+        );
+      })
+      .join("");
+
+  document.getElementById("stats").textContent =
+    BOOKS.length + " نسخة في الفهرس · " + saleBooks().length + " للبيع · " +
+    libraryBooks().length + " مجانية · " + all.length + " مكتبات";
+}
+
+/* ---------- الغلاف ---------- */
+
+function coverHtml(book, extraClass) {
+  return (
+    '<span class="cover cover--' + esc(book.cover || "ink") + " " + (extraClass || "") + '">' +
+    '<span class="cover__mark">' + esc(STORE_NAME) + "</span>" +
+    '<span class="cover__title">' + esc(book.title) + "</span>" +
+    '<span class="cover__author">' + esc(book.authorName) + "</span>" +
+    "</span>"
+  );
+}
+
+/* ---------- قسم البيع ---------- */
+
+function shopCardHtml(book) {
+  return (
+    '<button class="book-card" type="button" data-book="' + esc(book.id) + '">' +
+    '<span class="tag tag--sale">للبيع</span>' +
+    coverHtml(book) +
+    '<span class="book-card__body">' +
+    '<span class="book-card__title">' + esc(book.title) + "</span>" +
+    '<span class="book-card__author">' + esc(book.authorName) + "</span>" +
+    '<span class="book-card__row">' +
+    '<span class="price">' + money(book.price) + "</span>" +
+    '<span class="badge badge--' + esc(book.format) + '">' + esc(FORMAT_LABEL[book.format]) + "</span>" +
+    "</span>" +
+    '<span class="book-card__source">' + esc(book.libName) + "</span>" +
+    "</span>" +
+    "</button>"
+  );
+}
+
+function renderShop() {
+  const grid = document.getElementById("shop-grid");
+  const list = visible(saleBooks());
+
+  document.getElementById("shop-count").textContent = saleBooks().length;
+  grid.innerHTML = list.map(shopCardHtml).join("");
+  document.getElementById("shop-empty").hidden = list.length > 0;
+}
+
+/* ---------- قسم المكتبة ---------- */
+
+function leafHtml() {
+  return (
+    '<span class="leaf idx__thumb" aria-hidden="true">' +
+    '<span class="leaf__frame"></span>' +
+    '<span class="leaf__unwan"></span>' +
+    '<span class="leaf__rubric"></span>' +
+    '<span class="leaf__lines"></span>' +
+    "</span>"
+  );
+}
+
+function renderLibrary() {
+  const list = document.getElementById("library-list");
+  const books = visible(libraryBooks());
+
+  document.getElementById("library-count").textContent = libraryBooks().length;
+  document.getElementById("library-count-head").textContent = books.length;
+
+  list.innerHTML = books
+    .map(function (book, index) {
+      return (
+        '<article class="idx__row" data-book="' + esc(book.id) + '">' +
+        leafHtml() +
+        '<div class="idx__body">' +
+        '<div class="idx__line">' +
+        '<span class="idx__num">' + (index + 1) + "</span>" +
+        '<h3 class="idx__title">' + esc(book.title) + "</h3>" +
+        '<span class="tag tag--free">مجاني</span>' +
+        "</div>" +
+        '<p class="idx__author">' + esc(book.author) + "</p>" +
+        '<p class="idx__copy">' + esc(displayCopy(book)) + "</p>" +
+        '<div class="idx__foot">' +
+        (book.link
+          ? '<a class="button button--primary idx__btn" href="' + esc(book.link) + '" target="_blank" rel="noopener">' +
+            '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11"/><path d="M7.5 11l4.5 4.5 4.5-4.5"/><path d="M5 19h14"/></svg>' +
+            "تحميل PDF</a>"
+          : '<span class="idx__none">لا يوجد رابط رقمي متحقق</span>') +
+        '<p class="idx__library">' + esc(book.library) + (book.shelf ? " · " + esc(book.shelf) : "") + "</p>" +
+        '<p class="idx__license">' + esc(book.license) + "</p>" +
+        "</div>" +
+        "</div>" +
+        "</article>"
+      );
+    })
+    .join("");
+
+  document.getElementById("library-empty").hidden = books.length > 0;
+}
+
+/* ---------- صفحة النسخة ---------- */
+
+function factsHtml(book) {
+  const rows = [
+    ["المؤلف", book.authorName],
+    ["الوفاة", book.death],
+    ["رقم الحفظ", book.shelf],
+    ["تاريخ النسخ", book.copied],
+    ["عدد الأوراق", book.folios ? book.folios + " ورقة" : ""],
+    ["المكتبة", book.libName],
+    ["المدينة", book.city],
+    ["الصيغة", book.sale ? FORMAT_LABEL[book.format] : "نسخة رقمية عند المكتبة"]
+  ].filter(function (row) {
+    return row[1];
+  });
+
+  return (
+    '<section class="facts">' +
+    '<h3 class="facts__title">بطاقة النسخة</h3>' +
+    '<dl class="facts__grid">' +
+    rows
+      .map(function (row) {
+        return '<div class="fact"><dt class="fact__k">' + esc(row[0]) + '</dt><dd class="fact__v">' + esc(row[1]) + "</dd></div>";
+      })
+      .join("") +
+    "</dl></section>"
+  );
+}
+
+// عزل الأجزاء اللاتينية (رقم الحفظ والرابط) باش ما يختلطش الاتجاه فالنص العربي
+function ltr(value) {
+  return "\u2066" + value + "\u2069";
+}
+
+function citationText(book) {
+  const shelf = book.shelf ? "، رقم الحفظ " + ltr(book.shelf) : "";
+  return book.title + "، " + book.author + "، " + book.libName + shelf + (book.link ? ". " + ltr(book.link) : ".");
+}
+
+function relatedHtml(book) {
+  const items = BOOKS.filter(function (other) {
+    return other.id !== book.id && other.libName === book.libName;
+  }).slice(0, 3);
+
+  if (!items.length) return "";
+
+  return (
+    '<section class="related">' +
+    '<h3 class="related__title">نسخ أخرى من ' + esc(book.libName) + "</h3>" +
+    '<div class="related__list">' +
+    items
+      .map(function (other) {
+        const label =
+          '<span class="related__book">' + esc(other.title) + "</span>" +
+          '<span class="related__meta">' + esc(other.authorName) + (other.shelf ? " · " + esc(other.shelf) : "") + "</span>";
+        return other.sale
+          ? '<button class="related__item" type="button" data-book="' + esc(other.id) + '">' + label + "</button>"
+          : '<a class="related__item" href="' + esc(other.link || "#") + '"' + (other.link ? ' target="_blank" rel="noopener"' : "") + ">" + label + "</a>";
+      })
+      .join("") +
+    "</div></section>"
+  );
+}
+
+function renderBook(id) {
+  const book = findBook(id);
+  const host = document.getElementById("book-detail");
+  if (!book) {
+    host.innerHTML = '<div class="empty">لم يُعثر على هذه النسخة.</div>';
+    return;
+  }
+
+  const inCart = state.cart[book.id] || 0;
+  const parts = [];
+
+  parts.push(
+    '<nav class="crumb" aria-label="المسار">' +
+    '<button class="crumb__link" type="button" data-go="' + (book.sale ? "shop" : "library") + '">' +
+    (book.sale ? "المتجر" : "المكتبة") + "</button>" +
+    '<span class="crumb__sep">›</span>' +
+    '<span class="crumb__here">' + esc(book.title) + "</span>" +
+    "</nav>"
+  );
+
+  parts.push(
+    '<div class="detail__head">' +
+    '<div class="detail__cover">' + coverHtml(book) + "</div>" +
+    '<div class="detail__meta">' +
+    '<h2 class="detail__title">' + esc(book.title) + "</h2>" +
+    '<span class="detail__author">' + esc(book.authorName) +
+    (book.death ? '<span class="detail__death">' + esc(book.death) + "</span>" : "") + "</span>" +
+    '<div class="detail__tags">' +
+    (book.sale ? '<span class="tag tag--sale">للبيع</span>' : '<span class="tag tag--free">مجاني</span>') +
+    (book.shelf ? '<span class="tag tag--shelf">' + esc(book.shelf) + "</span>" : "") +
+    (book.sale ? '<span class="badge badge--' + esc(book.format) + '">' + esc(FORMAT_LABEL[book.format]) + "</span>" : "") +
+    "</div>" +
+    "</div>" +
+    "</div>"
+  );
+
+  if (book.sale) {
+    parts.push(
+      '<section class="zone zone--buy">' +
+      '<div class="zone__label">شراء النسخة الجاهزة</div>' +
+      '<div class="zone__row">' +
+      '<span class="detail__price">' + money(book.price) + "</span>" +
+      '<span class="zone__note">' +
+      (book.format === "pdf" ? "ملف PDF يُرسل بعد تأكيد الطلب" : "يُوصَل إلى العنوان، والدفع عند الاستلام") +
+      "</span>" +
+      "</div>" +
+      '<div class="actions">' +
+      '<button class="button button--primary button--block" type="button" data-add="' + esc(book.id) + '">' +
+      (inCart ? "أضف نسخة أخرى" : "أضف إلى السلة") +
+      "</button>" +
+      (inCart
+        ? '<button class="button button--ghost button--block" type="button" data-go="cart">في السلة: ' + inCart + "، اذهب إلى السلة</button>"
+        : "") +
+      "</div>" +
+      "</section>"
+    );
+  }
+
+  parts.push(factsHtml(book));
+  parts.push('<p class="detail__desc">' + esc(displayCopy(book)) + "</p>");
+
+  parts.push(
+    '<section class="zone zone--source">' +
+    '<div class="zone__label">' + (book.sale ? "النسخة الأصلية في المكتبة، مجاناً" : "التحميل من المكتبة") + "</div>" +
+    '<p class="zone__lib">' + esc(book.library) + "</p>" +
+    '<p class="zone__lic">' + esc(book.license) + "</p>" +
+    (book.link
+      ? '<a class="button button--ghost button--block" href="' + esc(book.link) + '" target="_blank" rel="noopener">فتح صفحة المكتبة</a>'
+      : '<span class="idx__none">لا يوجد رابط رقمي متحقق</span>') +
+    "</section>"
+  );
+
+  parts.push(
+    '<section class="cite">' +
+    '<div class="cite__label">الاستشهاد</div>' +
+    '<p class="cite__text">' + esc(citationText(book)) + "</p>" +
+    '<button class="button button--ghost cite__btn" type="button" data-copy="' + esc(book.id) + '">نسخ الاستشهاد</button>' +
+    "</section>"
+  );
+
+  parts.push(relatedHtml(book));
+
+  host.innerHTML = parts.join("");
+}
+
+/* ---------- السلة ---------- */
+
+function renderCart() {
+  const host = document.getElementById("cart-body");
+  const items = cartItems();
+
+  if (!items.length) {
+    host.innerHTML =
+      '<div class="empty">السلة فارغة.<br />اختر كتاباً من قسم البيع، وارجع إلى هنا لإتمام الطلب.</div>' +
+      '<div class="actions"><button class="button button--primary button--block" type="button" data-go="shop">تصفح المتجر</button></div>';
+    return;
+  }
+
+  host.innerHTML =
+    '<div class="cart-lines">' +
+    items
+      .map(function (item) {
+        return (
+          '<div class="line">' +
+          '<div class="line__cover">' + coverHtml(item.book, "cover--thumb") + "</div>" +
+          '<div class="line__body">' +
+          '<span class="line__title">' + esc(item.book.title) + "</span>" +
+          '<span class="line__author">' + esc(item.book.authorName) + " " +
+          '<span class="badge badge--' + esc(item.book.format) + '">' + esc(FORMAT_LABEL[item.book.format]) + "</span></span>" +
+          '<div class="line__controls">' +
+          '<span class="stepper">' +
+          '<button class="stepper__btn" type="button" data-qty="' + esc(item.book.id) + '" data-step="-1" aria-label="نسخة أقل">−</button>' +
+          '<span class="stepper__qty">' + item.qty + "</span>" +
+          '<button class="stepper__btn" type="button" data-qty="' + esc(item.book.id) + '" data-step="1" aria-label="نسخة أكثر">+</button>' +
+          "</span>" +
+          '<span class="price">' + money(item.book.price * item.qty) + "</span>" +
+          "</div>" +
+          '<button class="remove" type="button" data-remove="' + esc(item.book.id) + '">حذف من السلة</button>' +
+          "</div>" +
+          "</div>"
+        );
+      })
+      .join("") +
+    "</div>" +
+    '<div class="totals">' +
+    '<div class="totals__row"><span class="totals__label">المجموع</span>' +
+    '<span class="totals__value">' + money(cartTotal()) + "</span></div>" +
+    (hasPdf() ? '<p class="note">ملفات PDF تُرسل بعد تأكيد الطلب.</p>' : "") +
+    "</div>" +
+    '<div class="actions"><button class="button button--primary button--block" type="button" data-go="checkout">متابعة الطلب</button></div>';
+}
+
+/* ---------- إتمام الطلب ---------- */
+
+function orderMessage() {
+  const items = cartItems();
+  const lines = [];
+  lines.push("طلب جديد من " + STORE_NAME);
+  lines.push("");
+  items.forEach(function (item, index) {
+    lines.push(
+      index + 1 + ") " + item.book.title + "، " + item.book.author +
+      "\n   " + FORMAT_LABEL[item.book.format] + "، الكمية " + item.qty + "، الثمن " + money(item.book.price * item.qty)
+    );
+  });
+  lines.push("");
+  lines.push("المجموع: " + money(cartTotal()));
+  if (hasPdf()) {
+    lines.push("ملفات PDF تُرسل بعد تأكيد الطلب.");
+  }
+  lines.push("");
+  lines.push("الاسم: " + state.customer.name);
+  lines.push("الهاتف: " + state.customer.phone);
+  if (needsAddress()) {
+    lines.push("المدينة: " + state.customer.city);
+    lines.push("العنوان: " + state.customer.address);
+  }
+  if (state.customer.note) {
+    lines.push("ملاحظة: " + state.customer.note);
+  }
+  return lines.join("\n");
+}
+
+function whatsappUrl() {
+  return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(orderMessage());
+}
+
+function renderCheckout() {
+  const items = cartItems();
+  document.getElementById("checkout-title").textContent = needsAddress() ? "معلومات التوصيل" : "معلومات الطلب";
+  document.getElementById("fields-address").hidden = !needsAddress();
+
+  document.getElementById("checkout-summary").innerHTML =
+    '<div class="summary">' +
+    items
+      .map(function (item) {
+        return (
+          '<div class="summary__line"><span>' + esc(item.book.title) + " × " + item.qty + "</span>" +
+          "<span>" + money(item.book.price * item.qty) + "</span></div>"
+        );
+      })
+      .join("") +
+    '<div class="summary__line summary__line--total"><span class="totals__label">المجموع</span>' +
+    '<span class="price">' + money(cartTotal()) + "</span></div>" +
+    (hasPdf() ? '<p class="note">ملفات PDF تُرسل بعد تأكيد الطلب.</p>' : "") +
+    "</div>" +
+    '<div class="summary" style="margin-top:14px"><div class="summary__label">نص الرسالة التي ستصل إلى واتساب</div>' +
+    '<pre class="order-preview"></pre></div>';
+
+  document.querySelector("#checkout-summary .order-preview").textContent = orderMessage();
+  document.getElementById("wa-link").setAttribute("href", whatsappUrl());
+}
+
+const FIELDS = [
+  { key: "name", label: "الاسم", always: true, ok: function (v) { return v.trim().length >= 3; } },
+  { key: "phone", label: "الهاتف", always: true, ok: function (v) { return v.replace(/[^0-9]/g, "").length >= 9; } },
+  { key: "city", label: "المدينة", always: false, ok: function (v) { return v.trim().length >= 2; } },
+  { key: "address", label: "العنوان", always: false, ok: function (v) { return v.trim().length >= 5; } }
+];
+
+function validate() {
+  let firstBad = null;
+  FIELDS.forEach(function (field) {
+    const node = document.getElementById("e-" + field.key);
+    const required = field.always || needsAddress();
+    const good = !required || field.ok(state.customer[field.key]);
+    node.textContent = good ? "" : "يرجى إدخال " + field.label + ".";
+    node.hidden = good;
+    if (!good && !firstBad) {
+      firstBad = document.getElementById("f-" + field.key);
+    }
+  });
+  if (firstBad) {
+    firstBad.focus();
+    return false;
+  }
+  return true;
+}
+
+/* ---------- التنقل ---------- */
+
+const VIEWS = ["shop", "library", "book", "cart", "checkout"];
+
+function showView(view) {
+  state.view = view;
+  VIEWS.forEach(function (name) {
+    document.getElementById("view-" + name).hidden = name !== view;
+  });
+  document.querySelectorAll("[data-tab]").forEach(function (tab) {
+    tab.setAttribute("aria-pressed", String(tab.dataset.tab === view));
+  });
+  document.getElementById("cart-count").textContent = cartCount();
+  document.querySelector(".tools").hidden = view !== "shop" && view !== "library";
+  renderTools();
+  window.scrollTo(0, 0);
+
+  if (view === "shop") {
+    renderShop();
+  } else if (view === "library") {
+    renderLibrary();
+  } else if (view === "book") {
+    renderBook(state.currentId);
+  } else if (view === "cart") {
+    renderCart();
+  } else if (view === "checkout") {
+    renderCheckout();
+  }
+}
+
+function refresh() {
+  renderTools();
+  if (state.view === "shop") {
+    renderShop();
+  } else if (state.view === "library") {
+    renderLibrary();
+  }
+}
+
+/* ---------- الأحداث ---------- */
+
+document.addEventListener("click", function (event) {
+  // الروابط الخارجية كتخدم وحدها، ما كتعاودش التنقل
+  if (event.target.closest("a[href]")) {
+    return;
+  }
+
+  const target = event.target.closest("[data-go], [data-tab], [data-book], [data-add], [data-qty], [data-remove], [data-kind], [data-lib], [data-copy], [data-reset]");
+  if (!target) {
+    return;
+  }
+
+  if (target.dataset.tab) { showView(target.dataset.tab); return; }
+  if (target.dataset.go) { showView(target.dataset.go); return; }
+
+  if (target.dataset.kind) {
+    state.kind = target.dataset.kind;
+    refresh();
+    return;
+  }
+
+  if (target.dataset.lib) {
+    state.lib = target.dataset.lib;
+    refresh();
+    return;
+  }
+
+  if (target.dataset.reset) {
+    state.query = "";
+    state.kind = "all";
+    state.lib = "all";
+    document.getElementById("search-input").value = "";
+    refresh();
+    return;
+  }
+
+  if (target.dataset.copy) {
+    const book = findBook(target.dataset.copy);
+    if (!book) return;
+    const text = citationText(book);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(
+        function () { target.textContent = "تم النسخ"; },
+        function () { target.textContent = "تعذّر النسخ"; }
+      );
+    } else {
+      target.textContent = "تعذّر النسخ";
+    }
+    return;
+  }
+
+  if (target.dataset.book) {
+    state.currentId = target.dataset.book;
+    showView("book");
+    return;
+  }
+
+  if (target.dataset.add) {
+    const id = target.dataset.add;
+    state.cart[id] = (state.cart[id] || 0) + 1;
+    document.getElementById("cart-count").textContent = cartCount();
+    renderBook(id);
+    return;
+  }
+
+  if (target.dataset.qty) {
+    const id = target.dataset.qty;
+    const next = (state.cart[id] || 0) + Number(target.dataset.step);
+    if (next <= 0) {
+      delete state.cart[id];
+    } else {
+      state.cart[id] = next;
+    }
+    document.getElementById("cart-count").textContent = cartCount();
+    renderCart();
+    return;
+  }
+
+  if (target.dataset.remove) {
+    delete state.cart[target.dataset.remove];
+    document.getElementById("cart-count").textContent = cartCount();
+    renderCart();
+  }
+});
+
+// البحث: كيصفّي القسم المفتوح مع كل حرف
+document.getElementById("search-input").addEventListener("input", function (event) {
+  state.query = event.target.value;
+  refresh();
+});
+
+// حفظ ما يكتبه الزبون، وتحديث رابط واتساب مع كل حرف
+["name", "phone", "city", "address", "note"].forEach(function (key) {
+  const node = document.getElementById("f-" + key);
+  if (!node) {
+    return;
+  }
+  node.addEventListener("input", function () {
+    state.customer[key] = node.value;
+    if (state.view === "checkout") {
+      document.getElementById("wa-link").setAttribute("href", whatsappUrl());
+    }
+  });
+});
+
+// زر واتساب: ما يتحلش إلا إلا كانت المعلومات كاملة
+document.getElementById("wa-link").addEventListener("click", function (event) {
+  if (!cartCount()) {
+    event.preventDefault();
+    showView("cart");
+    return;
+  }
+  if (!validate()) {
+    event.preventDefault();
+  }
+});
+
+// عرض نص الطلب ونسخه، احتياط إلا ما تحلش واتساب
+document.getElementById("copy-order").addEventListener("click", function () {
+  const text = orderMessage();
+  const host = document.getElementById("order-preview");
+  host.innerHTML = '<pre class="order-preview"></pre>';
+  host.querySelector("pre").textContent = text;
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(
+      function () {
+        document.getElementById("copy-order").textContent = "تم النسخ";
+      },
+      function () {
+        document.getElementById("copy-order").textContent = "انسخ النص من الأسفل";
+      }
+    );
+  } else {
+    document.getElementById("copy-order").textContent = "انسخ النص من الأسفل";
+  }
+});
+
+// تشغيل
+document.getElementById("store-name").textContent = STORE_NAME;
+document.getElementById("cart-count").textContent = cartCount();
+showView("shop");
+
+// تسجيل ملف الخدمة: يخلي المتجر يفتح بلا إنترنت ويقبل التثبيت على الهاتف.
+if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./sw.js").catch(function () {});
+  });
+}

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>مكتبة زكرياء، نسخ رقمية من المخطوطات</title>
+  <meta name="description" content="فهرس نسخ رقمية من المخطوطات: نسخ للبيع، ومكتبة مجانية من مكتبات العالم. الطلب عبر واتساب." />
+
+  <meta name="theme-color" content="#f3eada" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="مكتبة زكرياء" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="shell">
+
+    <!-- الشريط العلوي: اسم المتجر وزر السلة -->
+    <header class="topbar">
+      <div class="topbar__row">
+        <div class="brand">
+          <span class="brand__name" id="store-name">مكتبة زكرياء</span>
+          <span class="brand__tag">نسخ رقمية من المخطوطات، والطلب عبر واتساب</span>
+        </div>
+        <button class="cart-button" type="button" data-go="cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 7h12l-1.2 12.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z" />
+            <path d="M9 7V6a3 3 0 0 1 6 0v1" />
+          </svg>
+          <span>السلة</span>
+          <span class="cart-button__count" id="cart-count">0</span>
+        </button>
+      </div>
+
+      <div class="ornament" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1">
+          <rect x="4.6" y="4.6" width="14.8" height="14.8" />
+          <rect x="4.6" y="4.6" width="14.8" height="14.8" transform="rotate(45 12 12)" />
+          <circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none" />
+        </svg>
+      </div>
+    </header>
+
+    <!-- قسمان: المتجر والمكتبة -->
+    <nav class="tabs" aria-label="أقسام المتجر">
+      <button class="tab" type="button" data-tab="shop" aria-pressed="true">
+        المتجر
+        <span class="tab__count" id="shop-count">3</span>
+      </button>
+      <button class="tab" type="button" data-tab="library" aria-pressed="false">
+        المكتبة
+        <span class="tab__count" id="library-count">16</span>
+      </button>
+    </nav>
+
+    <!-- البحث والتصفية: كيخدمو فالقسمين -->
+    <div class="tools">
+      <div class="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.4" />
+          <path d="M16 16l4 4" />
+        </svg>
+        <input id="search-input" type="search" placeholder="ابحث في العنوان، المؤلف، أو رقم الحفظ" autocomplete="off" aria-label="بحث" />
+      </div>
+
+      <div class="chips" id="chips-kind" role="group" aria-label="نوع النسخة">
+        <button class="chip" type="button" data-kind="all" aria-pressed="true">الكل</button>
+        <button class="chip" type="button" data-kind="sale" aria-pressed="false">للبيع</button>
+        <button class="chip" type="button" data-kind="free" aria-pressed="false">مجاني</button>
+      </div>
+
+      <div class="chips chips--lib" id="chips-lib" role="group" aria-label="المكتبة الحافظة"></div>
+
+      <p class="stats" id="stats"></p>
+    </div>
+
+    <!-- المتجر: النسخ التي يُسمح ببيعها -->
+    <section id="view-shop">
+      <p class="section-note">
+        نسخ نبيعها، وثمنها بالدرهم. الطلب عبر واتساب، والملف يُرسل بعد تأكيد الطلب.
+      </p>
+      <div class="grid" id="shop-grid"></div>
+      <div class="empty empty--search" id="shop-empty" hidden>
+        لا توجد نسخة للبيع تطابق هذا البحث.
+        <button class="linkish" type="button" data-reset="1">مسح البحث والتصفية</button>
+      </div>
+    </section>
+
+    <!-- المكتبة: نسخ مجانية من مكتبات العالم -->
+    <section id="view-library" hidden>
+      <p class="section-note">
+        نسخ رقمية مجانية من مكتبات العالم. تُحمَّل من موقع المكتبة نفسها، بلا ثمن وبلا سلة.
+      </p>
+      <div class="idx-head">
+        <h2 class="idx-head__title">فهرس المكتبة</h2>
+        <span class="idx-head__count"><span id="library-count-head">16</span> نسخة</span>
+      </div>
+      <div id="library-list"></div>
+      <div class="empty empty--search" id="library-empty" hidden>
+        لا توجد نسخة تطابق هذا البحث.
+        <button class="linkish" type="button" data-reset="1">مسح البحث والتصفية</button>
+      </div>
+    </section>
+
+    <!-- صفحة الكتاب -->
+    <section id="view-book" hidden>
+      <button class="back" type="button" data-go="shop">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M9 6l6 6-6 6" />
+        </svg>
+        رجوع
+      </button>
+      <div id="book-detail"></div>
+    </section>
+
+    <!-- السلة -->
+    <section id="view-cart" hidden>
+      <button class="back" type="button" data-go="shop">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M9 6l6 6-6 6" />
+        </svg>
+        إضافة كتب أخرى
+      </button>
+      <h2 class="section-title">سلة الطلب</h2>
+      <div id="cart-body"></div>
+    </section>
+
+    <!-- إتمام الطلب -->
+    <section id="view-checkout" hidden>
+      <button class="back" type="button" data-go="cart">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M9 6l6 6-6 6" />
+        </svg>
+        رجوع إلى السلة
+      </button>
+      <h2 class="section-title" id="checkout-title">معلومات الطلب</h2>
+      <div id="checkout-summary"></div>
+
+      <div class="form">
+        <div class="field">
+          <label class="field__label" for="f-name">الاسم الكامل</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="مثال: زكرياء الدالي" />
+          <span class="field__error" id="e-name" hidden></span>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="f-phone">رقم الهاتف</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 00 00 00 00" dir="ltr" />
+          <span class="field__hint">رقم مغربي للتواصل عند الطلب.</span>
+          <span class="field__error" id="e-phone" hidden></span>
+        </div>
+
+        <div id="fields-address" hidden>
+          <div class="field">
+            <label class="field__label" for="f-city">المدينة</label>
+            <input id="f-city" name="city" type="text" autocomplete="address-level2" placeholder="مثال: الدار البيضاء" />
+            <span class="field__error" id="e-city" hidden></span>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-address">العنوان</label>
+            <textarea id="f-address" name="address" rows="2" autocomplete="street-address" placeholder="الحي، الزنقة، رقم الدار"></textarea>
+            <span class="field__error" id="e-address" hidden></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="f-note">ملاحظة (اختياري)</label>
+          <textarea id="f-note" name="note" rows="2" placeholder="أي تفصيل آخر تريد إضافته"></textarea>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="button button--send button--block" id="wa-link" href="#" role="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.9 9.9 0 0 0 4.69 1.2h.01c5.43 0 9.84-4.4 9.84-9.84C21.89 6.4 17.47 2 12.04 2Zm5.78 14.02c-.24.68-1.4 1.32-1.94 1.38-.54.06-1.04.08-1.6-.1-.34-.1-.78-.25-1.34-.5-2.36-1.02-3.9-3.4-4.02-3.56-.12-.16-.96-1.28-.96-2.44 0-1.16.6-1.72.82-1.96.22-.24.48-.3.64-.3.16 0 .32 0 .46.01.15.01.34-.06.54.4.2.48.68 1.66.74 1.78.06.12.1.26.02.42-.08.16-.16.26-.32.42-.16.16-.24.26-.36.42-.12.16-.26.34-.12.6.14.26.62 1.02 1.32 1.65.9.8 1.66 1.05 1.92 1.18.26.12.4.1.56-.06.16-.16.66-.77.84-1.03.18-.26.36-.22.6-.13.24.08 1.5.71 1.76.84.26.13.43.19.5.3.06.1.06.6-.18 1.28Z" />
+          </svg>
+          أرسل الطلب على واتساب
+        </a>
+        <button class="button button--ghost button--block" type="button" id="copy-order">عرض نص الطلب ونسخه</button>
+      </div>
+
+      <div id="order-preview"></div>
+
+      <p class="demo-note">
+        يُفتح واتساب برسالة تحتوي على الطلب كاملاً. إن لم يُفتح، اضغط «عرض نص الطلب ونسخه» وأرسله إلى رقم المتجر.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <span>نسخ المخطوطات تُحمَّل من المكتبات المذكورة عند كل نسخة. ملفات PDF المدفوعة تُرسل بعد تأكيد الطلب.</span>
+      <span>مكتبة زكرياء، المغرب.</span>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
