@@ -6,10 +6,13 @@
   <url><loc>https://maktabah-zakaria.github.io/faq.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/terms.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/ahadith-al-kahhal.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maktabah-zakaria.github.io/kitab/akhbar-al-nisa.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-aqsam-wa-al-khisal.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-badi-ibn-khalawayh.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-bahr-al-zakhkhar.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maktabah-zakaria.github.io/kitab/al-fihrist.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-fusul-al-hikmiya.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maktabah-zakaria.github.io/kitab/al-futuh-1.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-iqtirah-ibn-jamaa.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-jami-fi-al-sharh.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-kawakib-al-durriya.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -20,6 +23,7 @@
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-riaya-al-kubra.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-shifa-ibn-sina.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-shifa-iyad.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maktabah-zakaria.github.io/kitab/al-tali-al-said.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/al-wujuh-wa-al-nazair.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/athar-al-bilad-qazwini.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/banat-suad.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -51,7 +55,9 @@
   <url><loc>https://maktabah-zakaria.github.io/kitab/muwatta-malik.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/muwatta-shaybani.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/nasayih-iskandar.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maktabah-zakaria.github.io/kitab/nihayat-al-asila.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/nihayat-al-sual.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maktabah-zakaria.github.io/kitab/nukat-al-ziraf.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/qistas-al-muadala.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/risala-ibn-abi-zayd.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/risala-usul-fiqh.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -66,6 +72,7 @@
   <url><loc>https://maktabah-zakaria.github.io/kitab/sunan-abi-dawud.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/sunan-ibn-maja.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/suwar-al-aqalim.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maktabah-zakaria.github.io/kitab/tabaqat-al-shuara.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/tadhkirat-al-sanhaji.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/tafsir-gharib-al-quran.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://maktabah-zakaria.github.io/kitab/tahdhib-kamal.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
