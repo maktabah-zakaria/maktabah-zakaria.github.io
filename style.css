@@ -2617,3 +2617,10 @@ h1, h2, h3, h4,
 .related__item:hover { border-color: var(--gold); }
 .related__name { display: block; font-weight: 700; font-size: 0.92rem; color: var(--ink); }
 .related__meta { display: block; margin-top: 2px; font-size: 0.76rem; color: var(--ink-2); }
+
+/* نسخ أخرى من نفس الكتاب — صفحات الكتاب */
+.zone--work { margin-top: 1.2rem; }
+.work-list { list-style: none; margin: 0.5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.work-list li { border: 1px solid var(--rule-soft); border-radius: 6px; background: #fffdf6; padding: 9px 12px; }
+.work-list a { display: block; font-weight: 700; font-size: 0.92rem; color: var(--ink); text-decoration: none; }
+.work-list span { display: block; margin-top: 2px; font-size: 0.76rem; color: var(--ink-2); }
