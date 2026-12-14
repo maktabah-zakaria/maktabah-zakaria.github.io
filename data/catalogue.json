@@ -1,7 +1,7 @@
 {
- "version": "cc384ff63592",
- "updated": "2026-12-14T22:26:21Z",
- "count": 212,
+ "version": "c28e1844297a",
+ "updated": "2026-12-14T22:47:51Z",
+ "count": 201,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
   {
@@ -1016,32 +1016,20 @@
    "lang_label": "عربي",
    "pages": "154 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/bayzara-cbl-3831.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/bayzara-cbl-3831.html#preview",
+   "previews": [
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_017.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_049.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_082.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_115.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_147.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_180.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_212.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_245.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_278.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_310.jpg/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/bayzara-cbl-3831.webp"
-  },
-  {
-   "id": "bidaya-wa-nihaya",
-   "title": "البداية والنهاية (تاريخ ابن كثير)",
-   "author": "ابن كثير",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 175H",
-   "copied": "889 هـ (1484 م)",
-   "copyist": "",
-   "death": "ت 774 هجرية (1373 ميلادية)",
-   "folios": "221 و205",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 90,
-   "sale": true,
-   "topic": "تاريخ وتراجم",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "221 و205",
-   "url": "https://maktabah-zakaria.github.io/kitab/bidaya-wa-nihaya.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
   },
   {
    "id": "burhan-karmani-bsb",
@@ -1116,29 +1104,6 @@
    "image": "https://maktabah-zakaria.github.io/img/dalail-al-khayrat-cbl.webp"
   },
   {
-   "id": "dibaj-al-madhhab",
-   "title": "الديباج المذهب",
-   "author": "ابن فرحون",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 204Hq",
-   "copied": "شوال 939 هـ (1533 م)",
-   "copyist": "",
-   "death": "ت 799 هجرية (1397 ميلادية)",
-   "folios": "225",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 90,
-   "sale": true,
-   "topic": "فقه",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "225",
-   "url": "https://maktabah-zakaria.github.io/kitab/dibaj-al-madhhab.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
-  },
-  {
    "id": "discorides-or289",
    "title": "كتاب الحشائش في هيولى العلاج الطبي",
    "author": "ديسقوريدوس",
@@ -1157,8 +1122,19 @@
    "lang_label": "عربي",
    "pages": "233 لوحة",
    "url": "https://maktabah-zakaria.github.io/kitab/discorides-or289.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/discorides-or289.html#preview",
+   "previews": [
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641423/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641400/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641376/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641353/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641330/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641306/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641283/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641260/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641236/full/!600,600/0/default.jpg",
+    "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641213/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/discorides-or289.webp"
   },
   {
@@ -1572,8 +1548,19 @@
    "lang_label": "عربي",
    "pages": "368 ورقة (736 لوحة)",
    "url": "https://maktabah-zakaria.github.io/kitab/futuh-ibn-atham-cbl.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/futuh-ibn-atham-cbl.html#preview",
+   "previews": [
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_037.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_111.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_185.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_258.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_332.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_405.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_479.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_553.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_626.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_700.jpg/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/futuh-ibn-atham-cbl.webp"
   },
   {
@@ -1595,8 +1582,19 @@
    "lang_label": "عربي",
    "pages": "241 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/gharib-hadith-or298.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/gharib-hadith-or298.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8wMTMuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ4NDAiLCJoZWlnaHQiOiI0MDc4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8wMzguanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODkiLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8wNjQuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUxMDYiLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8wODkuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUxOTUiLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8xMTQuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyMjYiLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8xMzkuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyNjIiLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8xNjQuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyODciLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8xOTAuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyODciLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8yMTUuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyODciLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8yNDAuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyMjAiLCJoZWlnaHQiOiI0MDUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/gharib-hadith-or298.webp"
   },
   {
@@ -1758,8 +1756,19 @@
    "lang_label": "عربي",
    "pages": "293 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/hidayat-al-uqul-or25660.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/hidayat-al-uqul-or25660.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8wMTUuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUzODIiLCJoZWlnaHQiOiI0MTkzIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8wNDQuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2MzMiLCJoZWlnaHQiOiI0MjE3Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8wNzQuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2ODUiLCJoZWlnaHQiOiI0MjE2Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8xMDMuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU3MjkiLCJoZWlnaHQiOiI0MjE2Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8xMzIuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU3MjkiLCJoZWlnaHQiOiI0MjE2Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8xNjIuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU3MjkiLCJoZWlnaHQiOiI0MjE2Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8xOTEuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU3MjkiLCJoZWlnaHQiOiI0MTkyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8yMjAuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU3MjgiLCJoZWlnaHQiOiI0MTkzIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8yNTAuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU3MjgiLCJoZWlnaHQiOiI0MTkzIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8yNzkuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NDMiLCJoZWlnaHQiOiI0MTkzIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/hidayat-al-uqul-or25660.webp"
   },
   {
@@ -1957,8 +1966,19 @@
    "lang_label": "عربي",
    "pages": "60 لوحة",
    "url": "https://maktabah-zakaria.github.io/kitab/istakhri-masalik-or3101.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/istakhri-masalik-or3101.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl8wNC5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzQzMyIsImhlaWdodCI6IjUyNTMiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl8xMC5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzUyMyIsImhlaWdodCI6IjUyNTMiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl8xNi5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzUyMyIsImhlaWdodCI6IjUyNTMiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl8yMi5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzUyMyIsImhlaWdodCI6IjUyNzkiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl8yOC5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzUyMiIsImhlaWdodCI6IjUyNzkiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl8zNC5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzUyMiIsImhlaWdodCI6IjUyNzkiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl80MC5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzU0NSIsImhlaWdodCI6IjUyNzgiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl80Ni5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzU2NyIsImhlaWdodCI6IjUyNzgiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl81Mi5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzU2NyIsImhlaWdodCI6IjUyNzgiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl81OC5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzU2OCIsImhlaWdodCI6IjUyNzgiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/istakhri-masalik-or3101.webp"
   },
   {
@@ -2034,29 +2054,6 @@
    "image": "https://maktabah-zakaria.github.io/img/ithaf-fudala-hd139.webp"
   },
   {
-   "id": "itqan-suyuti",
-   "title": "الإتقان في علوم القرآن",
-   "author": "جلال الدين السيوطي",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 1232Y",
-   "copied": "878 هـ (1474 م)",
-   "copyist": "",
-   "death": "ت 911 هجرية (1505 ميلادية)",
-   "folios": "",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 80,
-   "sale": true,
-   "topic": "تفسير",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "",
-   "url": "https://maktabah-zakaria.github.io/kitab/itqan-suyuti.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
-  },
-  {
    "id": "jamhara-ibn-durayd-or321b",
    "title": "الجمهرة في اللغة",
    "author": "أبو بكر محمد بن دريد الأزدى",
@@ -2075,8 +2072,19 @@
    "lang_label": "عربي",
    "pages": "353 لوحة",
    "url": "https://maktabah-zakaria.github.io/kitab/jamhara-ibn-durayd-or321b.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/jamhara-ibn-durayd-or321b.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8wMTguanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ2NDEiLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8wNTMuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ4MjIiLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8wODkuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5MjIiLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8xMjQuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODgiLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8xNTkuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8xOTUuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8yMzAuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8yNjUuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8zMDEuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8zMzYuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/jamhara-ibn-durayd-or321b.webp"
   },
   {
@@ -2114,52 +2122,6 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient122%3A0006v.jpg/full/600,/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/jami-al-fatawa-hd122.webp"
-  },
-  {
-   "id": "jami-qurtubi",
-   "title": "الجامع لأحكام القرآن",
-   "author": "القرطبي",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 650H",
-   "copied": "شوال 720 هـ (1320 م)",
-   "copyist": "",
-   "death": "ت 671 هجرية (1273 ميلادية)",
-   "folios": "231",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 90,
-   "sale": true,
-   "topic": "تفسير",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "231",
-   "url": "https://maktabah-zakaria.github.io/kitab/jami-qurtubi.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
-  },
-  {
-   "id": "jami-tirmidhi",
-   "title": "الجامع الكبير (سنن الترمذي)",
-   "author": "أبو عيسى الترمذي",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 1322Y",
-   "copied": "516 هـ، دمشق",
-   "copyist": "",
-   "death": "ت 279 هجرية (892 ميلادية)",
-   "folios": "54",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 120,
-   "sale": true,
-   "topic": "حديث",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "54",
-   "url": "https://maktabah-zakaria.github.io/kitab/jami-tirmidhi.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
   },
   {
    "id": "jawahir-jadda",
@@ -2376,29 +2338,6 @@
    "image": "https://maktabah-zakaria.github.io/img/kashf-mujawaza-hd243.webp"
   },
   {
-   "id": "kawakib-al-darari",
-   "title": "الكواكب الدراري في ترتيب مسند أحمد",
-   "author": "ابن زكنون",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 2604Yq",
-   "copied": "القرن 15-16 الميلادي",
-   "copyist": "",
-   "death": "ت 837 هجرية (1434 ميلادية)",
-   "folios": "217",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 90,
-   "sale": true,
-   "topic": "حديث",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "217",
-   "url": "https://maktabah-zakaria.github.io/kitab/kawakib-al-darari.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
-  },
-  {
    "id": "kawakib-durriya-busiri-cbl",
    "title": "الكواكب الدرية في مدح خير البرية — ويليها تخميس البردة للفيومي",
    "author": "البوصيري والفيومي",
@@ -2417,9 +2356,20 @@
    "lang_label": "عربي",
    "pages": "37 ورقة (74 لوحة)",
    "url": "https://maktabah-zakaria.github.io/kitab/kawakib-durriya-busiri-cbl.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
+   "preview": "https://maktabah-zakaria.github.io/kitab/kawakib-durriya-busiri-cbl.html#preview",
+   "previews": [
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_004.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_012.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_019.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_026.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_034.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_041.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_049.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_056.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_063.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_071.jpg/full/!600,600/0/default.jpg"
+   ],
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-kawakib-durriya-busiri-cbl.jpg"
   },
   {
    "id": "kawakib-durriya-cbl-4169",
@@ -2440,8 +2390,19 @@
    "lang_label": "عربي",
    "pages": "35 ورقة (70 لوحة)",
    "url": "https://maktabah-zakaria.github.io/kitab/kawakib-durriya-cbl-4169.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/kawakib-durriya-cbl-4169.html#preview",
+   "previews": [
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_004.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_011.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_018.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_025.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_032.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_039.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_046.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_053.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_060.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_067.jpg/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/kawakib-durriya-cbl-4169.webp"
   },
   {
@@ -2605,8 +2566,19 @@
    "lang_label": "عربي",
    "pages": "152 ورقة (304 لوحة)",
    "url": "https://maktabah-zakaria.github.io/kitab/labab-al-arbain-armawi-cbl.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/labab-al-arbain-armawi-cbl.html#preview",
+   "previews": [
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_017.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_049.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_082.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_114.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_146.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_179.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_211.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_244.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_276.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_308.jpg/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/labab-al-arbain-armawi-cbl.webp"
   },
   {
@@ -2916,8 +2888,19 @@
    "lang_label": "عربي",
    "pages": "487 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/maqrizi-khitat-or276.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/maqrizi-khitat-or276.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8wMjUuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NTUiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8wNzQuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU3NTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8xMjIuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4MTgiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8xNzEuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4MTgiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8yMjAuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8yNjguanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTMiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8zMTcuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8zNjYuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV80MTQuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV80NjMuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/maqrizi-khitat-or276.webp"
   },
   {
@@ -3092,29 +3075,6 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W590/data/W.590/sap/W590_000080_sap.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/thumbs/auto-misbah-munir-fayyumi.jpg"
-  },
-  {
-   "id": "mudawwana-ibn-qasim",
-   "title": "المدونة",
-   "author": "ابن القاسم",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 900Hq",
-   "copied": "القرن 11 الميلادي",
-   "copyist": "",
-   "death": "ت 191 هجرية (807 ميلادية)",
-   "folios": "131",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 90,
-   "sale": true,
-   "topic": "فقه",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "131",
-   "url": "https://maktabah-zakaria.github.io/kitab/mudawwana-ibn-qasim.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
   },
   {
    "id": "mudawwana-sahnun",
@@ -3516,9 +3476,12 @@
    "lang_label": "عربي",
    "pages": "غير مسجل",
    "url": "https://maktabah-zakaria.github.io/kitab/mushaf-juz-leiden.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
+   "preview": "https://maktabah-zakaria.github.io/kitab/mushaf-juz-leiden.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQTcvNjMvNEIvNkQvNTkvRkYvRjgvNTgvNTEvMjYvQzQvODkvREIvNTEvNEQvRDUvMTg4N18xX2l0ZW1fMTU3MjMzMl8wMS5qcDIiLCJyZXBfaWQiOiIxMjUyMjk5NDI4MDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiODM2OCIsImhlaWdodCI6Ijk2OTYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQTcvNjMvNEIvNkQvNTkvRkYvRjgvNTgvNTEvMjYvQzQvODkvREIvNTEvNEQvRDUvMTg4N18xX2l0ZW1fMTU3MjMzMl8wMi5qcDIiLCJyZXBfaWQiOiIxMjUyMjk5NDI4MDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiODQwOSIsImhlaWdodCI6Ijg2MjkiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg"
+   ],
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-juz-leiden.jpg"
   },
   {
    "id": "mushaf-kufi",
@@ -3909,29 +3872,6 @@
    "image": "https://maktabah-zakaria.github.io/img/mustatraf-hd65.webp"
   },
   {
-   "id": "muwatta-shaybani",
-   "title": "الموطأ، رواية محمد بن الحسن الشيباني",
-   "author": "مالك بن أنس",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 1321Y",
-   "copied": "جمادى الأولى 1292 هـ (1875 م)",
-   "copyist": "",
-   "death": "ت 179 هجرية (795 ميلادية)",
-   "folios": "100",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 90,
-   "sale": true,
-   "topic": "المذهب المالكي",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "100",
-   "url": "https://maktabah-zakaria.github.io/kitab/muwatta-shaybani.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
-  },
-  {
    "id": "namadhij-khatt-mir-ali",
    "title": "نماذج خطية (نستعليق) بخط حسين علي ومير علي",
    "author": "مير علي الهروي",
@@ -4110,29 +4050,6 @@
    "image": ""
   },
   {
-   "id": "nihayat-al-sual",
-   "title": "نهاية السؤال في تصحيح الأصول",
-   "author": "ابن الشاطر، علي بن إبراهيم",
-   "library": "مكتبة جامعة ليدن",
-   "shelf": "Or. 194",
-   "copied": "غير مسجل",
-   "copyist": "",
-   "death": "ت 777 هجرية (1375 ميلادية)",
-   "folios": "101",
-   "kind": "ملك عام (PDM 1.0)",
-   "license": "ملك عام (Public Domain Mark 1.0): بلا قيود، والبيع مسموح — Universiteitsbibliotheek Leiden.",
-   "price": 90,
-   "sale": true,
-   "topic": "فلك",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "101",
-   "url": "https://maktabah-zakaria.github.io/kitab/nihayat-al-sual.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
-  },
-  {
    "id": "nukat-al-ziraf",
    "title": "النكت الظراف في الموعظة بذوي العاهات من الأشراف",
    "author": "جار الله بن فهد",
@@ -4221,8 +4138,19 @@
    "lang_label": "عربي",
    "pages": "226 صفحة",
    "url": "https://maktabah-zakaria.github.io/kitab/or-23268-leiden.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/or-23268-leiden.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8wMTIuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ1NTQiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8wMzQuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ1NTQiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8wNTcuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ1NTQiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8wODAuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ3NDAiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8xMDIuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ3NDAiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8xMjUuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ3NDAiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8xNDcuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ3OTIiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8xNzAuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ3OTIiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8xOTMuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ3OTIiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8yMTUuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ4NTUiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/or-23268-leiden.webp"
   },
   {
@@ -4244,8 +4172,19 @@
    "lang_label": "عربي",
    "pages": "217 صفحة",
    "url": "https://maktabah-zakaria.github.io/kitab/or-278-leiden.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/or-278-leiden.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8wMTEuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUxODciLCJoZWlnaHQiOiI0MjgzIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8wMzMuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyNTMiLCJoZWlnaHQiOiI0MjgyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8wNTUuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUzNDEiLCJoZWlnaHQiOiI0MjgyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8wNzYuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2MTciLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8wOTguanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2MTciLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8xMjAuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2MTciLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8xNDIuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2MTciLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8xNjMuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2MTciLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8xODUuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NzAiLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8yMDcuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NzAiLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/or-278-leiden.webp"
   },
   {
@@ -4949,8 +4888,19 @@
    "lang_label": "عربي",
    "pages": "474 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/quran-47-bsb.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/quran-47-bsb.html#preview",
+   "previews": [
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00049/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00145/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00241/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00337/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00433/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00529/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00625/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00721/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00817/full/!600,600/0/default.jpg",
+    "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00913/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/quran-47-bsb.webp"
   },
   {
@@ -5204,29 +5154,6 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022359_00014/full/600,/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/thumbs/auto-qusta-al-balgham.jpg"
-  },
-  {
-   "id": "risala-ibn-abi-zayd",
-   "title": "الرسالة",
-   "author": "ابن الفخار الجذامي",
-   "library": "جامعة برينستون",
-   "shelf": "MS Or 515",
-   "copied": "نحو 998 هـ (1590 م)",
-   "copyist": "",
-   "death": "غير معروف",
-   "folios": "204 صفحات",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 90,
-   "sale": true,
-   "topic": "فقه",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "204 صفحات",
-   "url": "https://maktabah-zakaria.github.io/kitab/risala-ibn-abi-zayd.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
   },
   {
    "id": "risala-usul-fiqh",
@@ -6053,29 +5980,6 @@
    "image": "https://maktabah-zakaria.github.io/thumbs/auto-suluk-janadi-2.jpg"
   },
   {
-   "id": "sunan-abi-dawud-princeton",
-   "title": "سنن أبي داود",
-   "author": "أبو داود السجستاني",
-   "library": "جامعة برينستون",
-   "shelf": "Garrett no. 189Y",
-   "copied": "ربيع الأول 605 هـ",
-   "copyist": "",
-   "death": "ت 275 هجرية (889 ميلادية)",
-   "folios": "300",
-   "kind": "استعمال حر (سياسة پرينستون)",
-   "license": "پرينستون ما كتطلبش لا إذن لا رسوم على نشر صور مجموعاتها: «Princeton University Library's Special Collections does not charge any permission or use fees for the publication of images of materials from our collections, nor does it require researchers to obtain its permission for said use. The department does request that its collections be properly cited and images credited.» المخطوط نفسه ملك عام (القرن 13–19). Credit: Courtesy of Princeton University Library",
-   "price": 90,
-   "sale": true,
-   "topic": "حديث",
-   "lang": "ar",
-   "lang_label": "عربي",
-   "pages": "300",
-   "url": "https://maktabah-zakaria.github.io/kitab/sunan-abi-dawud-princeton.html",
-   "preview": "",
-   "previews": [],
-   "image": ""
-  },
-  {
    "id": "surrat-fatawa-hd158",
    "title": "صرة الفتاوى",
    "author": "الساقزي",
@@ -6859,8 +6763,19 @@
    "lang_label": "عربي",
    "pages": "76 ورقة (152 لوحة)",
    "url": "https://maktabah-zakaria.github.io/kitab/uyun-al-haqaiq-cbl.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/uyun-al-haqaiq-cbl.html#preview",
+   "previews": [
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_008.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_023.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_039.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_054.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_069.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_084.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_099.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_115.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_130.jpg/full/!600,600/0/default.jpg",
+    "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_145.jpg/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/uyun-al-haqaiq-cbl.webp"
   },
   {
@@ -6916,8 +6831,19 @@
    "lang_label": "عربي",
    "pages": "",
    "url": "https://maktabah-zakaria.github.io/kitab/yatimah-dahr-or23b.html",
-   "preview": "",
-   "previews": [],
+   "preview": "https://maktabah-zakaria.github.io/kitab/yatimah-dahr-or23b.html#preview",
+   "previews": [
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8wMTkuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8wNTUuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8wOTEuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8xMjcuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjgiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8xNjMuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjgiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8xOTkuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjgiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8yMzUuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MTQiLCJoZWlnaHQiOiI0NTg3Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8yNzEuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8zMDcuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
+    "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8zNDMuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NzIwIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
+   ],
    "image": "https://maktabah-zakaria.github.io/img/yatimah-dahr-or23b.webp"
   },
   {
