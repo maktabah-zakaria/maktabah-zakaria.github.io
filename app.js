@@ -1016,6 +1016,62 @@ const BOOKS = [
   }
 ];
 
+// تصنيف كل نسخة (يُستعمل في شرائح التصفح)
+const TOPIC_MAP = {
+  "sahih-bukhari": "حديث",
+  "sahih-muslim": "حديث",
+  "sunan-ibn-maja": "حديث",
+  "sunan-abi-dawud": "حديث",
+  "jami-tirmidhi": "حديث",
+  "masabih-sunna": "حديث",
+  "sahih-bukhari-cbl": "حديث",
+  "ahadith-al-kahhal": "حديث",
+  "kawakib-al-darari": "حديث",
+  "tahdhib-kamal": "حديث",
+  "fath-al-bari": "حديث",
+  "sharh-al-jami-al-saghir": "حديث",
+  "al-iqtirah-ibn-jamaa": "حديث",
+  "sunan-abi-dawud-princeton": "حديث",
+  "kashshaf": "تفسير",
+  "jami-qurtubi": "تفسير",
+  "itqan-suyuti": "تفسير",
+  "tafsir-gharib-al-quran": "تفسير",
+  "al-wujuh-wa-al-nazair": "تفسير",
+  "muwatta-malik": "فقه",
+  "mudawwana-sahnun": "فقه",
+  "mudawwana-ibn-qasim": "فقه",
+  "risala-ibn-abi-zayd": "فقه",
+  "dibaj-al-madhhab": "فقه",
+  "subul-al-khayrat": "فقه",
+  "muwatta-shaybani": "فقه",
+  "minhaj-talibin": "فقه",
+  "al-mughni-ibn-qudama": "فقه",
+  "al-luma-ibn-al-hadi": "فقه",
+  "al-jami-fi-al-sharh": "فقه",
+  "al-riaya-al-kubra": "فقه",
+  "sharh-al-azhar": "فقه",
+  "al-bahr-al-zakhkhar": "فقه",
+  "ihkam-amidi": "أصول الفقه",
+  "risala-usul-fiqh": "أصول الفقه",
+  "tahrir-al-manqul": "أصول الفقه",
+  "usul-fiqh-majhul": "أصول الفقه",
+  "nihayat-al-sual": "أصول الفقه",
+  "mushaf-andalusi": "مصاحف",
+  "mushaf-ishrun-juz": "مصاحف",
+  "mushaf-kufi": "مصاحف",
+  "mushaf-juz-leiden": "مصاحف",
+  "dalail-al-khayrat": "أذكار وتصوف",
+  "dalail-al-khayrat-2": "أذكار وتصوف",
+  "hilyat-al-abrar": "أذكار وتصوف",
+  "al-kawakib-al-durriya": "أذكار وتصوف",
+  "al-shifa-iyad": "أذكار وتصوف",
+  "tarikh-baghdad": "تاريخ وتراجم",
+  "bidaya-wa-nihaya": "تاريخ وتراجم"
+};
+BOOKS.forEach(function (book) {
+  book.topic = TOPIC_MAP[book.id] || "غير مصنف";
+});
+
 /* ============================================================
    منطق المتجر: البحث، التصفية، صفحة النسخة، السلة، والطلب.
    ============================================================ */
@@ -1029,7 +1085,10 @@ const state = {
   customer: { name: "", phone: "", city: "", address: "", note: "" },
   query: "",
   kind: "all",
-  lib: "all"
+  lib: "all",
+  topic: "all",
+  sort: "default",
+  author: "all"
 };
 
 /* ---------- أدوات صغيرة ---------- */
@@ -1138,6 +1197,8 @@ function matches(book) {
   if (state.kind === "sale" && !book.sale) return false;
   if (state.kind === "free" && book.sale) return false;
   if (state.lib !== "all" && book.libName !== state.lib) return false;
+  if (state.topic !== "all" && book.topic !== state.topic) return false;
+  if (state.author !== "all" && book.authorName !== state.author) return false;
 
   const query = norm(state.query.trim());
   if (!query) return true;
@@ -1148,8 +1209,33 @@ function matches(book) {
   return haystack.indexOf(query) !== -1;
 }
 
+function centuryOf(book) {
+  const text = String(book.copied || "");
+  const hijri = text.match(/(\d{2,3})\s*هـ/);
+  if (hijri) return Number(hijri[1]);
+  const greg = text.match(/(\d{3,4})\s*م/);
+  if (greg) return Math.round(Number(greg[1]) * 0.97);
+  const roman = text.match(/القرن\s*(\d{1,2})/);
+  if (roman) return Number(roman[1]) * 100;
+  return 9999;
+}
+
+function sortBooks(books) {
+  const list = books.slice();
+  if (state.sort === "price-asc") {
+    list.sort(function (a, b) { return (a.price || 0) - (b.price || 0); });
+  } else if (state.sort === "price-desc") {
+    list.sort(function (a, b) { return (b.price || 0) - (a.price || 0); });
+  } else if (state.sort === "century") {
+    list.sort(function (a, b) { return centuryOf(a) - centuryOf(b); });
+  } else if (state.sort === "title") {
+    list.sort(function (a, b) { return a.title.localeCompare(b.title, "ar"); });
+  }
+  return list;
+}
+
 function visible(books) {
-  return books.filter(matches);
+  return sortBooks(books.filter(matches));
 }
 
 function renderTools() {
@@ -1169,6 +1255,43 @@ function renderTools() {
         );
       })
       .join("");
+
+  const topicChips = document.getElementById("chips-topic");
+  if (topicChips) {
+    const counts = {};
+    BOOKS.forEach(function (book) {
+      counts[book.topic] = (counts[book.topic] || 0) + 1;
+    });
+    topicChips.innerHTML =
+      '<button class="chip" type="button" data-topic="all" aria-pressed="' + String(state.topic === "all") + '">كل المواضيع</button>' +
+      Object.keys(counts)
+        .sort(function (a, b) { return counts[b] - counts[a]; })
+        .map(function (name) {
+          return (
+            '<button class="chip" type="button" data-topic="' + esc(name) + '" aria-pressed="' +
+            String(state.topic === name) + '">' + esc(name) + " " + counts[name] + "</button>"
+          );
+        })
+        .join("");
+  }
+
+  const authorSelect = document.getElementById("author-select");
+  if (authorSelect) {
+    const authors = [];
+    BOOKS.forEach(function (book) {
+      if (book.authorName && authors.indexOf(book.authorName) === -1) authors.push(book.authorName);
+    });
+    authors.sort(function (a, b) { return a.localeCompare(b, "ar"); });
+    authorSelect.innerHTML =
+      '<option value="all">كل المؤلفين</option>' +
+      authors.map(function (name) {
+        return '<option value="' + esc(name) + '">' + esc(name) + "</option>";
+      }).join("");
+    authorSelect.value = state.author;
+  }
+
+  const sortSelect = document.getElementById("sort-select");
+  if (sortSelect) sortSelect.value = state.sort;
 
   document.getElementById("stats").textContent =
     BOOKS.length + " نسخة في الفهرس · " + saleBooks().length + " للبيع · " +
@@ -1341,6 +1464,16 @@ function ltr(value) {
   return "\u2066" + value + "\u2069";
 }
 
+function waShareHref(book) {
+  const lines = [
+    book.title + "، " + book.authorName,
+    book.libName + (book.shelf ? "، رقم الحفظ " + book.shelf : ""),
+  ];
+  if (book.link) lines.push(book.link);
+  lines.push(location.origin + location.pathname + "#book-" + book.id);
+  return "https://wa.me/?text=" + encodeURIComponent(lines.join("\n"));
+}
+
 function citationText(book) {
   const shelf = book.shelf ? "، رقم الحفظ " + ltr(book.shelf) : "";
   return book.title + "، " + book.author + "، " + book.libName + shelf + (book.link ? ". " + ltr(book.link) : ".");
@@ -1432,6 +1565,12 @@ function renderBook(id) {
 
   parts.push(factsHtml(book));
   parts.push('<p class="detail__desc">' + esc(displayCopy(book)) + "</p>");
+
+  parts.push(
+    '<a class="button button--primary button--block share-wa" target="_blank" rel="noopener" href="' + waShareHref(book) + '">' +
+    "شارك هذه النسخة على واتساب" +
+    "</a>"
+  );
 
   parts.push(
     '<section class="zone zone--source">' +
@@ -1645,7 +1784,7 @@ document.addEventListener("click", function (event) {
     return;
   }
 
-  const target = event.target.closest("[data-go], [data-tab], [data-book], [data-add], [data-qty], [data-remove], [data-kind], [data-lib], [data-copy], [data-reset]");
+  const target = event.target.closest("[data-go], [data-tab], [data-book], [data-add], [data-qty], [data-remove], [data-kind], [data-lib], [data-topic], [data-copy], [data-reset]");
   if (!target) {
     return;
   }
@@ -1665,10 +1804,18 @@ document.addEventListener("click", function (event) {
     return;
   }
 
+  if (target.dataset.topic) {
+    state.topic = target.dataset.topic;
+    refresh();
+    return;
+  }
+
   if (target.dataset.reset) {
     state.query = "";
     state.kind = "all";
     state.lib = "all";
+    state.topic = "all";
+    state.author = "all";
     document.getElementById("search-input").value = "";
     refresh();
     return;
@@ -1724,6 +1871,22 @@ document.addEventListener("click", function (event) {
 });
 
 // البحث: كيصفّي القسم المفتوح مع كل حرف
+const sortSelectEl = document.getElementById("sort-select");
+if (sortSelectEl) {
+  sortSelectEl.addEventListener("change", function (event) {
+    state.sort = event.target.value;
+    refresh();
+  });
+}
+
+const authorSelectEl = document.getElementById("author-select");
+if (authorSelectEl) {
+  authorSelectEl.addEventListener("change", function (event) {
+    state.author = event.target.value;
+    refresh();
+  });
+}
+
 document.getElementById("search-input").addEventListener("input", function (event) {
   state.query = event.target.value;
   refresh();

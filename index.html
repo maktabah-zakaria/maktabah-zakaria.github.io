@@ -6,6 +6,19 @@
   <title>مكتبة زكرياء، نسخ رقمية من المخطوطات</title>
   <meta name="description" content="فهرس نسخ رقمية من المخطوطات: نسخ للبيع، ومكتبة مجانية من مكتبات العالم. الطلب عبر واتساب." />
   <meta name="theme-color" content="#f3eada" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="مكتبة زكرياء" />
+  <meta property="og:locale" content="ar_MA" />
+  <meta property="og:title" content="__TITLE__" />
+  <meta property="og:description" content="__DESC__" />
+  <meta property="og:url" content="https://maktabah-zakaria.github.io/__PATH__" />
+  <meta property="og:image" content="https://maktabah-zakaria.github.io/card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="__TITLE__" />
+  <meta name="twitter:description" content="__DESC__" />
+  <meta name="twitter:image" content="https://maktabah-zakaria.github.io/card.png" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
@@ -109,7 +122,28 @@
         <button class="chip" type="button" data-kind="free" aria-pressed="false">مجاني</button>
       </div>
 
+      <div class="chips chips--topic" id="chips-topic" role="group" aria-label="الموضوع"></div>
+
       <div class="chips chips--lib" id="chips-lib" role="group" aria-label="المكتبة الحافظة"></div>
+
+      <div class="sortbar">
+        <label class="sortbar__field">
+          <span class="sortbar__label">ترتيب</span>
+          <select class="sortbar__select" id="sort-select">
+            <option value="default">الافتراضي</option>
+            <option value="price-asc">الثمن: من الأقل</option>
+            <option value="price-desc">الثمن: من الأعلى</option>
+            <option value="century">الأقدم نسخاً</option>
+            <option value="title">العنوان (أبجدي)</option>
+          </select>
+        </label>
+        <label class="sortbar__field">
+          <span class="sortbar__label">المؤلف</span>
+          <select class="sortbar__select" id="author-select">
+            <option value="all">كل المؤلفين</option>
+          </select>
+        </label>
+      </div>
 
       <p class="stats" id="stats"></p>
     </div>
