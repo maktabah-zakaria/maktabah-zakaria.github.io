@@ -2879,3 +2879,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* شارة الصيغة: خفيفة، ماشي بوزن الثمن */
 .badge { font-size: 0.74rem; font-weight: 600; letter-spacing: 0; color: var(--ink-2);
   background: transparent; border: 1px solid var(--rule-soft); padding: 2px 8px; border-radius: 999px; }
+
+/* اسم المكتبة فوق الصورة: مقروء أكثر فالتيليفون */
+.thumb__lib { font-size: 10.5px; line-height: 1.35; }

@@ -5090,7 +5090,7 @@ function shopCardHtml(book, i) {
     '<span class="price">' + money(book.price) + "</span>" +
     '<span class="badge badge--' + esc(book.format) + '">' + esc(FORMAT_LABEL[book.format]) + "</span>" +
     "</span>" +
-    '<span class="book-card__source">' + esc(book.libName) + "</span>" +
+
     (book.note ? '<span class="book-card__note">' + esc(book.note) + "</span>" : "") +
     '<span class="book-card__more">صفحة الكتاب ›</span>' +
     "</span>" +
