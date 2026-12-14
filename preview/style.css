@@ -2839,3 +2839,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .hero__trust { gap: 4px 10px; }
   .hero__trust span + span::before { content: "·"; margin-inline-end: 8px; color: var(--gold); }
 }
+
+/* المتجر فالتيليفون: عمود واحد وبطاقات أفقية */
+@media (max-width: 700px) {
+  #shop-grid.grid, #latest-grid.grid, .grid { grid-template-columns: 1fr !important; }
+  .book-card { grid-template-columns: 104px 1fr; }
+  .book-card__title { font-size: 1.04rem; }
+}
