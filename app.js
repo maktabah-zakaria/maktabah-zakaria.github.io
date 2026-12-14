@@ -2476,6 +2476,50 @@ const BOOKS = [
     cover: "parchment",
     credit: "Courtesy of Bayerische Staatsbibliothek, München",
     copy: "مجموعة: «زبدة اللبن» في فضل اللبن وأسمائه (الأوراق 1-4)، و«الاقتصاد في شرح الكوكب الوقاد» شرح السيوطي على أرجوزة السخاوي (الأوراق 5-12). نسخت 1049 هجرية (1639-40 ميلادية)، 12 ورقة.",
+  },
+  {
+    id: "akhbar-nawahi-misr-abu-makarim",
+    title: "أخبار نواحي مصر وأقطاعها (الجزء الأول)",
+    author: "أبو المكارم سعد الله بن جرجس، القرن 12 ميلادية",
+    authorName: "أبو المكارم سعد الله بن جرجس",
+    death: "القرن 12 ميلادية",
+    shelf: "Cod.arab. 2570",
+    folios: "224",
+    copied: "القرن 13-14 ميلادي",
+    library: "المكتبة الحكومية البافارية، ميونخ",
+    libName: "المكتبة الحكومية البافارية",
+    city: "ميونخ",
+    license: "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+    kind: "ملك عام (PDM)",
+    link: "https://www.digitale-sammlungen.de/en/view/bsb00064866",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "parchment",
+    credit: "Courtesy of Bayerische Staatsbibliothek, München",
+    copy: "الجزء الأول من وصف نواحي مصر وأقطاعها، وفيه وصف الكنائس والأديرة في مصر وسيناء وفلسطين والشام والعراق والقسطنطينية. نسخ في القرن 13-14 ميلادي، 224 ورقة.",
+  },
+  {
+    id: "qanun-ibn-sina-3",
+    title: "الكتاب الثالث من قانون ابن سينا",
+    author: "ابن سينا، ت 428 هجرية (1037 ميلادية)",
+    authorName: "ابن سينا",
+    death: "ت 428 هجرية (1037 ميلادية)",
+    shelf: "Cod.arab. 972",
+    folios: "236",
+    copied: "بلا تاريخ محدد (بعد 980 م)",
+    library: "المكتبة الحكومية البافارية، ميونخ",
+    libName: "المكتبة الحكومية البافارية",
+    city: "ميونخ",
+    license: "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
+    kind: "ملك عام (PDM)",
+    link: "https://www.digitale-sammlungen.de/en/view/bsb00117521",
+    sale: true,
+    price: 90,
+    format: "pdf",
+    cover: "parchment",
+    credit: "Courtesy of Bayerische Staatsbibliothek, München",
+    copy: "الكتاب الثالث من «القانون في الطب» لابن سينا، بخط قديم مشبّك يرجّح أنه مغربي أندلسي. بلا تاريخ نسخ محدد، 236 ورقة.",
   }
 
 ];
@@ -2596,6 +2640,8 @@ const TOPIC_MAP = {
   "kalila-dimna-musawwara": "أدب",
   "mushaf-mamluki-mudhahhab": "مصاحف",
   "zubdat-al-laban-suyuti": "فقه",
+  "akhbar-nawahi-misr-abu-makarim": "جغرافيا",
+  "qanun-ibn-sina-3": "طب",
 };
 BOOKS.forEach(function (book) {
   book.topic = TOPIC_MAP[book.id] || "غير مصنف";
@@ -2716,6 +2762,8 @@ const THUMBS = {
   "kalila-dimna-musawwara": "thumbs/kalila-dimna-musawwara.jpg",
   "mushaf-mamluki-mudhahhab": "thumbs/mushaf-mamluki-mudhahhab.jpg",
   "zubdat-al-laban-suyuti": "thumbs/zubdat-al-laban-suyuti.jpg",
+  "akhbar-nawahi-misr-abu-makarim": "thumbs/akhbar-nawahi-misr-abu-makarim.jpg",
+  "qanun-ibn-sina-3": "thumbs/qanun-ibn-sina-3.jpg",
 };
 BOOKS.forEach(function (book) {
   book.thumb = THUMBS[book.id] || "";
