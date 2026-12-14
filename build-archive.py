@@ -63,8 +63,9 @@ sale = sum(1 for b in books if b.get('sale'))
 free = total - sale
 
 title = 'فهرس النسخ: %d مخطوطاً من %d مكتبات | %s' % (total, libs_n, STORE)
+_split = ('%d نسخة للبيع و%d مجانية.' % (sale, free)) if free else 'كلها للبيع.'
 desc = ('فهرس كامل لـ%d نسخة رقمية من المخطوطات، مرتبة حسب المكتبة وحسب الموضوع. '
-        '%d نسخة للبيع و%d مجانية. لكل نسخة رقم حفظها وترخيصها.' % (total, sale, free))
+        '%s لكل نسخة رقم حفظها وترخيصها.' % (total, _split))
 
 jsonld = {'@context': 'https://schema.org', '@graph': [
     {'@type': 'CollectionPage', 'name': 'فهرس النسخ', 'url': SITE + '/archive.html',
@@ -135,7 +136,7 @@ page = '''<!doctype html>
       </nav>
 
       <h1 class="detail__title">فهرس النسخ</h1>
-      <p class="page__lead">%(total)d نسخة رقمية من %(libs)d مكتبات: %(sale)d للبيع و%(free)d مجانية.
+      <p class="page__lead">%(total)d نسخة رقمية من %(libs)d مكتبات. %(lead_split)s
       مرتبة هنا حسب المكتبة وحسب الموضوع. كل نسخة عندها صفحتها برقم حفظها وترخيصها.</p>
 
 %(by_library)s
@@ -167,6 +168,7 @@ page = '''<!doctype html>
     'jsonld': json.dumps(jsonld, ensure_ascii=False),
     'nav': NAV,
     'total': total, 'libs': libs_n, 'sale': sale, 'free': free,
+    'lead_split': ('%d للبيع و%d مجانية.' % (sale, free)) if free else 'كلها للبيع.',
     'by_library': block('حسب المكتبة', by_lib),
     'by_topic': block('حسب الموضوع', by_topic),
 }
