@@ -284,7 +284,7 @@ def page(title, body, active='', depth=0, extra=''):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>%(t)s — %(site)s</title>
-<link rel="stylesheet" href="%(up)sstyle.css?v=e15">%(extra)s</head><body>
+<link rel="stylesheet" href="%(up)sstyle.css?v=e16">%(extra)s</head><body>
 <header class="top"><div class="wrap">
 <div class="bar"><a class="brand" href="%(up)sindex.html">%(site)s<small>نسخ رقمية من المخطوطات العربية</small></a><span class="sp"></span>
 <form class="hsearch" action="%(up)ssearch.html"><input name="q" placeholder="عنوان، مؤلف، مكتبة…" aria-label="بحث"><button type="submit">بحث</button></form>
@@ -679,9 +679,11 @@ CSS4 = '''
  header.top .mnav[open] .mlinks{position:absolute;inset-inline-start:0;top:100%;width:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px 12px;z-index:40;box-shadow:0 8px 22px rgba(0,0,0,.10)}
  .trust ul{padding:3px 0;font-size:11px;gap:12px}
  .plate img.main{max-height:240px !important;width:auto !important;margin:0 auto}
- .buy{padding:9px 11px;gap:8px}
- .buy .p{font-size:24px}
- .buy .btn{font-size:15px;padding:9px 14px}
+ .buy{width:auto;max-width:100%;padding:9px 11px;gap:8px;flex-direction:column;align-items:stretch;flex-wrap:nowrap}
+ .buy .p{font-size:24px;text-align:center}
+ .buy .btn{font-size:15px;padding:10px 14px;width:100%}
+ .buyline{margin:0;text-align:center}
+ body{overflow-x:hidden}
 }
 '''
 CSS2 = '''
