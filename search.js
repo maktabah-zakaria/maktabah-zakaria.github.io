@@ -23,7 +23,7 @@
   });
 
   function card(b) {
-    var price = b.s && b.pr ? '<span class="search__price">' + b.pr + " د.م</span>" : "";
+    var price = b.s && b.pr ? '<span class="search__price">من ' + b.pr + " د.م</span>" : "";
     return (
       '<a class="search__item" href="' + b.u + '">' +
       '<span class="search__title">' + b.t + "</span>" +
