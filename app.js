@@ -4362,6 +4362,30 @@ const BOOKS = [
     credit: "دبلن",
     copy: "154 ورقة، بلا تاريخ في السجل، في البيزرة (الجوارح والصيد). نسخة ثانية من كتاب البيزرة، والقاهرة مذكورة في سجل المكتبة. رقم الحفظ Ar 3831.",
   },
+  {
+    id: "husn-maqsid-bsb",
+    title: "حسن المقصد في عمل المولد",
+    author: "السيوطي، ت 911 هجرية (1505 ميلادية)",
+    authorName: "السيوطي",
+    death: "ت 911 هجرية (1505 ميلادية)",
+    shelf: "Cod.arab. 1653",
+    folios: "12",
+    copied: "4 ربيع الآخر 1299 هـ (20 فبراير 1882 م)",
+    library: "مكتبة ولاية بافاريا، ميونخ",
+    libName: "مكتبة ولاية بافاريا",
+    city: "ميونخ",
+    license: "CC BY-NC-SA 4.0 (حسب سجل النسخة في مكتبة ولاية بافاريا): يمنع الاستعمال التجاري، فلا تُباع هذه النسخة. Credit: Bayerische Staatsbibliothek",
+    kind: "CC BY-NC-SA 4.0",
+    link: "https://www.digitale-sammlungen.de/en/view/bsb00135410",
+    sale: false,
+    note: "الترخيص لا يسمح بالبيع",
+    price: null,
+    pricePack: null,
+    format: "pdf",
+    cover: "paper",
+    credit: "ميونخ",
+    copy: "رسالة للسيوطي في حكم الاحتفال بمولد النبي صلى الله عليه وسلم في ربيع الأول. نسخها محمد سعيد السكري الحنفي في 4 ربيع الآخر 1299 هجرية (20 فبراير 1882 م). 12 ورقة.",
+  },
 ];
 
 // تصنيف كل نسخة (يُستعمل في شرائح التصفح)
@@ -4562,6 +4586,7 @@ BOOKS.forEach(function (book) {
 
 // صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
 const THUMBS = {
+  "husn-maqsid-bsb": "thumbs/auto-husn-maqsid-bsb.jpg",
   "ahadith-al-kahhal": "thumbs/cbl-Ar_3806.jpg",
   "ajayib-makhluqat-qazwini": "thumbs/auto-ajayib-makhluqat-qazwini.jpg",
   "akhbar-al-nisa": "thumbs/akhbar-al-nisa.jpg",
