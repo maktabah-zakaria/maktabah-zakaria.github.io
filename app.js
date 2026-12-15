@@ -5079,7 +5079,7 @@ function coverHtml(book, extraClass) {
 function shopCardHtml(book, i) {
   return (
     '<a class="book-card" style="--i:' + Math.min(i || 0, 11) + '" href="./kitab/' + esc(book.id) + '.html" data-book="' + esc(book.id) + '">' +
-    
+    '<span class="tag tag--sale">للبيع</span>' +
     (book.thumb
       ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" decoding="async" width="' + book.thumbW + '" height="' + book.thumbH + '" /><span class="thumb__lib">' + esc(book.libName) + (book.credit ? " · " + esc(book.credit) : "") + "</span></span>"
       : coverHtml(book)) +
@@ -5090,7 +5090,7 @@ function shopCardHtml(book, i) {
     '<span class="price">' + money(book.price) + "</span>" +
     '<span class="badge badge--' + esc(book.format) + '">' + esc(FORMAT_LABEL[book.format]) + "</span>" +
     "</span>" +
-
+    '<span class="book-card__source">' + esc(book.libName) + "</span>" +
     (book.note ? '<span class="book-card__note">' + esc(book.note) + "</span>" : "") +
     '<span class="book-card__more">صفحة الكتاب ›</span>' +
     "</span>" +
@@ -5363,7 +5363,7 @@ function renderBook(id) {
     '<span class="detail__author">' + esc(book.authorName) +
     (book.death ? '<span class="detail__death">' + esc(book.death) + "</span>" : "") + "</span>" +
     '<div class="detail__tags">' +
-    (book.sale ? '' : '<span class="tag tag--free">مجاني</span>') +
+    (book.sale ? '<span class="tag tag--sale">للبيع</span>' : '<span class="tag tag--free">مجاني</span>') +
     (book.shelf ? '<span class="tag tag--shelf">' + esc(book.shelf) + "</span>" : "") +
     (book.sale ? '<span class="badge badge--' + esc(book.format) + '">' + esc(FORMAT_LABEL[book.format]) + "</span>" : "") +
     (book.note ? '<span class="tag tag--note">' + esc(book.note) + "</span>" : "") +
