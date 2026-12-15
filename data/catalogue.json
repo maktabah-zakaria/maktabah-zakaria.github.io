@@ -1,7 +1,7 @@
 {
- "version": "2d589362ed39",
- "updated": "2026-12-15T18:43:02Z",
- "count": 190,
+ "version": "68f4eb411614",
+ "updated": "2026-12-15T19:28:05Z",
+ "count": 191,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
   {
@@ -8099,6 +8099,22 @@
    "rights": "CC BY-NC-SA 4.0",
    "imgMaxEdge": 3030,
    "quality": "print"
+  },
+  {
+   "id": "muwatta-yahya-readable",
+   "title": "الموطأ — رواية يحيى بن يحيى الليثي، نسخة مقروءة",
+   "shelf": "نص مصفّف",
+   "library": "ويكي مصدر العربي",
+   "sale": true,
+   "price": 59,
+   "kind": "CC BY-SA 4.0",
+   "license": "مشاع إبداعي — نَسب المصنَّف، المشاركة على حد سواء 4.0 دولي (CC BY-SA 4.0). النص من ويكي مصدر العربي، تاريخ السحب 15 ديسمبر 2025. النسخة تبقى تحت نفس الرخصة.",
+   "source": "https://ar.wikisource.org/wiki/الموطأ",
+   "preview": "https://maktabah-zakaria.github.io/kitab/muwatta-yahya-readable.html#preview",
+   "url": "https://maktabah-zakaria.github.io/kitab/muwatta-yahya-readable.html",
+   "pages": 792,
+   "fileMB": 4.2,
+   "format": "text-pdf"
   }
  ]
 }

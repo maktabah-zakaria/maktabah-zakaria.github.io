@@ -4205,6 +4205,24 @@ const BOOKS = [
     credit: "ميونخ",
     copy: "رسالة للسيوطي في حكم الاحتفال بمولد النبي صلى الله عليه وسلم في ربيع الأول. نسخها محمد سعيد السكري الحنفي في 4 ربيع الآخر 1299 هجرية (20 فبراير 1882 م). 12 ورقة.",
   },
+  {
+    id: "muwatta-yahya-readable",
+    title: "الموطأ — رواية يحيى بن يحيى الليثي، نسخة مقروءة",
+    author: "مالك بن أنس، ت 179 هجرية",
+    authorName: "مالك بن أنس",
+    death: "ت 179 هـ",
+    shelf: "نص مصفّف",
+    library: "ويكي مصدر العربي (CC BY-SA 4.0)",
+    libName: "ويكي مصدر",
+    license: "مشاع إبداعي — نَسب المصنَّف، المشاركة على حد سواء 4.0 دولي (CC BY-SA 4.0). النص من ويكي مصدر العربي، تاريخ السحب 15 ديسمبر 2025. النسخة تبقى تحت نفس الرخصة.",
+    kind: "CC BY-SA 4.0",
+    link: "https://ar.wikisource.org/wiki/الموطأ",
+    sale: true,
+    price: 59,
+    format: "pdf",
+    cover: "paper",
+    copy: "الموطأ برواية يحيى بن يحيى الليثي كنص مشكول قابل للبحث والنسخ: 792 صفحة، 4.2 ميغابايت. 45 كتابًا، 703 بابًا، 2883 نصًا مرقّمًا. النص من ويكي مصدر العربي برخصة CC BY-SA 4.0.",
+  },
 ];
 
 // تصنيف كل نسخة (يُستعمل في شرائح التصفح)
@@ -4405,6 +4423,7 @@ BOOKS.forEach(function (book) {
 
 // صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
 const THUMBS = {
+  "muwatta-yahya-readable": "img/muwatta-yahya-readable.webp",
   "husn-maqsid-bsb": "thumbs/auto-husn-maqsid-bsb.jpg",
   "ahadith-al-kahhal": "img/ahadith-al-kahhal.webp",
   "ajayib-makhluqat-qazwini": "img/ajayib-makhluqat-qazwini.webp",
@@ -4596,6 +4615,7 @@ BOOKS.forEach(function (book) {
 
 /* أبعاد حقيقية لكل صورة غلاف (لتجنّب اهتزاز التخطيط قبل تحميل الصورة) */
 const THUMB_DIMS = {
+  "muwatta-yahya-readable": [633, 900],
   "ahadith-al-kahhal": [400, 533],
   "ajayib-makhluqat-farsi-tusi": [420, 627],
   "ajayib-makhluqat-qazwini": [420, 631],

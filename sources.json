@@ -1,7 +1,7 @@
 {
-  "total": 190,
+  "total": 191,
   "sale": 181,
-  "free": 9,
+  "free": 10,
   "libraries": [
     {
       "name": "مكتبة ولاية بافاريا",
@@ -26,6 +26,10 @@
     {
       "name": "ULB Sachsen-Anhalt (DMG)",
       "count": 5
+    },
+    {
+      "name": "ويكي مصدر",
+      "count": 1
     }
   ]
 }
