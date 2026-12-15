@@ -4896,7 +4896,7 @@ const THUMB_DIMS = {
   "fadl-mubin-bsb": [800, 1064],
   "takmila-razi-bsb": [800, 1031],
   "kifayat-arib-bsb": [800, 1141],
-  "husn-maqsid-bsb": [800, 1273],
+  "husn-maqsid-bsb": [480, 640],
   "or-278-leiden": [800, 609],
   "or-23268-leiden": [800, 565],
   "mustatraf-hd65": [800, 1201],
@@ -5341,7 +5341,7 @@ function coverHtml(book, extraClass) {
 function shopCardHtml(book, i) {
   return (
     '<a class="book-card" style="--i:' + Math.min(i || 0, 11) + '" href="./kitab/' + esc(book.id) + '.html" data-book="' + esc(book.id) + '">' +
-    '<span class="tag tag--sale">للبيع</span>' +
+    (book.sale ? '<span class="tag tag--sale">للبيع</span>' : '<span class="tag tag--free">مجاني</span>') +
     (book.thumb
       ? '<span class="thumb"><img class="thumb__img" src="./' + esc(book.thumb) + '" alt="غلاف ' + esc(book.title) + '" loading="lazy" decoding="async" width="' + book.thumbW + '" height="' + book.thumbH + '" /><span class="thumb__lib">' + esc(book.libName) + (book.credit ? " · " + esc(book.credit) : "") + "</span></span>"
       : coverHtml(book)) +
@@ -5349,8 +5349,10 @@ function shopCardHtml(book, i) {
     '<span class="book-card__title">' + esc(book.title) + "</span>" +
     '<span class="book-card__author">' + esc(book.authorName) + "</span>" +
     '<span class="book-card__row">' +
-    '<span class="price">من ' + money(book.price) + "</span>" +
-    '<span class="badge badge--' + esc(book.format) + '">' + esc(FORMAT_LABEL[book.format]) + "</span>" +
+    (book.sale
+      ? '<span class="price">من ' + money(book.price) + "</span>" +
+        '<span class="badge badge--' + esc(book.format) + '">' + esc(FORMAT_LABEL[book.format]) + "</span>"
+      : '<span class="price">قراءة في المكتبة</span>') +
     "</span>" +
     (book.thumb ? "" : '<span class="book-card__source">' + esc(book.libName) + "</span>") +
     (book.note ? '<span class="book-card__note">' + esc(book.note) + "</span>" : "") +
