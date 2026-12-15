@@ -1,6 +1,6 @@
 {
- "version": "7630c9b7dffd",
- "updated": "2026-12-15T08:07:17Z",
+ "version": "02e4ef2a573f",
+ "updated": "2026-12-15T08:11:55Z",
  "count": 190,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
@@ -2614,7 +2614,7 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045958_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045958_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-kalila-dimna-1310.jpg",
+   "image": "https://maktabah-zakaria.github.io/img/kalila-dimna-1310.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00045958",
    "imgMaxEdge": 4574,
    "quality": "print"
