@@ -284,12 +284,12 @@ def page(title, body, active='', depth=0, extra=''):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>%(t)s — %(site)s</title>
-<link rel="stylesheet" href="%(up)sstyle.css">%(extra)s</head><body>
+<link rel="stylesheet" href="%(up)sstyle.css?v=e15">%(extra)s</head><body>
 <header class="top"><div class="wrap">
 <div class="bar"><a class="brand" href="%(up)sindex.html">%(site)s<small>نسخ رقمية من المخطوطات العربية</small></a><span class="sp"></span>
-<form class="hsearch" action="%(up)ssearch.html"><input name="q" placeholder="عنوان، مؤلف، مكتبة…" aria-label="بحث"><button type="submit">بحث</button></form></div>
-<nav class="main">%(nav)s</nav>
+<form class="hsearch" action="%(up)ssearch.html"><input name="q" placeholder="عنوان، مؤلف، مكتبة…" aria-label="بحث"><button type="submit">بحث</button></form>
 <details class="mnav" style="display:none"><summary>☰ القائمة</summary><div class="mlinks">%(nav)s</div></details></div>
+<nav class="main">%(nav)s</nav></div>
 <div class="trust"><div class="wrap"><ul>
 <li><b>%(n)s</b> نسخة موثقة</li><li><b>%(nl)s</b> مكتبات عالمية</li><li><b>%(nsec)s</b> أقسام</li>
 <li>ترخيص تجاري متحقق لكل نسخة</li><li>معاينة مجانية قبل الشراء</li><li>توصيل رقمي فوري</li><li>الطلب على واتساب</li>
@@ -669,6 +669,21 @@ table.spec td a:hover{color:var(--brown)}
  .buy{padding:10px 12px}
 }
 '''
+CSS4 = '''
+@media(max-width:620px){
+ header.top .bar{padding:7px 0;position:relative;align-items:center}
+ header.top .brand{font-size:17px;line-height:1.2}
+ header.top .brand small{display:none}
+ header.top .mnav{order:3;margin-inline-start:auto;border:0}
+ header.top .mnav summary{padding:5px 10px;font-size:14px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--brown)}
+ header.top .mnav[open] .mlinks{position:absolute;inset-inline-start:0;top:100%;width:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px 12px;z-index:40;box-shadow:0 8px 22px rgba(0,0,0,.10)}
+ .trust ul{padding:3px 0;font-size:11px;gap:12px}
+ .plate img.main{max-height:240px !important;width:auto !important;margin:0 auto}
+ .buy{padding:9px 11px;gap:8px}
+ .buy .p{font-size:24px}
+ .buy .btn{font-size:15px;padding:9px 14px}
+}
+'''
 CSS2 = '''
 .buyline{font-size:12.5px;color:#6b6357;margin-inline-start:auto}
 .mnav{display:none}.mstrip{display:none}
@@ -686,7 +701,7 @@ CSS2 = '''
 }
 '''
 # ---------------------------------------------------------------- 9) CSS
-open(os.path.join(OUT, 'style.css'), 'w', encoding='utf-8').write(CSS + CSS2 + CSS3)
+open(os.path.join(OUT, 'style.css'), 'w', encoding='utf-8').write(CSS + CSS2 + CSS3 + CSS4)
 assert CSS.count('{') == CSS.count('}'), 'CSS braces unbalanced'
 
 print('done: %d book pages, %d sections, %d libs, %d authors, %d centuries, %d search rows' % (
