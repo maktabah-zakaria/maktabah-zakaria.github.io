@@ -5,7 +5,7 @@
 import re, pathlib, datetime
 
 ROOT = pathlib.Path(__file__).parent
-SITE = 'https://maktabah-zakaria.github.io'
+SITE = 'https://maktabah-zakaria-github-io.gziko893.workers.dev'
 TODAY = datetime.date.today().isoformat()
 
 src = (ROOT / 'app.js').read_text(encoding='utf-8')

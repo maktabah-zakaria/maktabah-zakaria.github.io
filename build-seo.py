@@ -6,7 +6,7 @@
 import json, pathlib, re, html, os
 
 ROOT = pathlib.Path('.')
-SITE = 'https://maktabah-zakaria.github.io'
+SITE = 'https://maktabah-zakaria-github-io.gziko893.workers.dev'
 WA = '212713147521'
 cat = {b['id']: b for b in json.load(open('data/catalogue.json', encoding='utf-8'))['books']}
 spec = json.load(open('/tmp/seo.json', encoding='utf-8'))
