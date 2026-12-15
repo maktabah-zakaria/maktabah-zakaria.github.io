@@ -655,6 +655,20 @@ about_body = """<div class="wrap"><p class="crumb"><a href="index.html">الرئ
                                             'wa': WA, 'secs': secs_html, 'libs': libs_html}
 open(os.path.join(OUT, 'about.html'), 'w', encoding='utf-8').write(page('من نحن', about_body, 'من نحن'))
 
+CSS3 = '''
+.buy{width:max-content;max-width:100%%}
+table.spec td a{color:var(--ink);text-decoration:none}
+table.spec td a:hover{color:var(--brown)}
+@media(max-width:620px){
+ .brand{font-size:18px;line-height:1.25}
+ .brand small{font-size:10.5px}
+ .mnav summary{padding:7px 2px;font-size:15px}
+ .trust{font-size:11.5px}
+ .trust ul{padding:4px 0;gap:14px}
+ .plate img.main{max-height:240px;width:auto;margin:0 auto;object-fit:contain}
+ .buy{padding:10px 12px}
+}
+'''
 CSS2 = '''
 .buyline{font-size:12.5px;color:#6b6357;margin-inline-start:auto}
 .mnav{display:none}.mstrip{display:none}
@@ -672,7 +686,7 @@ CSS2 = '''
 }
 '''
 # ---------------------------------------------------------------- 9) CSS
-open(os.path.join(OUT, 'style.css'), 'w', encoding='utf-8').write(CSS + CSS2)
+open(os.path.join(OUT, 'style.css'), 'w', encoding='utf-8').write(CSS + CSS2 + CSS3)
 assert CSS.count('{') == CSS.count('}'), 'CSS braces unbalanced'
 
 print('done: %d book pages, %d sections, %d libs, %d authors, %d centuries, %d search rows' % (
