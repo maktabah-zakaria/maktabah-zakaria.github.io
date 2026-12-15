@@ -2827,3 +2827,12 @@ h1, h2, h3, h4,
   background: var(--parchment);
 }
 .share-box__wa { max-width: 420px; margin: 0 auto; }
+
+/* سطر الهدية تحت أزرار الشراء */
+.gift-line {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule-soft);
+  font-size: 14px;
+  color: var(--ink);
+}
