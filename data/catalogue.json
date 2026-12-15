@@ -1,6 +1,6 @@
 {
- "version": "e7aa46318157",
- "updated": "2026-12-15T07:33:20Z",
+ "version": "1f3a4ab88d1d",
+ "updated": "2026-12-15T07:41:39Z",
  "count": 189,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
@@ -287,7 +287,12 @@
    "preview": "",
    "previews": [],
    "image": "https://maktabah-zakaria.github.io/img/al-fashush-ibn-mammati.webp",
-   "source": "https://opendata.uni-halle.de/handle/1981185920/105522"
+   "source": "https://opendata.uni-halle.de/handle/1981185920/105522",
+   "rights": "CC BY 4.0",
+   "digitized": "2022",
+   "imgMaxEdge": 2659,
+   "quality": "print",
+   "imageCount": 45
   },
   {
    "id": "al-fihrist",
@@ -1240,7 +1245,7 @@
    "copied": "بلا تاريخ",
    "copyist": "",
    "death": "ق1 م",
-   "folios": "233 لوحة",
+   "folios": "228 ورقة",
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
@@ -1253,7 +1258,7 @@
    "topic": "طب",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "233 لوحة",
+   "pages": "228 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/discorides-or289.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/discorides-or289.html#preview",
    "previews": [
@@ -1269,7 +1274,8 @@
     "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641213/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/discorides-or289.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/3641201"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/3641201",
+   "extentNote": "سجل المكتبة: Form: 228 folios؛ Extent: 233 + 464 scans"
   },
   {
    "id": "diwan-ablah",
@@ -1831,7 +1837,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8yNDAuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyMjAiLCJoZWlnaHQiOiI0MDUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/gharib-hadith-or298.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2000455"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2000455",
+   "extentNote": "سجل المكتبة: Form: 241 folios — مطابق، لا تغيير"
   },
   {
    "id": "ghayat-al-amaniyyat-hummayat",
@@ -2020,7 +2027,7 @@
    "copied": "بين 1074 و1078 هـ",
    "copyist": "",
    "death": "909 هـ / 1503 م",
-   "folios": "293 ورقة",
+   "folios": "293 لوحة رقمية",
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
@@ -2033,7 +2040,7 @@
    "topic": "أصول الفقه",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "293 ورقة",
+   "pages": "293 لوحة رقمية",
    "url": "https://maktabah-zakaria.github.io/kitab/hidayat-al-uqul-or25660.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/hidayat-al-uqul-or25660.html#preview",
    "previews": [
@@ -2049,7 +2056,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8yNzkuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NDMiLCJoZWlnaHQiOiI0MTkzIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/hidayat-al-uqul-or25660.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2546486"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2546486",
+   "extentNote": "سجل المكتبة يذكر عدد اللوحات الرقمية فقط (293 scans)"
   },
   {
    "id": "hilyat-al-abrar",
@@ -2232,7 +2240,7 @@
    "copied": "بلا تاريخ",
    "copyist": "",
    "death": "ق4 هـ / ق10 م",
-   "folios": "60 لوحة",
+   "folios": "60 لوحة رقمية",
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
@@ -2245,7 +2253,7 @@
    "topic": "جغرافيا",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "60 لوحة",
+   "pages": "60 لوحة رقمية",
    "url": "https://maktabah-zakaria.github.io/kitab/istakhri-masalik-or3101.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/istakhri-masalik-or3101.html#preview",
    "previews": [
@@ -2261,7 +2269,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl81OC5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzU2OCIsImhlaWdodCI6IjUyNzgiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/istakhri-masalik-or3101.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/1577846"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/1577846",
+   "extentNote": "سجل المكتبة: circa 60 scans"
   },
   {
    "id": "ithaf-akhissa-hd125",
@@ -2360,7 +2369,7 @@
    "copied": "بلا تاريخ",
    "copyist": "",
    "death": "321 هـ / 933 م",
-   "folios": "353 لوحة",
+   "folios": "353 لوحة رقمية",
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
@@ -2373,7 +2382,7 @@
    "topic": "لغة",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "353 لوحة",
+   "pages": "353 لوحة رقمية",
    "url": "https://maktabah-zakaria.github.io/kitab/jamhara-ibn-durayd-or321b.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/jamhara-ibn-durayd-or321b.html#preview",
    "previews": [
@@ -2389,7 +2398,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8zMzYuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/jamhara-ibn-durayd-or321b.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2022644"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2022644",
+   "extentNote": "سجل المكتبة يذكر 353 scans (نسخة في ثلاثة أجزاء)"
   },
   {
    "id": "jami-al-fatawa-hd122",
@@ -3358,7 +3368,7 @@
    "copied": "بلا تاريخ",
    "copyist": "",
    "death": "845 هـ / 1442 م",
-   "folios": "487 ورقة",
+   "folios": "970 صفحة (487 لوحة رقمية)",
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
@@ -3371,7 +3381,7 @@
    "topic": "تاريخ وتراجم",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "487 ورقة",
+   "pages": "970 صفحة (487 لوحة رقمية)",
    "url": "https://maktabah-zakaria.github.io/kitab/maqrizi-khitat-or276.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/maqrizi-khitat-or276.html#preview",
    "previews": [
@@ -3387,7 +3397,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV80NjMuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/maqrizi-khitat-or276.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2550501"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2550501",
+   "extentNote": "سجل المكتبة: Form: 970 pages؛ Extent: 487 scans"
   },
   {
    "id": "maqsura-hd45",
@@ -3897,7 +3908,12 @@
    "preview": "",
    "previews": [],
    "image": "https://maktabah-zakaria.github.io/img/mushaf-halle-12a22.webp",
-   "source": "https://opendata.uni-halle.de/handle/1981185920/114539"
+   "source": "https://opendata.uni-halle.de/handle/1981185920/114539",
+   "rights": "ملك عام (PDM 1.0)",
+   "digitized": "2018",
+   "imgMaxEdge": 3009,
+   "quality": "print",
+   "imageCount": 1512
   },
   {
    "id": "mushaf-ishrun-juz",
@@ -4694,7 +4710,7 @@
    "copied": "بلا تاريخ",
    "copyist": "",
    "death": "غير مسجل",
-   "folios": "226 صفحة",
+   "folios": "226 لوحة رقمية",
    "kind": "ملك عام (PDM 1.0)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا قيود، والبيع مسموح — Universiteitsbibliotheek Leiden.",
    "price": 49,
@@ -4707,7 +4723,7 @@
    "topic": "نحو",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "226 صفحة",
+   "pages": "226 لوحة رقمية",
    "url": "https://maktabah-zakaria.github.io/kitab/or-23268-leiden.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/or-23268-leiden.html#preview",
    "previews": [
@@ -4723,7 +4739,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8yMTUuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ4NTUiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/or-23268-leiden.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2509674"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2509674",
+   "extentNote": "سجل المكتبة يذكر 226 scans فقط"
   },
   {
    "id": "or-278-leiden",
@@ -4734,7 +4751,7 @@
    "copied": "بلا تاريخ",
    "copyist": "",
    "death": "435 هـ / 1043 م",
-   "folios": "217 صفحة",
+   "folios": "209 ورقة",
    "kind": "ملك عام (PDM 1.0)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا قيود، والبيع مسموح — Universiteitsbibliotheek Leiden.",
    "price": 49,
@@ -4747,7 +4764,7 @@
    "topic": "طب",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "217 صفحة",
+   "pages": "209 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/or-278-leiden.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/or-278-leiden.html#preview",
    "previews": [
@@ -4763,7 +4780,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8yMDcuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NzAiLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/or-278-leiden.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2008686"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2008686",
+   "extentNote": "سجل المكتبة: Form: 209 folios؛ Extent: 217 scans"
   },
   {
    "id": "qamus-arabi-latini",
@@ -6011,7 +6029,12 @@
    "preview": "",
    "previews": [],
    "image": "https://maktabah-zakaria.github.io/img/risalat-damanhuri-kam-wa-kain.webp",
-   "source": "https://opendata.uni-halle.de/handle/1981185920/105524"
+   "source": "https://opendata.uni-halle.de/handle/1981185920/105524",
+   "rights": "CC BY 4.0",
+   "digitized": "2022",
+   "imgMaxEdge": 3070,
+   "quality": "print",
+   "imageCount": 63
   },
   {
    "id": "riyad-al-salihin-bsb128",
@@ -6606,7 +6629,12 @@
    "preview": "",
    "previews": [],
    "image": "https://maktabah-zakaria.github.io/img/sharh-mulhat-al-i3rab-ramli.webp",
-   "source": "https://opendata.uni-halle.de/handle/1981185920/94231"
+   "source": "https://opendata.uni-halle.de/handle/1981185920/94231",
+   "rights": "CC BY 4.0",
+   "digitized": "2022",
+   "imgMaxEdge": 2335,
+   "quality": "screen",
+   "imageCount": 429
   },
   {
    "id": "sharh-shafiya-bsb1247",
@@ -7914,7 +7942,7 @@
    "copied": "1566 م",
    "copyist": "",
    "death": "429 هـ / 1038 م",
-   "folios": "",
+   "folios": "351 صفحة",
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
@@ -7927,7 +7955,7 @@
    "topic": "أدب",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "",
+   "pages": "351 صفحة",
    "url": "https://maktabah-zakaria.github.io/kitab/yatimah-dahr-or23b.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/yatimah-dahr-or23b.html#preview",
    "previews": [
@@ -7943,7 +7971,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8zNDMuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NzIwIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
    "image": "https://maktabah-zakaria.github.io/img/yatimah-dahr-or23b.webp",
-   "source": "https://digitalcollections.universiteitleiden.nl/view/item/3321138"
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/3321138",
+   "extentNote": "سجل المكتبة: Extent: 351 p."
   },
   {
    "id": "zahr-al-kimam-hd75",
@@ -7998,7 +8027,7 @@
    "copied": "1311 هجرية / 1893 م",
    "copyist": "",
    "death": "المراكشي: ت 647 هجرية",
-   "folios": "316",
+   "folios": "316 صفحة (91 + 225)",
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال والبيع مع ذكر المصدر. Credit: ULB Sachsen-Anhalt، مجموعة الجمعية الشرقية الألمانية (DMG)",
    "price": 49,
@@ -8011,12 +8040,17 @@
    "topic": "تاريخ وتراجم",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "316",
+   "pages": "316 صفحة (91 + 225)",
    "url": "https://maktabah-zakaria.github.io/kitab/zahrat-al-as-halle.html",
    "preview": "",
    "previews": [],
    "image": "https://maktabah-zakaria.github.io/img/zahrat-al-as-halle.webp",
-   "source": "https://opendata.uni-halle.de/handle/1981185920/105523"
+   "source": "https://opendata.uni-halle.de/handle/1981185920/105523",
+   "rights": "CC BY 4.0",
+   "digitized": "2022",
+   "imgMaxEdge": 3015,
+   "quality": "print",
+   "imageCount": 1014
   },
   {
    "id": "zubdat-al-amal-makkah",
