@@ -325,12 +325,13 @@ def money(p):
 
 
 def img_src(b, depth):
+    # الصور كتجي من جذر الموقع (img/ وthumbs/) — مسار مطلق باش يخدم من أي عمق.
     src = b['_img'] or ''
     if src.startswith('http'):
         return src
     if not src:
         return placeholder(b['title'])
-    return '../' * depth + src
+    return '/' + src
 
 
 def placeholder(title):
