@@ -1,0 +1,107 @@
+/* طباعة القراءة لصفحات المقالات فقط (maqalat/*.html عدا الفهرس).
+   Amiri نصّ نسخي مصمّم للقراءة المتصلة، والمقاس والقياس هنا للقراءة الطويلة
+   لا لشبكة متجر: 19.5px، تباعد سطور 1.9، عمود قياسه نحو 67 حرفاً عربياً. */
+
+.read {
+  max-width: 620px;           /* ~67 حرفاً عربياً عند 19.5px بخط أميري */
+  margin: 0 auto;
+  padding: 26px 0 10px;
+}
+
+.read p {
+  font-family: "Amiri", "Noto Naskh Arabic", serif;
+  font-size: 19.5px;
+  line-height: 1.9;
+  margin: 0 0 1.05em;
+  color: var(--ink);
+  text-align: right;
+  word-spacing: normal;
+}
+
+.read p:last-child { margin-bottom: 0; }
+
+.read .page__title {
+  font-family: "Amiri", "Noto Naskh Arabic", serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.45;
+  margin: 6px 0 22px;
+  padding-bottom: 14px;
+  color: var(--ink);
+}
+
+.read h2 {
+  font-family: "Amiri", "Noto Naskh Arabic", serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.5;
+  margin: 1.7em 0 0.7em;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule-soft);
+  color: var(--ink);
+}
+
+.read bdi,
+.read b {
+  font-family: "Amiri", "Noto Naskh Arabic", serif;
+  font-weight: 700;
+}
+
+/* فاصل المقال: سطر صغير لا يتنافس مع المتن */
+.read .page__note {
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0 0 10px;
+}
+
+/* قائمة «اقرأ أيضاً» تبقى أصغر من المتن لتبقى ملحقة لا جزءاً منه */
+.read .page__links {
+  margin-top: 40px;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.read .page__links h2 {
+  border: 0;
+  margin: 0 0 12px;
+  padding: 0;
+  font-size: 23px;
+}
+
+.read .page__links ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.read .page__links li {
+  font-family: "Amiri", "Noto Naskh Arabic", serif;
+  font-size: 18px;
+  line-height: 1.75;
+  margin: 0 0 8px;
+}
+
+.read .page__links a {
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .read {
+    padding: 18px 4px 6px;
+  }
+  .read p {
+    font-size: 19px;
+    line-height: 1.88;
+    margin-bottom: 1em;
+  }
+  .read .page__title {
+    font-size: 27px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+  }
+  .read h2 { font-size: 22px; }
+  .read .page__links { margin-top: 30px; }
+}
