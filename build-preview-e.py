@@ -656,7 +656,7 @@ about_body = """<div class="wrap"><p class="crumb"><a href="index.html">الرئ
 open(os.path.join(OUT, 'about.html'), 'w', encoding='utf-8').write(page('من نحن', about_body, 'من نحن'))
 
 CSS3 = '''
-.buy{width:max-content;max-width:100%%}
+.buy{width:max-content;max-width:100%}
 table.spec td a{color:var(--ink);text-decoration:none}
 table.spec td a:hover{color:var(--brown)}
 @media(max-width:620px){
