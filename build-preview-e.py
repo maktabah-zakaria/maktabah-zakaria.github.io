@@ -288,18 +288,19 @@ def page(title, body, active='', depth=0, extra=''):
 <header class="top"><div class="wrap">
 <div class="bar"><a class="brand" href="%(up)sindex.html">%(site)s<small>نسخ رقمية من المخطوطات العربية</small></a><span class="sp"></span>
 <form class="hsearch" action="%(up)ssearch.html"><input name="q" placeholder="عنوان، مؤلف، مكتبة…" aria-label="بحث"><button type="submit">بحث</button></form></div>
-<nav class="main">%(nav)s</nav></div>
+<nav class="main">%(nav)s</nav>
+<details class="mnav"><summary>☰ القائمة</summary><div class="mlinks">%(nav)s</div></details></div>
 <div class="trust"><div class="wrap"><ul>
 <li><b>%(n)s</b> نسخة موثقة</li><li><b>%(nl)s</b> مكتبات عالمية</li><li><b>%(nsec)s</b> أقسام</li>
 <li>ترخيص تجاري متحقق لكل نسخة</li><li>معاينة مجانية قبل الشراء</li><li>توصيل رقمي فوري</li><li>الطلب على واتساب</li>
 </ul></div></div></header>
 %(body)s
 <footer><div class="wrap"><div class="g">
-<div><span class="brand">%(site)s</span><p>نسخ رقمية من مخطوطات عربية محفوظة في مكتبات عالمية، بترخيص كيسمح بالبيع، ومع كل نسخة ذكر المكتبة المصدر.</p></div>
+<div><span class="brand">%(site)s</span><p>نسخ رقمية من مخطوطات عربية محفوظة في مكتبات عالمية، بترخيص يسمح بالبيع، ومع كل نسخة ذكر المكتبة المصدر.</p></div>
 <div><h3>تصفّح</h3><a href="%(up)sarchive.html">كل النسخ</a><a href="%(up)sindex.html#sections">الأقسام</a><a href="%(up)scentury.html">حسب القرن</a><a href="%(up)sauthors.html">المؤلفون</a></div>
 <div><h3>المكتبات</h3>%(flibs)s</div>
 <div><h3>المتجر</h3><a href="%(up)ssearch.html">البحث</a><a href="%(up)sabout.html">من نحن</a><a href="%(up)sfree.html">المعاينة المجانية</a><a href="%(up)sfree.html#license">الترخيص والمصدر</a></div>
-</div><div class="end"><span>كل نسخة معاها رقم حفظها في المكتبة المصدر.</span><span>الطلب والدفع عبر واتساب.</span></div></div></footer>
+</div><div class="end"><span>كل نسخة معها رقم حفظها في المكتبة المصدر.</span><span>الطلب والدفع عبر واتساب.</span></div></div></footer>
 </body></html>""" % {
         't': title, 'site': SITE, 'body': body, 'n': N, 'nl': NLIB, 'nsec': NSEC, 'up': up, 'extra': extra,
         'nav': nav(active, up),
@@ -354,13 +355,13 @@ def card(b, depth):
 def row(b):
     return """<div class="row" data-s="%s" data-l="%s" data-c="%s" data-q="%s">
 <img class="th" src="%s" alt="" loading="lazy">
-<div><a class="ti" href="book/%s.html">%s</a><div class="me">%s · %s · %s</div></div>
-<div class="me">%s · %s</div><div class="pr">%s</div>
+<div><a class="ti" href="book/%s.html">%s</a><div class="me">%s · %s</div></div>
+<div class="me libline">%s · %s</div><div class="pr">%s</div>
 <div class="ac"><a class="btn sm ghost" href="book/%s.html#preview">معاينة</a><a class="btn sm" href="%s">اطلب</a></div></div>""" % (
         b['_sec'], slugify(b['library']), b['_cent'],
         (b['title'] + ' ' + b['author'] + ' ' + b['library'] + ' ' + b['shelf']).lower(),
-        img_src(b, 0), b['id'], b['title'], b['author'], b['library'], b['shelf'],
-        b['library'], b['copied'], money(b['price']), b['id'], WA)
+        img_src(b, 0), b['id'], b['title'], b['author'], b['library'],
+        b['library'], b['shelf'], money(b['price']), b['id'], WA)
 
 
 # ---------------------------------------------------------------- 1) الرئيسية
@@ -389,8 +390,8 @@ home = """
 <div class="hero"><div class="wrap">
 <h1>%(site)s</h1>
 <p class="sub">%(n)s نسخة رقمية من مخطوطات عربية محفوظة في %(nl)s مكتبات عالمية. ترخيص متحقق لكل نسخة، معاينة مجانية قبل الشراء، والتوصيل رقمي فوري عبر واتساب.</p>
-<form class="sbox" action="search.html"><input name="q" placeholder="قلّب على عنوان، مؤلف، مكتبة، أو رقم حفظ…" aria-label="بحث"><button type="submit">بحث</button></form>
-<div class="stats"><div><b>%(n)s</b><span>نسخة موثقة</span></div><div><b>%(nl)s</b><span>مكتبات عالمية</span></div><div><b>%(nsec)s</b><span>أقسام موضوعية</span></div><div><b>%(nau)s</b><span>مؤلف</span></div><div><b>%(np)s</b><span>د.م كتبدا من</span></div></div>
+<form class="sbox" action="search.html"><input name="q" placeholder="ابحث عن عنوان أو مؤلف أو مكتبة أو رقم حفظ…" aria-label="بحث"><button type="submit">بحث</button></form>
+<div class="stats"><div><b>%(n)s</b><span>نسخة موثقة</span></div><div><b>%(nl)s</b><span>مكتبات عالمية</span></div><div><b>%(nsec)s</b><span>أقسام موضوعية</span></div><div><b>%(nau)s</b><span>مؤلف</span></div><div><b>%(np)s</b><span>د.م ابتداءً من</span></div></div>
 <div class="chips"><a href="archive.html">تصفّح كل النسخ</a><a href="#sections">الأقسام</a><a href="libs.html">حسب المكتبة</a><a href="century.html">حسب القرن</a><a href="free.html">المعاينة المجانية</a></div>
 <div class="shelf">%(shelf)s</div>
 </div></div>
@@ -399,15 +400,15 @@ home = """
 <section class="blk"><div class="wrap"><div class="sh"><h2>من كل مكتبة</h2><span class="ln"></span><a href="libs.html">كل المكتبات ←</a></div><div class="grid8">%(perlib)s</div></div></section>
 <section class="blk"><div class="wrap"><div class="sh"><h2>حسب المكتبة</h2><span class="ln"></span><a href="libs.html">كل المكتبات ←</a></div><div class="cats">%(libs)s</div></div></section>
 <section class="blk"><div class="wrap"><div class="sh"><h2>حسب القرن</h2><span class="ln"></span><a href="century.html">التفصيل ←</a></div><div class="cats">%(cents)s</div></div></section>
-<section class="blk"><div class="wrap"><div class="sh"><h2>كيفاش كتشتري</h2><span class="ln"></span></div>
-<div class="cats"><div class="cat"><b>1. عاين مجاناً</b><span>12 ورقة من النسخة قبل ما تخلّص، بلا تسجيل.</span></div>
-<div class="cat"><b>2. اطلب على واتساب</b><span>كتصيفط رقم الحفظ، وكنأكدو ليك الترخيص والثمن.</span></div>
-<div class="cat"><b>3. توصلك النسخة</b><span>ملفات الصور كاملة بجودة المكتبة + صفحة تعريف بالمصدر.</span></div>
-<div class="cat"><b>الترخيص واضح</b><span>كل نسخة معاها نص الترخيص اللي كيسمح بالبيع.</span></div>
-<div class="cat"><b>بلا اشتراك</b><span>كتخلّص مرة واحدة، والملف ديالك.</span></div></div></div></section>
+<section class="blk"><div class="wrap"><div class="sh"><h2>كيف تشتري</h2><span class="ln"></span></div>
+<div class="cats"><div class="cat"><b>1. عاين مجاناً</b><span>اثنتا عشرة ورقة من النسخة قبل الدفع، دون تسجيل.</span></div>
+<div class="cat"><b>2. اطلب على واتساب</b><span>أرسل رقم الحفظ، ونؤكد لك الترخيص والثمن.</span></div>
+<div class="cat"><b>3. توصلك النسخة</b><span>ملفات الصور كاملة بجودة المكتبة، مع صفحة تعريف بالمصدر.</span></div>
+<div class="cat"><b>الترخيص واضح</b><span>كل نسخة معها نص الترخيص الذي يسمح بالبيع.</span></div>
+<div class="cat"><b>دون اشتراك</b><span>تدفع مرة واحدة، والملف ملكك.</span></div></div></div></section>
 <section class="blk"><div class="wrap"><div class="sh"><h2>أحدث الإضافات</h2><span class="ln"></span><a href="archive.html">كل النسخ (%(n)s) ←</a></div><div class="rows">%(rows16)s</div></div></section>
 <section class="blk"><div class="wrap"><div class="sh"><h2>من نحن</h2><span class="ln"></span><a href="about.html">التفصيل ←</a></div>
-<p>كنجمعو نسخ رقمية من مخطوطات عربية محفوظة في مكتبات عالمية، وكنبيعوها بترخيص كيسمح بالاستعمال التجاري مع ذكر المصدر. %(n)s نسخة من %(nl)s مكتبات و%(nau)s مؤلف، وكل واحدة فيها رقم حفظها وترخيصها ونصها. اللي ما كيسمحش ترخيصه بالبيع ما كاينش هنا.</p></div></section>
+<p>نجمع نسخاً رقمية من مخطوطات عربية محفوظة في مكتبات عالمية، ونبيعها بترخيص يسمح بالاستعمال التجاري مع ذكر المصدر. %(n)s نسخة من %(nl)s مكتبات و%(nau)s مؤلفاً، وكل واحدة فيها رقم حفظها وترخيصها ونصها. والنسخ التي لا يسمح ترخيصها بالبيع غير موجودة هنا.</p></div></section>
 """ % {'site': SITE, 'n': N, 'nl': NLIB, 'nsec': NSEC, 'nau': NAU, 'np': NPRICE,
        'secs': secs_html, 'recent': ''.join(card(b, 0) for b in recent),
        'libs': libs_html, 'cents': cents_html, 'shelf': shelf,
@@ -422,13 +423,13 @@ arch = """
 <div class="wrap"><p class="crumb"><a href="index.html">الرئيسية</a> / كل النسخ</p>
 <div class="sh"><h2>كل النسخ (%(n)s)</h2><span class="ln"></span></div>
 <div class="filters">
-<input type="search" id="q" placeholder="قلّب: عنوان، مؤلف، مكتبة، رقم حفظ…">
+<input type="search" id="q" placeholder="ابحث: عنوان، مؤلف، مكتبة، رقم حفظ…">
 <select id="fs"><option value="">كل الأقسام</option>%(secopt)s</select>
 <select id="fl"><option value="">كل المكتبات</option>%(libopt)s</select>
 <select id="fc"><option value="">كل القرون</option>%(centopt)s</select>
 <span class="n"><b id="cnt">%(n)s</b> نسخة</span></div>
 <div class="rows" id="rows">%(rows)s</div>
-<p style="padding:14px 0;color:#6b6357;font-size:13.5px">كل سطر كيعرض: الغلاف، العنوان، المؤلف، المكتبة ورقم الحفظ، تاريخ النسخ، الثمن، وأزرار المعاينة والطلب.</p></div>
+<p style="padding:14px 0;color:#6b6357;font-size:13.5px">كل سطر يعرض: الغلاف، العنوان، المؤلف، المكتبة ورقم الحفظ، الثمن، وأزرار المعاينة والطلب.</p></div>
 <script>
 (function(){var q=document.getElementById('q'),fs=document.getElementById('fs'),fl=document.getElementById('fl'),fc=document.getElementById('fc'),rows=[].slice.call(document.querySelectorAll('.row')),cnt=document.getElementById('cnt');
 function f(){var t=q.value.trim().toLowerCase(),s=fs.value,l=fl.value,c=fc.value,n=0;
@@ -467,14 +468,15 @@ for b in books:
 <div class="wrap"><p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../archive.html">كل النسخ</a> / <a href="../section/%(sec)s.html">%(secname)s</a> / <a href="../lib/%(libslug)s.html">%(lib)s</a> / %(title)s</p>
 <div class="bk">
 <div class="plate"><img class="main" src="%(main)s" alt="%(title)s" width="560"><div class="strip">%(strip)s</div>
-<p style="font-size:12.5px;color:#6b6357;margin:8px 2px 0">صور النسخة من %(lib)s — رقم الحفظ %(shelf)s.</p></div>
+<p style="font-size:12.5px;color:#6b6357;margin:8px 2px 0">صور النسخة من %(lib)s، رقم الحفظ %(shelf)s.</p></div>
 <div>
 <p class="kick">%(topic)s · %(kind)s</p>
 <h1>%(title)s</h1>
 <p class="au">المؤلف: <a href="../%(auslug)s.html">%(author)s</a>%(death)s</p>
-<div class="buy"><span class="p">%(price)s<small>النسخة الرقمية كاملة</small></span>
+<div class="buy"><span class="p">%(price)s<small>النسخة الرقمية الكاملة</small></span>
 <a class="btn" href="%(wa)s">اطلب على واتساب</a>
-<a class="btn ghost" href="#preview">معاينة %(pvc)d صورة مجاناً</a></div>
+<a class="btn ghost" href="#preview">معاينة %(pvc)d صور مجاناً</a>
+<span class="buyline">توصيل رقمي فوري · الترخيص مع الملف</span></div>
 <table class="spec">
 <tr><th>المكتبة المصدر</th><td><a href="../lib/%(libslug)s.html">%(lib)s</a></td></tr>
 <tr><th>رقم الحفظ</th><td>%(shelf)s</td></tr>
@@ -485,30 +487,31 @@ for b in books:
 <tr><th>الترخيص</th><td>%(kind)s — كيسمح بالبيع مع ذكر المصدر</td></tr>
 <tr><th>التوصيل</th><td>رقمي فوري عبر واتساب</td></tr>
 </table>
-<p style="font-size:13.5px;color:#6b6357;margin:10px 0 0">الملف كامل بجودة المكتبة، ومعاه صفحة تعريف فيها المكتبة المصدر ورقم الحفظ والترخيص.</p>
+<p style="font-size:13.5px;color:#6b6357;margin:10px 0 0">كل نسخة موثقة بمصدرها: المكتبة، رقم الحفظ، والترخيص.</p>
 </div></div>
 
 <div class="tabs"><a class="on" href="#p1">الوصف</a><a href="#p2">المخطوط</a><a href="#p3">حالة النسخة</a><a href="#p4">الترخيص والمصدر</a></div>
 <div class="panel" id="p1"><h3>الوصف</h3>
-<p>«%(title)s» للمؤلّف %(author)s%(death)s. نسخة مخطوطة محفوظة في %(lib)s تحت رقم الحفظ %(shelf)s، فيها %(folios)s ورقة، وتاريخ نسخها %(copied)s.</p>
-<p>هاد النسخة كتندرج تحت موضوع %(topic)s، وكتنتمي لمجموعة %(lib)s اللي كتحفظ الأصل. الوصف هنا مبني على بيانات سجل المكتبة نفسها: العنوان، المؤلف، رقم الحفظ، عدد الأوراق، وتاريخ النسخ. ما زدناش شي حاجة من عندنا على السجل.</p>
-<p>اللي كتشري كيوصله الملف الرقمي كامل بجودة المكتبة (%(pvc)d صورة فالمعاينة)، مع صفحة تعريف فيها هاد البيانات كاملة ومنها اسم المكتبة المصدر ورقم الحفظ ونص الترخيص.</p></div>
+<p>«%(title)s» للمؤلف %(author)s%(death)s. نسخة مخطوطة محفوظة في %(lib)s تحت رقم الحفظ %(shelf)s، فيها %(folios)s ورقة، وتاريخ نسخها %(copied)s.</p>
+<p>تندرج هذه النسخة تحت موضوع %(topic)s، وتنتمي إلى مجموعة %(lib)s التي تحفظ الأصل. الوصف هنا مبني على بيانات سجل المكتبة نفسه: العنوان، المؤلف، رقم الحفظ، عدد الأوراق، وتاريخ النسخ. لم نضف شيئاً من عندنا إلى السجل.</p>
+<p>من يشتري يصله الملف الرقمي كاملاً بجودة المكتبة (%(pvc)d صورة في المعاينة)، مع صفحة تعريف بهذه البيانات كاملة، ومنها اسم المكتبة المصدر ورقم الحفظ ونص الترخيص.</p></div>
 <div class="panel" id="p2"><h3>المخطوط</h3>
-<p>المؤلّف: %(author)s%(death)s. الموضوع: %(topic)s. المكتبة الحافظة: %(lib)s. رقم الحفظ: %(shelf)s.</p>
-<p>عدد الأوراق المسجّل فسجل المكتبة: %(folios)s. تاريخ النسخ: %(copied)s — أي %(cent)s.</p>
-<p>هادي البيانات الرسمية ديال النسخة. أي سؤال على الورق أو الخط أو الزخرفة، سولو فواتساب قبل الطلب، وكنجاوبو من صور المكتبة نفسها.</p></div>
+<p>المؤلف: %(author)s%(death)s. الموضوع: %(topic)s. المكتبة الحافظة: %(lib)s. رقم الحفظ: %(shelf)s.</p>
+<p>عدد الأوراق المسجل في سجل المكتبة: %(folios)s. تاريخ النسخ: %(copied)s، أي %(cent)s.</p>
+<p>هذه البيانات الرسمية للنسخة. لأي سؤال عن الورق أو الخط أو الزخرفة، اسأل على واتساب قبل الطلب، وسنجيب من صور المكتبة نفسها.</p></div>
 <div class="panel" id="p3"><h3>حالة النسخة</h3>
-<p>هادي نسخة رقمية من المخطوط الأصلي، ماشي المخطوط نفسه. الصور كتجي من %(lib)s، وكتوصلك بنفس الجودة اللي كتعرضها المكتبة.</p>
-<p>حالة الأصل (الورق، البقع، النقص) كتبان فالصور. إلا كانت شي ورقة ناقصة ولا فيها بقع، غادي تشوفها فالمعاينة قبل ما تخلّص.</p>
-<p>ما كنصلحو فالصور: ما كنزيدو ألوان وما كنبدلو النص. اللي كتشوف فالمعاينة هو اللي كيوصلك.</p></div>
+<p>هذه نسخة رقمية من المخطوط الأصلي، وليست المخطوط نفسه. الصور تأتي من %(lib)s، وتصلك بنفس الجودة التي تعرضها المكتبة.</p>
+<p>حالة الأصل (الورق، البقع، النقص) تظهر في الصور. وإن كانت ورقة ناقصة أو فيها بقع، ستراها في المعاينة قبل الدفع.</p>
+<p>لا نعدّل الصور: لا نضيف ألواناً ولا نغيّر النص. ما تراه في المعاينة هو ما يصلك.</p></div>
 <div class="panel" id="p4"><h3>الترخيص والمصدر</h3>
 <div class="lic">%(license)s</div>
-<p style="margin-top:12px">المكتبة المصدر: %(lib)s. رقم الحفظ: %(shelf)s. هاد الترخيص هو اللي كيسمح ببيع النسخة الرقمية، وذكر المصدر واجب وكيجي مع كل ملف.</p>
-<p>النسخ اللي ترخيصها ما كيسمحش بالبيع ما كايناش فالمكتبة، ولو كانت مخطوطات مهمة.</p></div>
+<p style="margin-top:12px">المكتبة المصدر: %(lib)s. رقم الحفظ: %(shelf)s. هذا الترخيص هو الذي يسمح ببيع النسخة الرقمية، وذكر المصدر واجب ويأتي مع كل ملف.</p>
+<p>النسخ التي لا يسمح ترخيصها بالبيع غير موجودة في المكتبة، ولو كانت مخطوطات مهمة.</p></div>
 
+<div class="strip mstrip">%(strip)s</div>
 <div id="preview"><div class="sh"><h2>فهرس المعاينة (%(pvc)d صورة)</h2><span class="ln"></span><a href="../free.html">المعاينة المجانية ←</a></div>
 <div class="pv">%(pvgrid)s</div>
-<p style="font-size:13.5px;color:#6b6357">هادي أول %(shown)d صور من النسخة. الملف الكامل كيتسلّم عبر واتساب من بعد الطلب.</p></div>
+<p style="font-size:13.5px;color:#6b6357">هذه أول %(shown)d صور من النسخة. والملف الكامل يُسلّم عبر واتساب بعد الطلب.</p></div>
 
 <section class="blk"><div class="sh"><h2>نسخ أخرى من %(lib)s</h2><span class="ln"></span><a href="../lib/%(libslug)s.html">كل نسخ المكتبة (%(libn)d) ←</a></div>
 <div class="grid8">%(same)s</div></div>
@@ -527,7 +530,7 @@ for s in SECORDER:
     lst = sections.get(s, [])
     body = """<div class="wrap"><p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../archive.html">كل النسخ</a> / %(name)s</p>
 <div class="sh"><h2>%(name)s — %(n)d نسخة</h2><span class="ln"></span><a href="../archive.html">كل النسخ ←</a></div>
-<p style="color:#6b6357;font-size:14.5px;margin:0 0 14px">هاد القسم كيجمع النسخ اللي موضوعها المسجّل فسجل المكتبة واحد من: %(topics)s.</p>
+<p style="color:#6b6357;font-size:14.5px;margin:0 0 14px">يجمع هذا القسم النسخ التي موضوعها المسجل في سجل المكتبة واحد من: %(topics)s.</p>
 <div class="rows">%(rows)s</div></div>""" % {
         'name': SECNAME[s], 'n': len(lst), 'rows': ''.join(row(x) for x in lst),
         'topics': '، '.join(t for t in TOPIC2SEC if TOPIC2SEC[t] == s)}
@@ -554,13 +557,13 @@ for c in cents:
     lst = cents[c]
     body = """<div class="wrap"><p class="crumb"><a href="../index.html">الرئيسية</a> / <a href="../century.html">حسب القرن</a> / %(lbl)s</p>
 <div class="sh"><h2>%(lbl)s — %(n)d نسخة</h2><span class="ln"></span></div>
-<p style="color:#6b6357;font-size:14.5px;margin:0 0 14px">القرن محسوب من تاريخ النسخ المسجّل فسجل المكتبة. النسخ اللي تاريخها غير واضح ولا محل تشكيك كنحطوها فـ«بلا تاريخ» وماشي كنخمّنوها.</p>
+<p style="color:#6b6357;font-size:14.5px;margin:0 0 14px">القرن محسوب من تاريخ النسخ المسجل في سجل المكتبة. النسخ التي تاريخها غير واضح أو محل تشكيك نضعها في «بلا تاريخ»، ولا نخمّنها.</p>
 <div class="rows">%(rows)s</div></div>""" % {'lbl': CENTLABEL(c), 'n': len(lst), 'rows': ''.join(row(x) for x in lst)}
     open(os.path.join(OUT, 'century', c + '.html'), 'w', encoding='utf-8').write(page(CENTLABEL(c), body, 'حسب القرن'))
 
 cent_page = """<div class="wrap"><p class="crumb"><a href="index.html">الرئيسية</a> / حسب القرن</p>
 <div class="sh"><h2>حسب القرن</h2><span class="ln"></span></div>
-<p style="color:#6b6357;font-size:14.5px;margin:0 0 14px">القرن كيتحسب من تاريخ النسخ اللي مسجّل فسجل المكتبة. %(nd)s نسخة تاريخها ما كيتقراش بثقة كنحطوها فـ«بلا تاريخ» — ما كنخمّنوش.</p>
+<p style="color:#6b6357;font-size:14.5px;margin:0 0 14px">القرن يُحسب من تاريخ النسخ المسجل في سجل المكتبة. %(nd)s نسخة تاريخها غير موثوق نضعها في «بلا تاريخ»، ولا نخمّنها.</p>
 <div class="cats">%(cards)s</div></div>""" % {
     'cards': cents_html, 'nd': len(cents.get('0', []))}
 open(os.path.join(OUT, 'century.html'), 'w', encoding='utf-8').write(page('حسب القرن', cent_page, 'حسب القرن'))
@@ -571,8 +574,8 @@ for k, lst in authors.items():
 <div class="sh"><h2>%(name)s</h2><span class="ln"></span></div>
 <p style="color:#6b6357;font-size:14.5px;margin:0 0 12px">عدد النسخ في المكتبة: <b>%(n)d</b>%(death)s</p>
 <div class="panel" style="border-radius:10px;border:1px solid #e2d9c8"><h3>تعريف بالمؤلف</h3>
-<p>%(name)s — %(death2)s. عندنا <b>%(n)d</b> نسخة من مؤلفاته: %(titles)s.</p>
-<p>البيانات مأخوذة من سجلات المكتبات اللي كتحفظ النسخ: تاريخ الوفاة كيتكتب كيما هو مسجّل، وما كنزيدوش ترجمة من عندنا.</p></div>
+<p>%(name)s — %(death2)s. لدينا <b>%(n)d</b> نسخة من مؤلفاته: %(titles)s.</p>
+<p>البيانات مأخوذة من سجلات المكتبات التي تحفظ النسخ: تاريخ الوفاة يُكتب كما هو مسجل، ولا نضيف ترجمة من عندنا.</p></div>
 <div class="sh"><h2>نسخ المؤلف</h2><span class="ln"></span></div>
 <div class="grid8">%(cards)s</div></div>""" % {
         'name': k, 'n': len(lst), 'death': (' · ' + lst[0]['death']) if lst[0].get('death') else '',
@@ -585,7 +588,7 @@ au_rows = ''.join('<div class="row" style="grid-template-columns:1fr 120px 110px
                   for k, lst in sorted(authors.items(), key=lambda kv: kv[0]))
 au_page = """<div class="wrap"><p class="crumb"><a href="index.html">الرئيسية</a> / المؤلفون</p>
 <div class="sh"><h2>المؤلفون (%(nau)d)</h2><span class="ln"></span></div>
-<div class="filters"><input type="search" id="aq" placeholder="قلّب على مؤلف…"><span class="n"><b id="ac">%(nau)d</b> مؤلف</span></div>
+<div class="filters"><input type="search" id="aq" placeholder="ابحث عن مؤلف…"><span class="n"><b id="ac">%(nau)d</b> مؤلف</span></div>
 <div class="rows" id="arows">%(rows)s</div></div>
 <script>(function(){var q=document.getElementById('aq'),rs=[].slice.call(document.querySelectorAll('#arows .row')),c=document.getElementById('ac');q.addEventListener('input',function(){var t=q.value.trim().toLowerCase(),n=0;rs.forEach(function(r){var ok=r.textContent.toLowerCase().indexOf(t)>-1;r.style.display=ok?'':'none';if(ok)n++;});c.textContent=n;});})();</script>""" % {
     'nau': NAU, 'rows': au_rows}
@@ -611,7 +614,7 @@ function run(){var t=q.value.trim().toLowerCase();
 var hits=D.filter(function(x){return !t||(x.t+' '+x.a+' '+x.l+' '+x.s+' '+x.k+' '+x.c).toLowerCase().indexOf(t)>-1;});
 hits.sort(function(a,b){var A=a.t.toLowerCase().indexOf(t),B=b.t.toLowerCase().indexOf(t);return (A<0?9:A)-(B<0?9:B);});
 cnt.textContent=hits.length;
-res.innerHTML=hits.slice(0,150).map(function(x){return '<a href="'+x.u+'"><b>'+esc(x.t)+'</b><span>'+esc(x.a)+' · '+esc(x.l)+' · '+esc(x.s)+' · '+esc(x.c)+'</span><i>'+x.p+' د.م</i></a>';}).join('')||'<p style="padding:16px 4px;color:#6b6357">ما لقيناش نتيجة. جرّب كلمة أخرى.</p>';}
+res.innerHTML=hits.slice(0,150).map(function(x){return '<a href="'+x.u+'"><b>'+esc(x.t)+'</b><span>'+esc(x.a)+' · '+esc(x.l)+' · '+esc(x.s)+' · '+esc(x.c)+'</span><i>'+x.p+' د.م</i></a>';}).join('')||'<p style="padding:16px 4px;color:#6b6357">لا توجد نتيجة. جرّب كلمة أخرى.</p>';}
 q.addEventListener('input',run);
 var m=location.search.match(/[?&]q=([^&]*)/);if(m){q.value=decodeURIComponent(m[1].replace(/\\+/g,' '));}
 run();})();
@@ -629,9 +632,9 @@ free_blocks = ''.join("""<div class="panel" style="border-radius:10px;border:1px
                        for b in feat)
 free_body = """<div class="wrap"><p class="crumb"><a href="index.html">الرئيسية</a> / المعاينة المجانية</p>
 <div class="sh"><h2>المعاينة المجانية</h2><span class="ln"></span></div>
-<p style="max-width:760px;color:#4a443a">قبل ما تخلّص، شوف بعينك. هنا %(nf)d نسخة كاملة المعاينة، كل واحدة فيها 6 صور من أوراقها كما كتعرضهم المكتبة الحافظة. المعاينة مجانية وبلا تسجيل، والملف الكامل كيتسلّم عبر واتساب من بعد الطلب.</p>
+<p style="max-width:760px;color:#4a443a">قبل الدفع، شاهد بعينك. هنا %(nf)d نسخة كاملة المعاينة، كل واحدة فيها 6 صور من أوراقها كما تعرضها المكتبة الحافظة. المعاينة مجانية ودون تسجيل، والملف الكامل يُسلّم عبر واتساب بعد الطلب.</p>
 <div id="license" class="panel" style="border-radius:10px;border:1px solid #e2d9c8"><h3>الترخيص والمصدر</h3>
-<p>كل نسخة عندنا ترخيصها مكتوب فصفحتها. كنبيعو غير النسخ اللي ترخيصها كيسمح بالاستعمال التجاري (ملكية عامة، PDM، CC BY 4.0)، ومع كل ملف كيجي ذكر المكتبة المصدر ورقم الحفظ.</p>
+<p>كل نسخة عندنا ترخيصها مكتوب في صفحتها. نبيع فقط النسخ التي يسمح ترخيصها بالاستعمال التجاري (ملكية عامة، PDM، CC BY 4.0)، ومع كل ملف يأتي ذكر المكتبة المصدر ورقم الحفظ.</p>
 <p>النسخ اللي ترخيصها ما كيسمحش بالبيع ما كايناش فالمكتبة، ولو كانت مخطوطات مهمة.</p></div>
 %(blocks)s</div>""" % {'nf': len(feat), 'blocks': free_blocks}
 open(os.path.join(OUT, 'free.html'), 'w', encoding='utf-8').write(page('المعاينة المجانية', free_body, 'المعاينة المجانية'))
@@ -640,9 +643,9 @@ open(os.path.join(OUT, 'free.html'), 'w', encoding='utf-8').write(page('المع
 about_body = """<div class="wrap"><p class="crumb"><a href="index.html">الرئيسية</a> / من نحن</p>
 <div class="sh"><h2>من نحن</h2><span class="ln"></span></div>
 <div class="panel" style="border-radius:10px;border:1px solid #e2d9c8">
-<p>%(site)s كيجمع نسخ رقمية من مخطوطات عربية محفوظة في مكتبات عالمية، وكيبيعها بترخيص كيسمح بالاستعمال التجاري مع ذكر المصدر. كل نسخة فالمكتبة معاها: رقم حفظها، المكتبة اللي كتحفظ الأصل، عدد الأوراق، تاريخ النسخ، ونص ترخيصها.</p>
+<p>%(site)s يجمع نسخاً رقمية من مخطوطات عربية محفوظة في مكتبات عالمية، ويبيعها بترخيص يسمح بالاستعمال التجاري مع ذكر المصدر. كل نسخة في المكتبة معها: رقم حفظها، المكتبة التي تحفظ الأصل، عدد الأوراق، تاريخ النسخ، ونص ترخيصها.</p>
 <p>الأرقام: <b>%(n)s</b> نسخة · <b>%(nl)s</b> مكتبات · <b>%(nsec)s</b> أقسام موضوعية · <b>%(nau)s</b> مؤلف. الثمن كيبدا من <b>%(np)s</b> د.م للنسخة الرقمية كاملة.</p>
-<p>الطلب كيتم على واتساب: كتصيفط رقم الحفظ، وكنأكدو ليك الترخيص والثمن، ومن بعد كتوصلك الملفات وصفحة التعريف بالمصدر. التوصيل رقمي فوري.</p>
+<p>الطلب يتم على واتساب: ترسل رقم الحفظ، ونؤكد لك الترخيص والثمن، ثم تصلك الملفات وصفحة التعريف بالمصدر. التوصيل رقمي فوري.</p>
 <p>ما كنصلحو فالصور: ما كنزيدو ألوان وما كنبدلو النص. اللي كتشوف فالمعاينة هو اللي كيوصلك.</p>
 <p>للتواصل: <a href="%(wa)s">واتساب</a> فقط.</p></div>
 <div class="sh" style="margin-top:22px"><h2>الأقسام</h2><span class="ln"></span></div>
@@ -652,8 +655,24 @@ about_body = """<div class="wrap"><p class="crumb"><a href="index.html">الرئ
                                             'wa': WA, 'secs': secs_html, 'libs': libs_html}
 open(os.path.join(OUT, 'about.html'), 'w', encoding='utf-8').write(page('من نحن', about_body, 'من نحن'))
 
+CSS2 = '''
+.buyline{font-size:12.5px;color:#6b6357;margin-inline-start:auto}
+.mnav{display:none}.mstrip{display:none}
+.libline{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:620px){
+ nav.main{display:none}
+ .mnav{display:block;border-top:1px solid var(--line)}
+ .mnav summary{list-style:none;cursor:pointer;padding:11px 2px;font-size:16px;color:var(--brown);font-weight:700}
+ .mnav summary::-webkit-details-marker{display:none}
+ .mlinks{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+ .mlinks a{padding:10px 4px;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink)}
+ .trust ul{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;gap:18px;padding:6px 0}
+ .plate .strip{display:none}
+ .mstrip{display:grid;margin:0 0 14px}
+}
+'''
 # ---------------------------------------------------------------- 9) CSS
-open(os.path.join(OUT, 'style.css'), 'w', encoding='utf-8').write(CSS)
+open(os.path.join(OUT, 'style.css'), 'w', encoding='utf-8').write(CSS + CSS2)
 assert CSS.count('{') == CSS.count('}'), 'CSS braces unbalanced'
 
 print('done: %d book pages, %d sections, %d libs, %d authors, %d centuries, %d search rows' % (
