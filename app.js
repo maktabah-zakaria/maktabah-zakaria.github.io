@@ -4223,10 +4223,29 @@ const BOOKS = [
     cover: "paper",
     copy: "الموطأ برواية يحيى بن يحيى الليثي كنص مشكول قابل للبحث والنسخ: 792 صفحة، 4.2 ميغابايت. 45 كتابًا، 703 بابًا، 2883 نصًا مرقّمًا. النص من ويكي مصدر العربي برخصة CC BY-SA 4.0.",
   },
+  {
+    id: "wasit-ghazali-readable",
+    title: "الوسيط في المذهب — أبو حامد محمد الغزالي، نسخة مقروءة",
+    author: "أبو حامد الغزالي، ت 505 هجرية",
+    authorName: "أبو حامد الغزالي",
+    death: "ت 505 هـ",
+    shelf: "نص مصفّف",
+    library: "ويكي مصدر العربي (CC BY-SA 4.0)",
+    libName: "ويكي مصدر",
+    license: "مشاع إبداعي — نَسب المصنَّف، المشاركة على حد سواء 4.0 دولي (CC BY-SA 4.0). النص من ويكي مصدر العربي، تاريخ السحب 15 ديسمبر 2025. النسخة تبقى تحت نفس الرخصة.",
+    kind: "CC BY-SA 4.0",
+    link: "https://ar.wikisource.org/wiki/الوسيط_في_المذهب",
+    sale: true,
+    price: 49,
+    format: "pdf",
+    cover: "paper",
+    copy: "الوسيط في المذهب للغزالي كنص كامل في 1790 صفحة، 8.0 ميغابايت. الأجزاء الثلاثة، مشكول جزئياً 72%، مع 904 تصحيحات مسجّلة بسياقها في جدول مرافق. النص من ويكي مصدر العربي برخصة CC BY-SA 4.0.",
+  },
 ];
 
 // تصنيف كل نسخة (يُستعمل في شرائح التصفح)
 const TOPIC_MAP = {
+  "wasit-ghazali-readable": "فقه",
   "al-fashush-ibn-mammati": "تاريخ وتراجم",
   "sharh-mulhat-al-i3rab-ramli": "نحو",
   "risalat-damanhuri-kam-wa-kain": "لغة",
@@ -4423,6 +4442,7 @@ BOOKS.forEach(function (book) {
 
 // صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
 const THUMBS = {
+  "wasit-ghazali-readable": "img/wasit-ghazali-readable.webp",
   "muwatta-yahya-readable": "img/muwatta-yahya-readable.webp",
   "husn-maqsid-bsb": "thumbs/auto-husn-maqsid-bsb.jpg",
   "ahadith-al-kahhal": "img/ahadith-al-kahhal.webp",
@@ -4615,6 +4635,7 @@ BOOKS.forEach(function (book) {
 
 /* أبعاد حقيقية لكل صورة غلاف (لتجنّب اهتزاز التخطيط قبل تحميل الصورة) */
 const THUMB_DIMS = {
+  "wasit-ghazali-readable": [900, 1276],
   "muwatta-yahya-readable": [633, 900],
   "ahadith-al-kahhal": [400, 533],
   "ajayib-makhluqat-farsi-tusi": [420, 627],

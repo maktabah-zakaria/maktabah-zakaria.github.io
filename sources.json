@@ -1,6 +1,6 @@
 {
-  "total": 191,
-  "sale": 181,
+  "total": 192,
+  "sale": 182,
   "free": 10,
   "libraries": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "ويكي مصدر",
-      "count": 1
+      "count": 2
     }
   ]
 }

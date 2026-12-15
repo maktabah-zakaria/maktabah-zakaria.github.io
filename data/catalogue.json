@@ -1,7 +1,7 @@
 {
- "version": "68f4eb411614",
- "updated": "2026-12-15T19:28:05Z",
- "count": 191,
+ "version": "fc46f44b122a",
+ "updated": "2026-12-15T22:11:27Z",
+ "count": 192,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
   {
@@ -8114,6 +8114,22 @@
    "url": "https://maktabah-zakaria.github.io/kitab/muwatta-yahya-readable.html",
    "pages": 792,
    "fileMB": 4.2,
+   "format": "text-pdf"
+  },
+  {
+   "id": "wasit-ghazali-readable",
+   "title": "الوسيط في المذهب — أبو حامد محمد الغزالي، نسخة مقروءة",
+   "shelf": "نص مصفّف",
+   "library": "ويكي مصدر العربي",
+   "sale": true,
+   "price": 49,
+   "kind": "CC BY-SA 4.0",
+   "license": "مشاع إبداعي — نَسب المصنَّف، المشاركة على حد سواء 4.0 دولي (CC BY-SA 4.0). النص من ويكي مصدر العربي، تاريخ السحب 15 ديسمبر 2025. النسخة تبقى تحت نفس الرخصة.",
+   "source": "https://ar.wikisource.org/wiki/الوسيط_في_المذهب",
+   "preview": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/wasit-ghazali-readable.html#preview",
+   "url": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/wasit-ghazali-readable.html",
+   "pages": 1790,
+   "fileMB": 8.0,
    "format": "text-pdf"
   }
  ]
