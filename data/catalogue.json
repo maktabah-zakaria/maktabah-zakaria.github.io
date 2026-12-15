@@ -1,7 +1,7 @@
 {
- "version": "fc46f44b122a",
- "updated": "2026-12-15T22:11:27Z",
- "count": 192,
+ "version": "e22ed6632987",
+ "updated": "2026-12-15T22:52:07Z",
+ "count": 193,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
   {
@@ -8131,6 +8131,35 @@
    "pages": 1790,
    "fileMB": 8.0,
    "format": "text-pdf"
+  },
+  {
+   "id": "bidaya-ibn-kathir-175h",
+   "title": "البداية والنهاية — مجلدان من مجموعة غاريت 175H",
+   "author": "إسماعيل بن عمر ابن كثير",
+   "library": "مكتبة جامعة برينستون",
+   "shelf": "Garrett 175H",
+   "copied": "شوال 889 هـ (المجلد الأول)",
+   "copyist": "",
+   "death": "ت 774 هجرية (1373 ميلادية)",
+   "folios": "221 + 205 ورقة",
+   "kind": "Princeton: no permission required",
+   "license": "مكتبة جامعة برينستون: لا رسوم على الاستعمال ولا إذن مسبق، والنسبة مطلوبة: Islamic Manuscripts, Garrett no. 175H, Special Collections, Princeton University Library.",
+   "price": 49,
+   "prices": {
+    "entry": 49,
+    "pack": 79
+   },
+   "packReady": true,
+   "sale": true,
+   "topic": "تاريخ",
+   "lang": "ar",
+   "lang_label": "عربي",
+   "pages": 884,
+   "fileMB": 334.8,
+   "format": "pdf",
+   "source": "https://figgy.princeton.edu/catalog/72085476-be1a-402f-8567-f4abfaf0b83d",
+   "url": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/bidaya-ibn-kathir-175h.html",
+   "preview": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/bidaya-ibn-kathir-175h.html#preview"
   }
  ]
 }

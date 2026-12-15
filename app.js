@@ -4241,10 +4241,34 @@ const BOOKS = [
     cover: "paper",
     copy: "الوسيط في المذهب للغزالي كنص كامل في 1790 صفحة، 8.0 ميغابايت. الأجزاء الثلاثة، مشكول جزئياً 72%، مع 904 تصحيحات مسجّلة بسياقها في جدول مرافق. النص من ويكي مصدر العربي برخصة CC BY-SA 4.0.",
   },
+  {
+    id: "bidaya-ibn-kathir-175h",
+    title: "البداية والنهاية — مجلدان من مجموعة غاريت 175H",
+    author: "إسماعيل بن عمر ابن كثير، ت 774 هجرية",
+    authorName: "ابن كثير",
+    death: "ت 774 هجرية (1373 ميلادية)",
+    shelf: "Garrett 175H",
+    folios: "221 + 205 ورقة",
+    copied: "شوال 889 هـ (المجلد الأول)",
+    library: "مكتبة جامعة برينستون",
+    libName: "مكتبة جامعة برينستون",
+    city: "برينستون",
+    license: "مكتبة جامعة برينستون: لا رسوم على الاستعمال ولا إذن مسبق، والنسبة مطلوبة: Islamic Manuscripts, Garrett no. 175H, Special Collections, Princeton University Library.",
+    kind: "Princeton: no permission required",
+    link: "https://figgy.princeton.edu/catalog/72085476-be1a-402f-8567-f4abfaf0b83d",
+    sale: true,
+    price: 49,
+    prices: { entry: 49, pack: 79 },
+    packReady: true,
+    format: "pdf",
+    cover: "paper",
+    copy: "البداية والنهاية لابن كثير في مجلدين مصوّرين من مجموعة غاريت بمكتبة جامعة برينستون (Garrett 175H): المجلد الأول 221 ورقة بتاريخ شوال 889 هـ، والثاني 205 أوراق بملاحظة سماع في أولها. صور الصفحات، والمجلدان معاً 884 صورة.",
+  },
 ];
 
 // تصنيف كل نسخة (يُستعمل في شرائح التصفح)
 const TOPIC_MAP = {
+  "bidaya-ibn-kathir-175h": "تاريخ",
   "wasit-ghazali-readable": "فقه",
   "al-fashush-ibn-mammati": "تاريخ وتراجم",
   "sharh-mulhat-al-i3rab-ramli": "نحو",
@@ -4442,6 +4466,7 @@ BOOKS.forEach(function (book) {
 
 // صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
 const THUMBS = {
+  "bidaya-ibn-kathir-175h": "img/bidaya-ibn-kathir-175h.webp",
   "wasit-ghazali-readable": "img/wasit-ghazali-readable.webp",
   "muwatta-yahya-readable": "img/muwatta-yahya-readable.webp",
   "husn-maqsid-bsb": "thumbs/auto-husn-maqsid-bsb.jpg",
@@ -4635,6 +4660,7 @@ BOOKS.forEach(function (book) {
 
 /* أبعاد حقيقية لكل صورة غلاف (لتجنّب اهتزاز التخطيط قبل تحميل الصورة) */
 const THUMB_DIMS = {
+  "bidaya-ibn-kathir-175h": [900, 1229],
   "wasit-ghazali-readable": [900, 1276],
   "muwatta-yahya-readable": [633, 900],
   "ahadith-al-kahhal": [400, 533],
