@@ -289,7 +289,7 @@ def page(title, body, active='', depth=0, extra=''):
 <div class="bar"><a class="brand" href="%(up)sindex.html">%(site)s<small>نسخ رقمية من المخطوطات العربية</small></a><span class="sp"></span>
 <form class="hsearch" action="%(up)ssearch.html"><input name="q" placeholder="عنوان، مؤلف، مكتبة…" aria-label="بحث"><button type="submit">بحث</button></form></div>
 <nav class="main">%(nav)s</nav>
-<details class="mnav"><summary>☰ القائمة</summary><div class="mlinks">%(nav)s</div></details></div>
+<details class="mnav" style="display:none"><summary>☰ القائمة</summary><div class="mlinks">%(nav)s</div></details></div>
 <div class="trust"><div class="wrap"><ul>
 <li><b>%(n)s</b> نسخة موثقة</li><li><b>%(nl)s</b> مكتبات عالمية</li><li><b>%(nsec)s</b> أقسام</li>
 <li>ترخيص تجاري متحقق لكل نسخة</li><li>معاينة مجانية قبل الشراء</li><li>توصيل رقمي فوري</li><li>الطلب على واتساب</li>
@@ -661,7 +661,7 @@ CSS2 = '''
 .libline{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:620px){
  nav.main{display:none}
- .mnav{display:block;border-top:1px solid var(--line)}
+ .mnav{display:block !important;border-top:1px solid var(--line)}
  .mnav summary{list-style:none;cursor:pointer;padding:11px 2px;font-size:16px;color:var(--brown);font-weight:700}
  .mnav summary::-webkit-details-marker{display:none}
  .mlinks{display:flex;flex-direction:column;border-top:1px solid var(--line)}
