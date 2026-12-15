@@ -1,6 +1,6 @@
 {
- "version": "02e4ef2a573f",
- "updated": "2026-12-15T08:11:55Z",
+ "version": "32492c14a84a",
+ "updated": "2026-12-15T08:21:18Z",
  "count": 190,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
@@ -44,7 +44,8 @@
    "image": "https://maktabah-zakaria.github.io/img/ahadith-al-kahhal.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3806/1/",
    "imgMaxEdge": 4732,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3806/files/images/Ar3806_009.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "ajayib-makhluqat-qazwini",
@@ -88,7 +89,8 @@
    "image": "https://maktabah-zakaria.github.io/img/ajayib-makhluqat-qazwini.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00045957",
    "imgMaxEdge": 6628,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045957_00005/full/900,/0/default.jpg"
   },
   {
    "id": "akhbar-al-nisa",
@@ -130,7 +132,8 @@
    "image": "https://maktabah-zakaria.github.io/img/akhbar-al-nisa.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3016/1/",
    "imgMaxEdge": 6639,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3016/files/images/Ar3016_053.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "akhbar-nawahi-misr-abu-makarim",
@@ -174,7 +177,8 @@
    "image": "https://maktabah-zakaria.github.io/img/akhbar-nawahi-misr-abu-makarim.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00064866",
    "imgMaxEdge": 4049,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00064866_00027/full/900,/0/default.jpg"
   },
   {
    "id": "al-aqsam-wa-al-khisal",
@@ -216,7 +220,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-aqsam-wa-al-khisal.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_5115/1/",
    "imgMaxEdge": 7392,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5115/files/images/Ar5115_24.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-badi-ibn-khalawayh",
@@ -258,7 +263,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-badi-ibn-khalawayh.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3051/1/",
    "imgMaxEdge": 8262,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3051/files/images/Ar3051_081.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-fashush-ibn-mammati",
@@ -334,7 +340,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-fihrist.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3315/1/",
    "imgMaxEdge": 7902,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3315/files/images/Ar3315_062.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-iqtirah-ibn-jamaa",
@@ -376,7 +383,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-iqtirah-ibn-jamaa.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3149/1/",
    "imgMaxEdge": 7057,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3149/files/images/Ar3149_036.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-mughni-ibn-qudama",
@@ -418,7 +426,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-mughni-ibn-qudama.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3043/1/",
    "imgMaxEdge": 4870,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3043/files/images/Ar3043_083.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-nashr-ibn-al-jazari",
@@ -460,7 +469,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-nashr-ibn-al-jazari.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3141/1/",
    "imgMaxEdge": 4732,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3141/files/images/Ar3141_201.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-rawd-al-unuf",
@@ -502,7 +512,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-rawd-al-unuf.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3294/1/",
    "imgMaxEdge": 4810,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3294/files/images/Ar3294_089.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-riaya-al-kubra",
@@ -544,7 +555,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-riaya-al-kubra.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3541/1/",
    "imgMaxEdge": 6388,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3541/files/images/Ar3541_129.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-shifa-iyad",
@@ -588,7 +600,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-shifa-iyad.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4203/1/",
    "imgMaxEdge": 6960,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4203/files/images/Ar4203_021.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-tali-al-said",
@@ -630,7 +643,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-tali-al-said.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3102/1/",
    "imgMaxEdge": 4901,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3102/files/images/Ar3102_109.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "al-wafiya-hd130",
@@ -760,7 +774,8 @@
    "image": "https://maktabah-zakaria.github.io/img/al-wujuh-wa-al-nazair.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3334/1/",
    "imgMaxEdge": 5681,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3334/files/images/Ar3334_027.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "alam-al-nas-hd70",
@@ -846,7 +861,8 @@
    "image": "https://maktabah-zakaria.github.io/img/anh-al-manaih.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3310/1/",
    "imgMaxEdge": 5571,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3310/files/images/Ar3310_039.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "anwar-muqtabasa",
@@ -888,7 +904,8 @@
    "image": "https://maktabah-zakaria.github.io/img/anwar-muqtabasa.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3968/1/",
    "imgMaxEdge": 5457,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3968/files/images/Ar3968_034.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "anwar-tanzil-hd180",
@@ -1018,7 +1035,8 @@
    "image": "https://maktabah-zakaria.github.io/img/athar-al-bilad-qazwini.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4163/1/",
    "imgMaxEdge": 6960,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4163/files/images/Ar4163_087.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "banat-suad",
@@ -1060,7 +1078,8 @@
    "image": "https://maktabah-zakaria.github.io/img/banat-suad.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4204/1/",
    "imgMaxEdge": 6817,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4204/files/images/Ar4204_015.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "barusaa-razi-ibn-sahl",
@@ -1104,7 +1123,8 @@
    "image": "https://maktabah-zakaria.github.io/img/barusaa-razi-ibn-sahl.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00154556",
    "imgMaxEdge": 2120,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00154556_00012/full/900,/0/default.jpg"
   },
   {
    "id": "bayzara-cbl-3831",
@@ -1146,7 +1166,8 @@
    "image": "https://maktabah-zakaria.github.io/img/bayzara-cbl-3831.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3831/1/LOG_0000/",
    "imgMaxEdge": 6610,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_082.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "burhan-karmani-bsb",
@@ -1190,7 +1211,8 @@
    "image": "https://maktabah-zakaria.github.io/img/burhan-karmani-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00118354",
    "imgMaxEdge": 5315,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00118354_00005/full/900,/0/default.jpg"
   },
   {
    "id": "dalail-al-khayrat-cbl",
@@ -1234,7 +1256,8 @@
    "image": "https://maktabah-zakaria.github.io/img/dalail-al-khayrat-cbl.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4223/1/LOG_0000/",
    "imgMaxEdge": 6525,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4223/files/images/Ar4223_035.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "discorides-or289",
@@ -1405,7 +1428,8 @@
    "image": "https://maktabah-zakaria.github.io/img/diwan-ibn-nubata-2.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3813/1/",
    "imgMaxEdge": 6895,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3813/files/images/Ar3813_054.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "diwan-ibn-shajir",
@@ -1667,7 +1691,8 @@
    "image": "https://maktabah-zakaria.github.io/img/fath-al-mutaal.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3113/1/",
    "imgMaxEdge": 7839,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3113/files/images/Ar3113_060.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "fath-al-qarib-hd47",
@@ -1797,7 +1822,8 @@
    "image": "https://maktabah-zakaria.github.io/img/futuh-ibn-atham-cbl.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3272/1/LOG_0000/",
    "imgMaxEdge": 4861,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_185.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "gharib-hadith-or298",
@@ -1838,7 +1864,8 @@
    ],
    "image": "https://maktabah-zakaria.github.io/img/gharib-hadith-or298.webp",
    "source": "https://digitalcollections.universiteitleiden.nl/view/item/2000455",
-   "extentNote": "سجل المكتبة: Form: 241 folios — مطابق، لا تغيير"
+   "extentNote": "سجل المكتبة: Form: 241 folios — مطابق، لا تغيير",
+   "imageSource": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8wNjQuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUxMDYiLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!900,900/0/default.jpg"
   },
   {
    "id": "ghayat-al-amaniyyat-hummayat",
@@ -1927,7 +1954,8 @@
    "note": "الترخيص قيد التأكيد",
    "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
    "imgMaxEdge": 1800,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://thedigitalwalters.org/Data/WaltersManuscripts/W588/data/W.588/sap/W588_000009_sap.jpg"
   },
   {
    "id": "hashiya-baydawi-kemalpashazade",
@@ -1972,7 +2000,8 @@
    "note": "الترخيص قيد التأكيد",
    "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
    "imgMaxEdge": 1800,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://thedigitalwalters.org/Data/WaltersManuscripts/W584/data/W.584/sap/W584_000009_sap.jpg"
   },
   {
    "id": "hashiya-mughni-hd51",
@@ -2057,7 +2086,8 @@
    ],
    "image": "https://maktabah-zakaria.github.io/img/hidayat-al-uqul-or25660.webp",
    "source": "https://digitalcollections.universiteitleiden.nl/view/item/2546486",
-   "extentNote": "سجل المكتبة يذكر عدد اللوحات الرقمية فقط (293 scans)"
+   "extentNote": "سجل المكتبة يذكر عدد اللوحات الرقمية فقط (293 scans)",
+   "imageSource": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8wNzQuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2ODUiLCJoZWlnaHQiOiI0MjE2Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!900,900/0/default.jpg"
   },
   {
    "id": "hilyat-al-abrar",
@@ -2099,7 +2129,8 @@
    "image": "https://maktabah-zakaria.github.io/img/hilyat-al-abrar.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3049/1/",
    "imgMaxEdge": 7580,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3049/files/images/Ar3049_130.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "hisn-hasin-hd198",
@@ -2185,7 +2216,8 @@
    "image": "https://maktabah-zakaria.github.io/img/intikhab-samaat-silafi.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3764/1/",
    "imgMaxEdge": 5690,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3764/files/images/Ar3764_009.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "iqna-hd37",
@@ -2399,7 +2431,8 @@
    ],
    "image": "https://maktabah-zakaria.github.io/img/jamhara-ibn-durayd-or321b.webp",
    "source": "https://digitalcollections.universiteitleiden.nl/view/item/2022644",
-   "extentNote": "سجل المكتبة يذكر 353 scans (نسخة في ثلاثة أجزاء)"
+   "extentNote": "سجل المكتبة يذكر 353 scans (نسخة في ثلاثة أجزاء)",
+   "imageSource": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8wODkuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5MjIiLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!900,900/0/default.jpg"
   },
   {
    "id": "jami-al-fatawa-hd122",
@@ -2485,7 +2518,8 @@
    "image": "https://maktabah-zakaria.github.io/img/jawahir-jadda.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3722/1/",
    "imgMaxEdge": 5288,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3722/files/images/Ar3722_21.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "jowhara-sunniyya-ayni",
@@ -2617,7 +2651,8 @@
    "image": "https://maktabah-zakaria.github.io/img/kalila-dimna-1310.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00045958",
    "imgMaxEdge": 4574,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045958_00039/full/900,/0/default.jpg"
   },
   {
    "id": "kalila-dimna-musawwara",
@@ -2661,7 +2696,8 @@
    "image": "https://maktabah-zakaria.github.io/img/kalila-dimna-musawwara.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00077202",
    "imgMaxEdge": 4877,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00077202_00005/full/900,/0/default.jpg"
   },
   {
    "id": "kashf-mujawaza-hd243",
@@ -2789,7 +2825,8 @@
    "image": "https://maktabah-zakaria.github.io/img/kawakib-durriya-cbl-4169.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4169/1/LOG_0000/",
    "imgMaxEdge": 5778,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_018.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "khulasat-fatawa-hd162",
@@ -2877,7 +2914,8 @@
    "image": "https://maktabah-zakaria.github.io/img/kifayat-arib-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00135838",
    "imgMaxEdge": 2778,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00135838_00005/full/900,/0/default.jpg"
   },
   {
    "id": "kinnat-murad-hd42",
@@ -2963,7 +3001,8 @@
    "image": "https://maktabah-zakaria.github.io/img/kitab-al-ilm-abu-khaythama.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3491/1/",
    "imgMaxEdge": 5792,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3491/files/images/Ar3491_010.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "labab-al-arbain-armawi-cbl",
@@ -3005,7 +3044,8 @@
    "image": "https://maktabah-zakaria.github.io/img/labab-al-arbain-armawi-cbl.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3751/1/LOG_0000/",
    "imgMaxEdge": 9705,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_082.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "mabariq-azhar-hd175",
@@ -3093,7 +3133,8 @@
    "image": "https://maktabah-zakaria.github.io/img/majmu-khafaji.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00028170",
    "imgMaxEdge": 4878,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00028170_00005/full/900,/0/default.jpg"
   },
   {
    "id": "majmu-riyadi",
@@ -3137,7 +3178,8 @@
    "image": "https://maktabah-zakaria.github.io/img/majmu-riyadi.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00036526",
    "imgMaxEdge": 3664,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00036526_00005/full/900,/0/default.jpg"
   },
   {
    "id": "majmu-shiir-maqamat",
@@ -3225,7 +3267,8 @@
    "image": "https://maktabah-zakaria.github.io/img/majmua-shiriyya-yusuf.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00008709",
    "imgMaxEdge": 3380,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00008709_00005/full/900,/0/default.jpg"
   },
   {
    "id": "majmuat-aghaani-arabiyya",
@@ -3269,7 +3312,8 @@
    "image": "https://maktabah-zakaria.github.io/img/majmuat-aghaani-arabiyya.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00047872",
    "imgMaxEdge": 2382,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047872_00005/full/900,/0/default.jpg"
   },
   {
    "id": "manahil-safa-bsb380",
@@ -3313,7 +3357,8 @@
    "image": "https://maktabah-zakaria.github.io/img/manahil-safa-bsb380.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00008708",
    "imgMaxEdge": 3864,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00008708_00008/full/900,/0/default.jpg"
   },
   {
    "id": "maqamat-hariri-hd35",
@@ -3398,7 +3443,8 @@
    ],
    "image": "https://maktabah-zakaria.github.io/img/maqrizi-khitat-or276.webp",
    "source": "https://digitalcollections.universiteitleiden.nl/view/item/2550501",
-   "extentNote": "سجل المكتبة: Form: 970 pages؛ Extent: 487 scans"
+   "extentNote": "سجل المكتبة: Form: 970 pages؛ Extent: 487 scans",
+   "imageSource": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV8xMjIuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4MTgiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!900,900/0/default.jpg"
   },
   {
    "id": "maqsura-hd45",
@@ -3484,7 +3530,8 @@
    "image": "https://maktabah-zakaria.github.io/img/masabih-sunna.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4326/1/",
    "imgMaxEdge": 6904,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4326/files/images/Ar4326_143.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "minhat-al-suluk-hd138",
@@ -3573,7 +3620,8 @@
    "note": "الترخيص قيد التأكيد",
    "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
    "imgMaxEdge": 1800,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://thedigitalwalters.org/Data/WaltersManuscripts/W590/data/W.590/sap/W590_000016_sap.jpg"
   },
   {
    "id": "mudawwana-sahnun",
@@ -3615,7 +3663,8 @@
    "image": "https://maktabah-zakaria.github.io/img/mudawwana-sahnun.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4835/1/",
    "imgMaxEdge": 10113,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4835/files/images/Ar4835_037.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "mujaz-qanun-hd171",
@@ -3879,7 +3928,8 @@
    "image": "https://maktabah-zakaria.github.io/img/mushaf-2647.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00014878",
    "imgMaxEdge": 2596,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014878_00006/full/900,/0/default.jpg"
   },
   {
    "id": "mushaf-halle-12a22",
@@ -3957,7 +4007,8 @@
    "image": "https://maktabah-zakaria.github.io/img/mushaf-ishrun-juz.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00037517",
    "imgMaxEdge": 4196,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037517_00005/full/900,/0/default.jpg"
   },
   {
    "id": "mushaf-juz-leiden",
@@ -4171,7 +4222,8 @@
    "image": "https://maktabah-zakaria.github.io/img/mushaf-maghribi-andalusi.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00095984",
    "imgMaxEdge": 2981,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00095984_00005/full/900,/0/default.jpg"
   },
   {
    "id": "mushaf-walters-w552",
@@ -4261,7 +4313,8 @@
    "note": "الترخيص قيد التأكيد",
    "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
    "imgMaxEdge": 1800,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://thedigitalwalters.org/Data/WaltersManuscripts/W553/data/W.553/sap/W553_000009_sap.jpg"
   },
   {
    "id": "mushaf-walters-w557",
@@ -4306,7 +4359,8 @@
    "note": "الترخيص قيد التأكيد",
    "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
    "imgMaxEdge": 1800,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://thedigitalwalters.org/Data/WaltersManuscripts/W557/data/W.557/sap/W557_000009_sap.jpg"
   },
   {
    "id": "mushaf-walters-w563",
@@ -4351,7 +4405,8 @@
    "note": "الترخيص قيد التأكيد",
    "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
    "imgMaxEdge": 1800,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://thedigitalwalters.org/Data/WaltersManuscripts/W563/data/W.563/sap/W563_000012_sap.jpg"
   },
   {
    "id": "mustatraf-hd65",
@@ -4483,7 +4538,8 @@
    "image": "https://maktabah-zakaria.github.io/img/nash-al-maqala-bsb342.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00095499",
    "imgMaxEdge": 4614,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00095499_00005/full/900,/0/default.jpg"
   },
   {
    "id": "nashr-alam-hd44",
@@ -4613,7 +4669,8 @@
    "image": "https://maktabah-zakaria.github.io/img/nihayat-al-asila.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_5655/1/",
    "imgMaxEdge": 4825,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5655/files/images/Ar5655_148.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "nukat-al-ziraf",
@@ -4655,7 +4712,8 @@
    "image": "https://maktabah-zakaria.github.io/img/nukat-al-ziraf.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3838/1/",
    "imgMaxEdge": 6610,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3838/files/images/Ar3838_031.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "nukat-muqaddima-bsb1212",
@@ -4740,7 +4798,8 @@
    ],
    "image": "https://maktabah-zakaria.github.io/img/or-23268-leiden.webp",
    "source": "https://digitalcollections.universiteitleiden.nl/view/item/2509674",
-   "extentNote": "سجل المكتبة يذكر 226 scans فقط"
+   "extentNote": "سجل المكتبة يذكر 226 scans فقط",
+   "imageSource": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8wNTcuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ1NTQiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!900,900/0/default.jpg"
   },
   {
    "id": "or-278-leiden",
@@ -4781,7 +4840,8 @@
    ],
    "image": "https://maktabah-zakaria.github.io/img/or-278-leiden.webp",
    "source": "https://digitalcollections.universiteitleiden.nl/view/item/2008686",
-   "extentNote": "سجل المكتبة: Form: 209 folios؛ Extent: 217 scans"
+   "extentNote": "سجل المكتبة: Form: 209 folios؛ Extent: 217 scans",
+   "imageSource": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8wNTUuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUzNDEiLCJoZWlnaHQiOiI0MjgyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!900,900/0/default.jpg"
   },
   {
    "id": "qamus-arabi-latini",
@@ -4825,7 +4885,8 @@
    "image": "https://maktabah-zakaria.github.io/img/qamus-arabi-latini.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00023899",
    "imgMaxEdge": 4563,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00023899_00012/full/900,/0/default.jpg"
   },
   {
    "id": "qamus-muhit-hd152",
@@ -5087,7 +5148,8 @@
    "image": "https://maktabah-zakaria.github.io/img/qistas-al-muadala.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3927/1/",
    "imgMaxEdge": 5089,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3927/files/images/Ar3927_107.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "qunya-zahidi-ghazmini",
@@ -5175,7 +5237,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-1-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00040328",
    "imgMaxEdge": 5420,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00040328_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-1113-bsb",
@@ -5219,7 +5282,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-1113-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00137309",
    "imgMaxEdge": 6048,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137309_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-1341-bsb",
@@ -5298,7 +5362,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-2-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00047627",
    "imgMaxEdge": 4544,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047627_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-2640-bsb",
@@ -5342,7 +5407,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-2640-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00137311",
    "imgMaxEdge": 5432,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137311_00006/full/900,/0/default.jpg"
   },
   {
    "id": "quran-2670-bsb",
@@ -5386,7 +5452,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-2670-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00137312",
    "imgMaxEdge": 4388,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137312_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-2718-bsb",
@@ -5430,7 +5497,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-2718-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00014970",
    "imgMaxEdge": 2940,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014970_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-2758-bsb",
@@ -5474,7 +5542,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-2758-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00137317",
    "imgMaxEdge": 3735,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137317_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-2848-bsb",
@@ -5518,7 +5587,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-2848-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00137318",
    "imgMaxEdge": 4164,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137318_00006/full/900,/0/default.jpg"
   },
   {
    "id": "quran-29-bsb",
@@ -5562,7 +5632,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-29-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00159788",
    "imgMaxEdge": 2456,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00159788_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-3-bsb",
@@ -5606,7 +5677,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-3-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00047628",
    "imgMaxEdge": 4437,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047628_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-47-bsb",
@@ -5648,7 +5720,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-47-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/show/bsb00160493",
    "imgMaxEdge": 1947,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00241/full/!900,900/0/default.jpg"
   },
   {
    "id": "quran-6-bsb",
@@ -5692,7 +5765,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-6-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00047630",
    "imgMaxEdge": 5073,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047630_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-69-bsb",
@@ -5736,7 +5810,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-69-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00081416",
    "imgMaxEdge": 3624,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00081416_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-74-bsb",
@@ -5780,7 +5855,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-74-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00081417",
    "imgMaxEdge": 3056,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00081417_00006/full/900,/0/default.jpg"
   },
   {
    "id": "quran-8-bsb",
@@ -5824,7 +5900,8 @@
    "image": "https://maktabah-zakaria.github.io/img/quran-8-bsb.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00052290",
    "imgMaxEdge": 6632,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00052290_00005/full/900,/0/default.jpg"
   },
   {
    "id": "quran-hd36",
@@ -5956,7 +6033,8 @@
    "image": "https://maktabah-zakaria.github.io/img/qusta-al-balgham.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00022359",
    "imgMaxEdge": 3656,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022359_00005/full/900,/0/default.jpg"
   },
   {
    "id": "risala-usul-fiqh",
@@ -6000,7 +6078,8 @@
    "image": "https://maktabah-zakaria.github.io/img/risala-usul-fiqh.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00135403",
    "imgMaxEdge": 2637,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00135403_00005/full/900,/0/default.jpg"
   },
   {
    "id": "risalat-damanhuri-kam-wa-kain",
@@ -6120,7 +6199,8 @@
    "image": "https://maktabah-zakaria.github.io/img/sahih-bukhari-cbl.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4180/1/",
    "imgMaxEdge": 6960,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4180/files/images/Ar4180_040.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "sahih-muslim-bsb118",
@@ -6250,7 +6330,8 @@
    "image": "https://maktabah-zakaria.github.io/img/sharh-al-jami-al-saghir.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3316/1/",
    "imgMaxEdge": 4877,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3316/files/images/Ar3316_051.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "sharh-al-muqarrib",
@@ -6292,7 +6373,8 @@
    "image": "https://maktabah-zakaria.github.io/img/sharh-al-muqarrib.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4603/1/",
    "imgMaxEdge": 6648,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4603/files/images/Ar4603_096.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "sharh-al-wiqaya-hd250",
@@ -6678,7 +6760,8 @@
    "image": "https://maktabah-zakaria.github.io/img/sharh-shafiya-bsb1247.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00118370",
    "imgMaxEdge": 7670,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00118370_00005/full/900,/0/default.jpg"
   },
   {
    "id": "sharh-shawahid-mughni-hd39",
@@ -6855,7 +6938,8 @@
    "note": "الترخيص قيد التأكيد",
    "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
    "imgMaxEdge": 1800,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://thedigitalwalters.org/Data/WaltersManuscripts/W586/data/W.586/sap/W586_000009_sap.jpg"
   },
   {
    "id": "subul-al-khayrat",
@@ -6939,7 +7023,8 @@
    "image": "https://maktabah-zakaria.github.io/img/suluk-janadi-1.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3110I/1/",
    "imgMaxEdge": 4877,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3110I/files/images/Ar3110_I_064.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "suluk-janadi-2",
@@ -6981,7 +7066,8 @@
    "image": "https://maktabah-zakaria.github.io/img/suluk-janadi-2.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3110II/1/",
    "imgMaxEdge": 4861,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3110II/files/images/Ar3110_II_094.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "surrat-fatawa-hd158",
@@ -7109,7 +7195,8 @@
    "image": "https://maktabah-zakaria.github.io/img/suwar-al-kawakib-sufi.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4222/1/",
    "imgMaxEdge": 6194,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4222/files/images/Ar4222_082.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "tabaqat-al-shuara",
@@ -7151,7 +7238,8 @@
    "image": "https://maktabah-zakaria.github.io/img/tabaqat-al-shuara.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3002/1/",
    "imgMaxEdge": 4699,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3002/files/images/Ar3002_037.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "tadhkira-nasiriyya-hd144",
@@ -7237,7 +7325,8 @@
    "image": "https://maktabah-zakaria.github.io/img/tadhkirat-al-sanhaji.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3236/1/",
    "imgMaxEdge": 4772,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3236/files/images/Ar3236_081.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "tafsir-gharib-al-quran",
@@ -7279,7 +7368,8 @@
    "image": "https://maktabah-zakaria.github.io/img/tafsir-gharib-al-quran.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3009/1/",
    "imgMaxEdge": 6809,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3009/files/images/Ar3009_036.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "tafsir-jalalayn-hd41",
@@ -7409,7 +7499,8 @@
    "image": "https://maktabah-zakaria.github.io/img/tahrir-al-manqul.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_5242/1/",
    "imgMaxEdge": 6219,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5242/files/images/Ar5242_076.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "takmila-quduri-ibn-makki",
@@ -7453,7 +7544,8 @@
    "image": "https://maktabah-zakaria.github.io/img/takmila-quduri-ibn-makki.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00131570",
    "imgMaxEdge": 2274,
-   "quality": "screen"
+   "quality": "screen",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00131570_00005/full/900,/0/default.jpg"
   },
   {
    "id": "talim-mutaallim-hd187",
@@ -7629,7 +7721,8 @@
    "image": "https://maktabah-zakaria.github.io/img/tarikh-misr-fakhiri.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00158190",
    "imgMaxEdge": 2664,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00158190_00010/full/900,/0/default.jpg"
   },
   {
    "id": "tawdih-hd136",
@@ -7847,7 +7940,8 @@
    "image": "https://maktabah-zakaria.github.io/img/usul-fiqh-majhul.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4397/1/",
    "imgMaxEdge": 6096,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4397/files/images/Ar4397_095.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "uyun-al-haqaiq-cbl",
@@ -7889,7 +7983,8 @@
    "image": "https://maktabah-zakaria.github.io/img/uyun-al-haqaiq-cbl.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4019/1/LOG_0000/",
    "imgMaxEdge": 6205,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_039.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "uyun-al-tawarikh-19",
@@ -7931,7 +8026,8 @@
    "image": "https://maktabah-zakaria.github.io/img/uyun-al-tawarikh-19.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_4257/1/",
    "imgMaxEdge": 7515,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4257/files/images/Ar4257_105.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "yatimah-dahr-or23b",
@@ -7972,7 +8068,8 @@
    ],
    "image": "https://maktabah-zakaria.github.io/img/yatimah-dahr-or23b.webp",
    "source": "https://digitalcollections.universiteitleiden.nl/view/item/3321138",
-   "extentNote": "سجل المكتبة: Extent: 351 p."
+   "extentNote": "سجل المكتبة: Extent: 351 p.",
+   "imageSource": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8wOTEuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!900,900/0/default.jpg"
   },
   {
    "id": "zahr-al-kimam-hd75",
@@ -8092,7 +8189,8 @@
    "image": "https://maktabah-zakaria.github.io/img/zubdat-al-amal-makkah.webp",
    "source": "https://viewer.cbl.ie/viewer/image/Ar_3139/1/",
    "imgMaxEdge": 6565,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3139/files/images/Ar3139_073.jpg/full/!900,900/0/default.jpg"
   },
   {
    "id": "zubdat-al-laban-suyuti",
@@ -8136,7 +8234,8 @@
    "image": "https://maktabah-zakaria.github.io/img/zubdat-al-laban-suyuti.webp",
    "source": "https://www.digitale-sammlungen.de/en/view/bsb00059080",
    "imgMaxEdge": 3558,
-   "quality": "print"
+   "quality": "print",
+   "imageSource": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00059080_00005/full/900,/0/default.jpg"
   },
   {
    "id": "husn-maqsid-bsb",
