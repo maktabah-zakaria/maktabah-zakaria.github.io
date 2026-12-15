@@ -1,6 +1,6 @@
 {
  "version": "ba2a14d05c58",
- "updated": "2026-12-14T23:01:20Z",
+ "updated": "2026-12-15T07:35:00Z",
  "count": 189,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
@@ -17,7 +17,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -38,7 +41,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3806/files/images/Ar3806_029.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3806/files/images/Ar3806_032.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3806/1/",
+   "imgMaxEdge": 4732,
+   "quality": "print"
   },
   {
    "id": "ajayib-makhluqat-qazwini",
@@ -53,7 +59,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "جغرافيا",
@@ -76,7 +85,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045957_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045957_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-ajayib-makhluqat-qazwini.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-ajayib-makhluqat-qazwini.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00045957",
+   "imgMaxEdge": 6628,
+   "quality": "print"
   },
   {
    "id": "akhbar-al-nisa",
@@ -91,7 +103,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -112,7 +127,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3016/files/images/Ar3016_201.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3016/files/images/Ar3016_226.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3016/1/",
+   "imgMaxEdge": 6639,
+   "quality": "print"
   },
   {
    "id": "akhbar-nawahi-misr-abu-makarim",
@@ -127,7 +145,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "جغرافيا",
@@ -150,7 +171,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00064866_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00064866_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/akhbar-nawahi-misr-abu-makarim.webp"
+   "image": "https://maktabah-zakaria.github.io/img/akhbar-nawahi-misr-abu-makarim.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00064866",
+   "imgMaxEdge": 4049,
+   "quality": "print"
   },
   {
    "id": "al-aqsam-wa-al-khisal",
@@ -165,7 +189,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -186,7 +213,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5115/files/images/Ar5115_87.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5115/files/images/Ar5115_97.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_5115/1/",
+   "imgMaxEdge": 7392,
+   "quality": "print"
   },
   {
    "id": "al-badi-ibn-khalawayh",
@@ -201,7 +231,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "لغة",
@@ -222,7 +255,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3051/files/images/Ar3051_210.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3051/files/images/Ar3051_236.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/al-badi-ibn-khalawayh.webp"
+   "image": "https://maktabah-zakaria.github.io/img/al-badi-ibn-khalawayh.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3051/1/",
+   "imgMaxEdge": 8262,
+   "quality": "print"
   },
   {
    "id": "al-fashush-ibn-mammati",
@@ -237,7 +273,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال والبيع مع ذكر المصدر. Credit: ULB Sachsen-Anhalt، مجموعة الجمعية الشرقية الألمانية (DMG)",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -247,7 +286,8 @@
    "url": "https://maktabah-zakaria.github.io/kitab/al-fashush-ibn-mammati.html",
    "preview": "",
    "previews": [],
-   "image": "https://maktabah-zakaria.github.io/img/al-fashush-ibn-mammati.webp"
+   "image": "https://maktabah-zakaria.github.io/img/al-fashush-ibn-mammati.webp",
+   "source": "https://opendata.uni-halle.de/handle/1981185920/105522"
   },
   {
    "id": "al-fihrist",
@@ -262,7 +302,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فهارس",
@@ -283,7 +326,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3315/files/images/Ar3315_239.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3315/files/images/Ar3315_268.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-fihrist.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-fihrist.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3315/1/",
+   "imgMaxEdge": 7902,
+   "quality": "print"
   },
   {
    "id": "al-iqtirah-ibn-jamaa",
@@ -298,7 +344,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -319,7 +368,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3149/files/images/Ar3149_135.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3149/files/images/Ar3149_152.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3149/1/",
+   "imgMaxEdge": 7057,
+   "quality": "print"
   },
   {
    "id": "al-mughni-ibn-qudama",
@@ -334,7 +386,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -355,7 +410,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3043/files/images/Ar3043_324.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3043/files/images/Ar3043_364.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-mughni-ibn-qudama.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-mughni-ibn-qudama.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3043/1/",
+   "imgMaxEdge": 4870,
+   "quality": "print"
   },
   {
    "id": "al-nashr-ibn-al-jazari",
@@ -370,7 +428,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "قراءات",
@@ -391,7 +452,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3141/files/images/Ar3141_793.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3141/files/images/Ar3141_892.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3141/1/",
+   "imgMaxEdge": 4732,
+   "quality": "print"
   },
   {
    "id": "al-rawd-al-unuf",
@@ -406,7 +470,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "سيرة",
@@ -427,7 +494,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3294/files/images/Ar3294_347.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3294/files/images/Ar3294_390.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3294/1/",
+   "imgMaxEdge": 4810,
+   "quality": "print"
   },
   {
    "id": "al-riaya-al-kubra",
@@ -442,7 +512,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -463,7 +536,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3541/files/images/Ar3541_505.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3541/files/images/Ar3541_568.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-riaya-al-kubra.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-riaya-al-kubra.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3541/1/",
+   "imgMaxEdge": 6388,
+   "quality": "print"
   },
   {
    "id": "al-shifa-iyad",
@@ -478,7 +554,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "سيرة",
@@ -501,7 +580,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4203/files/images/Ar4203_00015.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4203/files/images/Ar4203_00016.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-shifa-iyad.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-shifa-iyad.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4203/1/",
+   "imgMaxEdge": 6960,
+   "quality": "print"
   },
   {
    "id": "al-tali-al-said",
@@ -516,7 +598,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -537,7 +622,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3102/files/images/Ar3102_425.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3102/files/images/Ar3102_478.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-tali-al-said.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-al-tali-al-said.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3102/1/",
+   "imgMaxEdge": 4901,
+   "quality": "print"
   },
   {
    "id": "al-wafiya-hd130",
@@ -552,7 +640,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -575,7 +666,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient130%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient130%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/al-wafiya-hd130.webp"
+   "image": "https://maktabah-zakaria.github.io/img/al-wafiya-hd130.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient130",
+   "imgMaxEdge": 2147,
+   "quality": "screen"
   },
   {
    "id": "al-wasit-ghazali",
@@ -590,7 +684,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -613,7 +710,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037551_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037551_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/al-wasit-ghazali.webp"
+   "image": "https://maktabah-zakaria.github.io/img/al-wasit-ghazali.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00037551",
+   "imgMaxEdge": 3538,
+   "quality": "print"
   },
   {
    "id": "al-wujuh-wa-al-nazair",
@@ -628,7 +728,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تفسير",
@@ -649,7 +752,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3334/files/images/Ar3334_098.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3334/files/images/Ar3334_110.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3334/1/",
+   "imgMaxEdge": 5681,
+   "quality": "print"
   },
   {
    "id": "alam-al-nas-hd70",
@@ -664,7 +770,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -687,7 +796,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient70%3A006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient70%3A006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/alam-al-nas-hd70.webp"
+   "image": "https://maktabah-zakaria.github.io/img/alam-al-nas-hd70.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient70",
+   "imgMaxEdge": 2373,
+   "quality": "screen"
   },
   {
    "id": "anh-al-manaih",
@@ -702,7 +814,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -723,7 +838,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3310/files/images/Ar3310_146.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3310/files/images/Ar3310_164.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3310/1/",
+   "imgMaxEdge": 5571,
+   "quality": "print"
   },
   {
    "id": "anwar-muqtabasa",
@@ -738,7 +856,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -759,7 +880,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3968/files/images/Ar3968_127.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3968/files/images/Ar3968_142.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-anwar-muqtabasa.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-anwar-muqtabasa.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3968/1/",
+   "imgMaxEdge": 5457,
+   "quality": "print"
   },
   {
    "id": "anwar-tanzil-hd180",
@@ -774,7 +898,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تفسير",
@@ -797,7 +924,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient180%3A000006ar.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient180%3A000006av.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/anwar-tanzil-hd180.webp"
+   "image": "https://maktabah-zakaria.github.io/img/anwar-tanzil-hd180.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient180",
+   "imgMaxEdge": 2689,
+   "quality": "print"
   },
   {
    "id": "asrar-dabusi-hd261",
@@ -812,7 +942,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -835,7 +968,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient261%3A006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient261%3A006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/asrar-dabusi-hd261.webp"
+   "image": "https://maktabah-zakaria.github.io/img/asrar-dabusi-hd261.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient261",
+   "imgMaxEdge": 3362,
+   "quality": "print"
   },
   {
    "id": "athar-al-bilad-qazwini",
@@ -850,7 +986,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "جغرافيا",
@@ -871,7 +1010,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4163/files/images/Ar4163_338.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4163/files/images/Ar4163_380.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-athar-al-bilad-qazwini.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-athar-al-bilad-qazwini.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4163/1/",
+   "imgMaxEdge": 6960,
+   "quality": "print"
   },
   {
    "id": "banat-suad",
@@ -886,7 +1028,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -907,7 +1052,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4204/files/images/Ar4204_051.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4204/files/images/Ar4204_057.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/banat-suad.webp"
+   "image": "https://maktabah-zakaria.github.io/img/banat-suad.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4204/1/",
+   "imgMaxEdge": 6817,
+   "quality": "print"
   },
   {
    "id": "barusaa-razi-ibn-sahl",
@@ -922,7 +1070,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -945,7 +1096,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00154556_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00154556_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/barusaa-razi-ibn-sahl.webp"
+   "image": "https://maktabah-zakaria.github.io/img/barusaa-razi-ibn-sahl.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00154556",
+   "imgMaxEdge": 2120,
+   "quality": "screen"
   },
   {
    "id": "bayzara-cbl-3831",
@@ -960,7 +1114,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "بيطرة",
@@ -981,7 +1138,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_278.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/files/images/Ar3831_310.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/bayzara-cbl-3831.webp"
+   "image": "https://maktabah-zakaria.github.io/img/bayzara-cbl-3831.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3831/1/LOG_0000/",
+   "imgMaxEdge": 6610,
+   "quality": "print"
   },
   {
    "id": "burhan-karmani-bsb",
@@ -996,7 +1156,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تفسير",
@@ -1019,7 +1182,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00118354_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00118354_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/burhan-karmani-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/burhan-karmani-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00118354",
+   "imgMaxEdge": 5315,
+   "quality": "print"
   },
   {
    "id": "dalail-al-khayrat-cbl",
@@ -1034,7 +1200,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": true,
    "sale": true,
    "topic": "المذهب المالكي",
@@ -1057,7 +1226,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4223/files/images/Ar4223_00015.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4223/files/images/Ar4223_00016.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/dalail-al-khayrat-cbl.webp"
+   "image": "https://maktabah-zakaria.github.io/img/dalail-al-khayrat-cbl.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4223/1/LOG_0000/",
+   "imgMaxEdge": 6525,
+   "quality": "print"
   },
   {
    "id": "discorides-or289",
@@ -1072,7 +1244,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -1093,7 +1268,8 @@
     "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641236/full/!600,600/0/default.jpg",
     "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%252Fitem:3641213/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/discorides-or289.webp"
+   "image": "https://maktabah-zakaria.github.io/img/discorides-or289.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/3641201"
   },
   {
    "id": "diwan-ablah",
@@ -1108,7 +1284,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -1131,7 +1310,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00111893_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00111893_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/diwan-ablah.webp"
+   "image": "https://maktabah-zakaria.github.io/img/diwan-ablah.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00111893",
+   "imgMaxEdge": 2202,
+   "quality": "screen"
   },
   {
    "id": "diwan-dawawin-hd186",
@@ -1146,7 +1328,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -1169,7 +1354,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient186%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient186%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/diwan-dawawin-hd186.webp"
+   "image": "https://maktabah-zakaria.github.io/img/diwan-dawawin-hd186.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient186",
+   "imgMaxEdge": 2570,
+   "quality": "print"
   },
   {
    "id": "diwan-ibn-nubata-2",
@@ -1184,7 +1372,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -1205,7 +1396,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3813/files/images/Ar3813_208.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3813/files/images/Ar3813_234.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-diwan-ibn-nubata-2.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-diwan-ibn-nubata-2.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3813/1/",
+   "imgMaxEdge": 6895,
+   "quality": "print"
   },
   {
    "id": "diwan-ibn-shajir",
@@ -1220,7 +1414,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -1243,7 +1440,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00038407_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00038407_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/diwan-ibn-shajir.webp"
+   "image": "https://maktabah-zakaria.github.io/img/diwan-ibn-shajir.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00038407",
+   "imgMaxEdge": 2359,
+   "quality": "screen"
   },
   {
    "id": "diwan-khafaji-hd266",
@@ -1258,7 +1458,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -1281,7 +1484,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient266%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient266%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/diwan-khafaji-hd266.webp"
+   "image": "https://maktabah-zakaria.github.io/img/diwan-khafaji-hd266.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient266",
+   "imgMaxEdge": 2486,
+   "quality": "screen"
   },
   {
    "id": "dustur-risala-shihabiyya",
@@ -1296,7 +1502,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -1319,7 +1528,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00005546_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00005546_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-dustur-risala-shihabiyya.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-dustur-risala-shihabiyya.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00005546",
+   "imgMaxEdge": 3420,
+   "quality": "print"
   },
   {
    "id": "fadl-mubin-bsb",
@@ -1334,7 +1546,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مواعظ",
@@ -1357,7 +1572,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00093571_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00093571_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/fadl-mubin-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/fadl-mubin-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00093571",
+   "imgMaxEdge": 3847,
+   "quality": "print"
   },
   {
    "id": "faraid-ashnahiya-bsb367",
@@ -1372,7 +1590,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه شافعي",
@@ -1395,7 +1616,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00107201_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00107201_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/faraid-ashnahiya-bsb367.webp"
+   "image": "https://maktabah-zakaria.github.io/img/faraid-ashnahiya-bsb367.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00107201",
+   "imgMaxEdge": 2765,
+   "quality": "print"
   },
   {
    "id": "fath-al-mutaal",
@@ -1410,7 +1634,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -1431,7 +1658,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3113/files/images/Ar3113_230.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3113/files/images/Ar3113_258.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3113/1/",
+   "imgMaxEdge": 7839,
+   "quality": "print"
   },
   {
    "id": "fath-al-qarib-hd47",
@@ -1446,7 +1676,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -1469,7 +1702,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient47%3A0005r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient47%3A0005v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/fath-al-qarib-hd47.webp"
+   "image": "https://maktabah-zakaria.github.io/img/fath-al-qarib-hd47.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient47",
+   "imgMaxEdge": 2381,
+   "quality": "screen"
   },
   {
    "id": "fath-al-yanbu-hd119",
@@ -1484,7 +1720,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "المذهب المالكي",
@@ -1507,7 +1746,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient119%3A007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient119%3A007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/fath-al-yanbu-hd119.webp"
+   "image": "https://maktabah-zakaria.github.io/img/fath-al-yanbu-hd119.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient119",
+   "imgMaxEdge": 2572,
+   "quality": "print"
   },
   {
    "id": "futuh-ibn-atham-cbl",
@@ -1522,7 +1764,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -1543,7 +1788,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_626.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/files/images/Ar3272_700.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/futuh-ibn-atham-cbl.webp"
+   "image": "https://maktabah-zakaria.github.io/img/futuh-ibn-atham-cbl.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3272/1/LOG_0000/",
+   "imgMaxEdge": 4861,
+   "quality": "print"
   },
   {
    "id": "gharib-hadith-or298",
@@ -1558,7 +1806,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -1579,7 +1830,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8yMTUuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyODciLCJoZWlnaHQiOiI0MDMyIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOUUvQ0QvRjgvMEUvQzMvMjMvNjgvMEYvQzgvMTMvMzIvRDIvMzMvN0EvQjUvMDkvMTg4N18xX2l0ZW1fMjAwMDQ1NV8yNDAuanAyIiwicmVwX2lkIjoiMTI1MDU4NzkzMDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjUyMjAiLCJoZWlnaHQiOiI0MDUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/gharib-hadith-or298.webp"
+   "image": "https://maktabah-zakaria.github.io/img/gharib-hadith-or298.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2000455"
   },
   {
    "id": "ghayat-al-amaniyyat-hummayat",
@@ -1594,7 +1846,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -1617,7 +1872,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00154623_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00154623_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/ghayat-al-amaniyyat-hummayat.webp"
+   "image": "https://maktabah-zakaria.github.io/img/ghayat-al-amaniyyat-hummayat.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00154623",
+   "imgMaxEdge": 1744,
+   "quality": "screen"
   },
   {
    "id": "hall-al-mujiz-aqsarai",
@@ -1628,17 +1886,20 @@
    "copied": "9 ربيع الأول 969 هـ (1561 م)، إيران",
    "copyist": "",
    "death": "ت 779 هجرية (1378 ميلادية)",
-   "folios": "634",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
+   "folios": "310 ورقة",
+   "kind": "CC BY-NC-SA 3.0",
+   "license": "CC BY-NC-SA 3.0 (حسب سجل النسخة في متحف والترز): يمنع الاستعمال التجاري. سياسة المتحف العامة تذكر CC0، والترخيص قيد التأكيد بجواب مكتوب — The Walters Art Museum.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "topic": "طب",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "634",
+   "pages": "310 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/hall-al-mujiz-aqsarai.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/hall-al-mujiz-aqsarai.html#preview",
    "previews": [
@@ -1653,7 +1914,13 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W588/data/W.588/sap/W588_000040_sap.jpg",
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W588/data/W.588/sap/W588_000050_sap.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-hall-al-mujiz-aqsarai.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-hall-al-mujiz-aqsarai.jpg",
+   "source": "https://manuscripts.thewalters.org/manuscript.php?id=W.588",
+   "rights": "CC BY-NC-SA 3.0 Unported (سجل النسخة في متحف والترز)",
+   "note": "الترخيص قيد التأكيد",
+   "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
+   "imgMaxEdge": 1800,
+   "quality": "screen"
   },
   {
    "id": "hashiya-baydawi-kemalpashazade",
@@ -1664,17 +1931,20 @@
    "copied": "3 ذي الحجة 966 هـ (1558 م)، تركيا",
    "copyist": "",
    "death": "ت 940 هجرية (1533 ميلادية)",
-   "folios": "322",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
+   "folios": "156 ورقة",
+   "kind": "CC BY-NC-SA 3.0",
+   "license": "CC BY-NC-SA 3.0 (حسب سجل النسخة في متحف والترز): يمنع الاستعمال التجاري. سياسة المتحف العامة تذكر CC0، والترخيص قيد التأكيد بجواب مكتوب — The Walters Art Museum.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "topic": "تفسير",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "322",
+   "pages": "156 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/hashiya-baydawi-kemalpashazade.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/hashiya-baydawi-kemalpashazade.html#preview",
    "previews": [
@@ -1689,7 +1959,13 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W584/data/W.584/sap/W584_000040_sap.jpg",
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W584/data/W.584/sap/W584_000050_sap.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-hashiya-baydawi-kemalpashazade.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-hashiya-baydawi-kemalpashazade.jpg",
+   "source": "https://manuscripts.thewalters.org/manuscript.php?id=W.584",
+   "rights": "CC BY-NC-SA 3.0 Unported (سجل النسخة في متحف والترز)",
+   "note": "الترخيص قيد التأكيد",
+   "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
+   "imgMaxEdge": 1800,
+   "quality": "screen"
   },
   {
    "id": "hashiya-mughni-hd51",
@@ -1704,7 +1980,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -1727,7 +2006,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient51%3A006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient51%3A006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/hashiya-mughni-hd51.webp"
+   "image": "https://maktabah-zakaria.github.io/img/hashiya-mughni-hd51.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient51",
+   "imgMaxEdge": 6238,
+   "quality": "print"
   },
   {
    "id": "hidayat-al-uqul-or25660",
@@ -1742,7 +2024,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -1763,7 +2048,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8yNTAuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU3MjgiLCJoZWlnaHQiOiI0MTkzIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvMzcvQjEvNjkvMUEvNDQvODEvNUIvNTgvQjgvMkQvMDQvMzkvQjYvMEIvMUYvNjUvMTg4N18xX2l0ZW1fMjU0NjQ4Nl8yNzkuanAyIiwicmVwX2lkIjoiMTI1MDYzMDAxNDAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NDMiLCJoZWlnaHQiOiI0MTkzIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/hidayat-al-uqul-or25660.webp"
+   "image": "https://maktabah-zakaria.github.io/img/hidayat-al-uqul-or25660.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2546486"
   },
   {
    "id": "hilyat-al-abrar",
@@ -1778,7 +2064,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أذكار",
@@ -1799,7 +2088,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3049/files/images/Ar3049_511.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3049/files/images/Ar3049_574.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3049/1/",
+   "imgMaxEdge": 7580,
+   "quality": "print"
   },
   {
    "id": "hisn-hasin-hd198",
@@ -1814,7 +2106,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -1837,7 +2132,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient198%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient198%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/hisn-hasin-hd198.webp"
+   "image": "https://maktabah-zakaria.github.io/img/hisn-hasin-hd198.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient198",
+   "imgMaxEdge": 1491,
+   "quality": "screen"
   },
   {
    "id": "intikhab-samaat-silafi",
@@ -1852,7 +2150,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -1873,7 +2174,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3764/files/images/Ar3764_027.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3764/files/images/Ar3764_030.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3764/1/",
+   "imgMaxEdge": 5690,
+   "quality": "print"
   },
   {
    "id": "iqna-hd37",
@@ -1888,7 +2192,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -1911,7 +2218,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient37%3A006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient37%3A006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/iqna-hd37.webp"
+   "image": "https://maktabah-zakaria.github.io/img/iqna-hd37.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient37",
+   "imgMaxEdge": 2347,
+   "quality": "screen"
   },
   {
    "id": "istakhri-masalik-or3101",
@@ -1926,7 +2236,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "جغرافيا",
@@ -1947,7 +2260,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl81Mi5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzU2NyIsImhlaWdodCI6IjUyNzgiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvRDMvRjEvMzIvMjYvNjMvODcvMDAvQTYvREIvREYvNTQvNjkvOUMvM0UvQkUvQjQvMTg4N18xX2l0ZW1fMTU3Nzg0Nl81OC5qcDIiLCJyZXBfaWQiOiIxMjUwNjIxMTcyMDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiNzU2OCIsImhlaWdodCI6IjUyNzgiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/istakhri-masalik-or3101.webp"
+   "image": "https://maktabah-zakaria.github.io/img/istakhri-masalik-or3101.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/1577846"
   },
   {
    "id": "ithaf-akhissa-hd125",
@@ -1962,7 +2276,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فضائل",
@@ -1985,7 +2302,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient125%3A007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient125%3A007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/ithaf-akhissa-hd125.webp"
+   "image": "https://maktabah-zakaria.github.io/img/ithaf-akhissa-hd125.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient125",
+   "imgMaxEdge": 2483,
+   "quality": "screen"
   },
   {
    "id": "ithaf-fudala-hd139",
@@ -2000,7 +2320,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "قراءات",
@@ -2023,7 +2346,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient139%3A0001r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient139%3A0001v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/ithaf-fudala-hd139.webp"
+   "image": "https://maktabah-zakaria.github.io/img/ithaf-fudala-hd139.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient139",
+   "imgMaxEdge": 2539,
+   "quality": "print"
   },
   {
    "id": "jamhara-ibn-durayd-or321b",
@@ -2038,7 +2364,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "لغة",
@@ -2059,7 +2388,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8zMDEuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQjEvMDIvQkQvMTIvNTkvQ0UvODYvNTEvODgvMEYvQ0EvNkEvQjAvQTMvMDIvRjAvMTg4N18xX2l0ZW1fMjAyMjY0NF8zMzYuanAyIiwicmVwX2lkIjoiMTI1MjI5OTQyNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ5ODciLCJoZWlnaHQiOiIzNjE1Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/jamhara-ibn-durayd-or321b.webp"
+   "image": "https://maktabah-zakaria.github.io/img/jamhara-ibn-durayd-or321b.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2022644"
   },
   {
    "id": "jami-al-fatawa-hd122",
@@ -2074,7 +2404,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فتاوى",
@@ -2097,7 +2430,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient122%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient122%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/jami-al-fatawa-hd122.webp"
+   "image": "https://maktabah-zakaria.github.io/img/jami-al-fatawa-hd122.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient122",
+   "imgMaxEdge": 2440,
+   "quality": "screen"
   },
   {
    "id": "jawahir-jadda",
@@ -2112,7 +2448,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -2133,7 +2472,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3722/files/images/Ar3722_75.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3722/files/images/Ar3722_82.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-jawahir-jadda.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-jawahir-jadda.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3722/1/",
+   "imgMaxEdge": 5288,
+   "quality": "print"
   },
   {
    "id": "jowhara-sunniyya-ayni",
@@ -2148,7 +2490,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -2171,7 +2516,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00154581_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00154581_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/jowhara-sunniyya-ayni.webp"
+   "image": "https://maktabah-zakaria.github.io/img/jowhara-sunniyya-ayni.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00154581",
+   "imgMaxEdge": 1968,
+   "quality": "screen"
   },
   {
    "id": "kafi-arud-hd48",
@@ -2186,7 +2534,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "لغة",
@@ -2209,7 +2560,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient48%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient48%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/kafi-arud-hd48.webp"
+   "image": "https://maktabah-zakaria.github.io/img/kafi-arud-hd48.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient48",
+   "imgMaxEdge": 2251,
+   "quality": "screen"
   },
   {
    "id": "kalila-dimna-1310",
@@ -2224,7 +2578,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -2247,7 +2604,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045958_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045958_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-kalila-dimna-1310.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-kalila-dimna-1310.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00045958",
+   "imgMaxEdge": 4574,
+   "quality": "print"
   },
   {
    "id": "kalila-dimna-musawwara",
@@ -2262,7 +2622,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -2285,7 +2648,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00077202_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00077202_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-kalila-dimna-musawwara.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-kalila-dimna-musawwara.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00077202",
+   "imgMaxEdge": 4877,
+   "quality": "print"
   },
   {
    "id": "kashf-mujawaza-hd243",
@@ -2300,7 +2666,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -2323,7 +2692,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient243%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient243%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/kashf-mujawaza-hd243.webp"
+   "image": "https://maktabah-zakaria.github.io/img/kashf-mujawaza-hd243.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient243",
+   "imgMaxEdge": 2383,
+   "quality": "screen"
   },
   {
    "id": "kawakib-durriya-busiri-cbl",
@@ -2338,7 +2710,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مدح نبوي",
@@ -2359,7 +2734,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_063.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/files/images/Ar4177_071.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-kawakib-durriya-busiri-cbl.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-kawakib-durriya-busiri-cbl.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4177/1/LOG_0000/",
+   "imgMaxEdge": 5742,
+   "quality": "print"
   },
   {
    "id": "kawakib-durriya-cbl-4169",
@@ -2374,7 +2752,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مدح نبوي",
@@ -2395,7 +2776,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_060.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/files/images/Ar4169_067.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/kawakib-durriya-cbl-4169.webp"
+   "image": "https://maktabah-zakaria.github.io/img/kawakib-durriya-cbl-4169.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4169/1/LOG_0000/",
+   "imgMaxEdge": 5778,
+   "quality": "print"
   },
   {
    "id": "khulasat-fatawa-hd162",
@@ -2410,7 +2794,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -2433,7 +2820,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient162%3A000006ar.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient162%3A000006av.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/khulasat-fatawa-hd162.webp"
+   "image": "https://maktabah-zakaria.github.io/img/khulasat-fatawa-hd162.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient162",
+   "imgMaxEdge": 3318,
+   "quality": "print"
   },
   {
    "id": "kifayat-arib-bsb",
@@ -2448,7 +2838,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -2471,7 +2864,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00135838_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00135838_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/kifayat-arib-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/kifayat-arib-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00135838",
+   "imgMaxEdge": 2778,
+   "quality": "print"
   },
   {
    "id": "kinnat-murad-hd42",
@@ -2486,7 +2882,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -2509,7 +2908,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient42%3A0005r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient42%3A0005v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/kinnat-murad-hd42.webp"
+   "image": "https://maktabah-zakaria.github.io/img/kinnat-murad-hd42.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient42",
+   "imgMaxEdge": 2608,
+   "quality": "print"
   },
   {
    "id": "kitab-al-ilm-abu-khaythama",
@@ -2524,7 +2926,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -2545,7 +2950,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3491/files/images/Ar3491_032.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3491/files/images/Ar3491_036.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3491/1/",
+   "imgMaxEdge": 5792,
+   "quality": "print"
   },
   {
    "id": "labab-al-arbain-armawi-cbl",
@@ -2560,7 +2968,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الدين",
@@ -2581,7 +2992,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_276.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/files/images/Ar3751_308.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/labab-al-arbain-armawi-cbl.webp"
+   "image": "https://maktabah-zakaria.github.io/img/labab-al-arbain-armawi-cbl.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3751/1/LOG_0000/",
+   "imgMaxEdge": 9705,
+   "quality": "print"
   },
   {
    "id": "mabariq-azhar-hd175",
@@ -2596,7 +3010,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -2619,7 +3036,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient175%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient175%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/mabariq-azhar-hd175.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mabariq-azhar-hd175.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient175",
+   "imgMaxEdge": 3267,
+   "quality": "print"
   },
   {
    "id": "majmu-khafaji",
@@ -2634,7 +3054,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -2657,7 +3080,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00028170_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00028170_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-majmu-khafaji.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-majmu-khafaji.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00028170",
+   "imgMaxEdge": 4878,
+   "quality": "print"
   },
   {
    "id": "majmu-riyadi",
@@ -2672,7 +3098,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "رياضيات",
@@ -2695,7 +3124,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00036526_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00036526_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-majmu-riyadi.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-majmu-riyadi.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00036526",
+   "imgMaxEdge": 3664,
+   "quality": "print"
   },
   {
    "id": "majmu-shiir-maqamat",
@@ -2710,7 +3142,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -2733,7 +3168,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047870_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047870_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/majmu-shiir-maqamat.webp"
+   "image": "https://maktabah-zakaria.github.io/img/majmu-shiir-maqamat.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00047870",
+   "imgMaxEdge": 2542,
+   "quality": "print"
   },
   {
    "id": "majmua-shiriyya-yusuf",
@@ -2748,7 +3186,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -2771,7 +3212,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00008709_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00008709_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-majmua-shiriyya-yusuf.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-majmua-shiriyya-yusuf.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00008709",
+   "imgMaxEdge": 3380,
+   "quality": "print"
   },
   {
    "id": "majmuat-aghaani-arabiyya",
@@ -2786,7 +3230,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -2809,7 +3256,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047872_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047872_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/majmuat-aghaani-arabiyya.webp"
+   "image": "https://maktabah-zakaria.github.io/img/majmuat-aghaani-arabiyya.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00047872",
+   "imgMaxEdge": 2382,
+   "quality": "screen"
   },
   {
    "id": "manahil-safa-bsb380",
@@ -2824,7 +3274,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ",
@@ -2847,7 +3300,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00008708_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00008708_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/manahil-safa-bsb380.webp"
+   "image": "https://maktabah-zakaria.github.io/img/manahil-safa-bsb380.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00008708",
+   "imgMaxEdge": 3864,
+   "quality": "print"
   },
   {
    "id": "maqamat-hariri-hd35",
@@ -2862,7 +3318,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -2885,7 +3344,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient35%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient35%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/maqamat-hariri-hd35.webp"
+   "image": "https://maktabah-zakaria.github.io/img/maqamat-hariri-hd35.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient35",
+   "imgMaxEdge": 3915,
+   "quality": "print"
   },
   {
    "id": "maqrizi-khitat-or276",
@@ -2900,7 +3362,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -2921,7 +3386,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV80MTQuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvNDEvMEEvQTYvMDAvODkvNEQvQzQvRTYvMjcvOEYvNTAvMTkvOEMvQzUvRUEvQjgvMTg4N18xX2l0ZW1fMjU1MDUwMV80NjMuanAyIiwicmVwX2lkIjoiMTI1MDYyOTk5OTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU4OTQiLCJoZWlnaHQiOiI0MzM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/maqrizi-khitat-or276.webp"
+   "image": "https://maktabah-zakaria.github.io/img/maqrizi-khitat-or276.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2550501"
   },
   {
    "id": "maqsura-hd45",
@@ -2936,7 +3402,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -2959,7 +3428,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient45%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient45%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/maqsura-hd45.webp"
+   "image": "https://maktabah-zakaria.github.io/img/maqsura-hd45.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient45",
+   "imgMaxEdge": 2753,
+   "quality": "print"
   },
   {
    "id": "masabih-sunna",
@@ -2974,7 +3446,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -2995,7 +3470,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4326/files/images/Ar4326_562.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4326/files/images/Ar4326_632.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-masabih-sunna.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-masabih-sunna.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4326/1/",
+   "imgMaxEdge": 6904,
+   "quality": "print"
   },
   {
    "id": "minhat-al-suluk-hd138",
@@ -3010,7 +3488,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه حنفي",
@@ -3033,7 +3514,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient138%3A0005r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient138%3A0005v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/minhat-al-suluk-hd138.webp"
+   "image": "https://maktabah-zakaria.github.io/img/minhat-al-suluk-hd138.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient138",
+   "imgMaxEdge": 2171,
+   "quality": "screen"
   },
   {
    "id": "misbah-munir-fayyumi",
@@ -3044,17 +3528,20 @@
    "copied": "1 ذي القعدة 1083 هـ (1673 م)، إيران",
    "copyist": "",
    "death": "ت نحو 770 هجرية (1368 ميلادية)",
-   "folios": "311",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
+   "folios": "148 ورقة",
+   "kind": "CC BY-NC-SA 3.0",
+   "license": "CC BY-NC-SA 3.0 (حسب سجل النسخة في متحف والترز): يمنع الاستعمال التجاري. سياسة المتحف العامة تذكر CC0، والترخيص قيد التأكيد بجواب مكتوب — The Walters Art Museum.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "topic": "لغة",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "311",
+   "pages": "148 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/misbah-munir-fayyumi.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/misbah-munir-fayyumi.html#preview",
    "previews": [
@@ -3069,7 +3556,13 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W590/data/W.590/sap/W590_000060_sap.jpg",
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W590/data/W.590/sap/W590_000080_sap.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-misbah-munir-fayyumi.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-misbah-munir-fayyumi.jpg",
+   "source": "https://manuscripts.thewalters.org/manuscript.php?id=W.590",
+   "rights": "CC BY-NC-SA 3.0 Unported (سجل النسخة في متحف والترز)",
+   "note": "الترخيص قيد التأكيد",
+   "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
+   "imgMaxEdge": 1800,
+   "quality": "screen"
   },
   {
    "id": "mudawwana-sahnun",
@@ -3084,7 +3577,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -3105,7 +3601,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4835/files/images/Ar4835_141.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4835/files/images/Ar4835_158.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mudawwana-sahnun.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mudawwana-sahnun.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4835/1/",
+   "imgMaxEdge": 10113,
+   "quality": "print"
   },
   {
    "id": "mujaz-qanun-hd171",
@@ -3120,7 +3619,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -3143,7 +3645,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient171%3A0005r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient171%3A0005v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/mujaz-qanun-hd171.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mujaz-qanun-hd171.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient171",
+   "imgMaxEdge": 1564,
+   "quality": "screen"
   },
   {
    "id": "mukatabat-qadi-fadil",
@@ -3158,7 +3663,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -3181,7 +3689,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00052291_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00052291_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/mukatabat-qadi-fadil.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mukatabat-qadi-fadil.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00052291",
+   "imgMaxEdge": 2214,
+   "quality": "screen"
   },
   {
    "id": "mukhtar-fatwa-hd190",
@@ -3196,7 +3707,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه حنفي",
@@ -3219,7 +3733,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient190%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient190%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/mukhtar-fatwa-hd190.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mukhtar-fatwa-hd190.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient190",
+   "imgMaxEdge": 1718,
+   "quality": "screen"
   },
   {
    "id": "mukhtasar-sihah-hd114",
@@ -3234,7 +3751,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "لغة",
@@ -3257,7 +3777,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient114%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient114%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/mukhtasar-sihah-hd114.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mukhtasar-sihah-hd114.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient114",
+   "imgMaxEdge": 2900,
+   "quality": "print"
   },
   {
    "id": "muqaddima-ajurrumiyya-hd32",
@@ -3272,7 +3795,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -3295,7 +3821,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient32%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient32%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/muqaddima-ajurrumiyya-hd32.webp"
+   "image": "https://maktabah-zakaria.github.io/img/muqaddima-ajurrumiyya-hd32.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient32",
+   "imgMaxEdge": 1319,
+   "quality": "screen"
   },
   {
    "id": "mushaf-2647",
@@ -3310,7 +3839,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -3333,7 +3865,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014878_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014878_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-2647.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-2647.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00014878",
+   "imgMaxEdge": 2596,
+   "quality": "print"
   },
   {
    "id": "mushaf-halle-12a22",
@@ -3348,7 +3883,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — ULB Sachsen-Anhalt.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -3358,7 +3896,8 @@
    "url": "https://maktabah-zakaria.github.io/kitab/mushaf-halle-12a22.html",
    "preview": "",
    "previews": [],
-   "image": "https://maktabah-zakaria.github.io/img/mushaf-halle-12a22.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mushaf-halle-12a22.webp",
+   "source": "https://opendata.uni-halle.de/handle/1981185920/114539"
   },
   {
    "id": "mushaf-ishrun-juz",
@@ -3373,7 +3912,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -3396,7 +3938,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037517_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037517_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/mushaf-ishrun-juz.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mushaf-ishrun-juz.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00037517",
+   "imgMaxEdge": 4196,
+   "quality": "print"
   },
   {
    "id": "mushaf-juz-leiden",
@@ -3411,7 +3956,10 @@
    "kind": "ملك عام (PDM 1.0)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا قيود، والبيع مسموح — Universiteitsbibliotheek Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -3424,7 +3972,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQTcvNjMvNEIvNkQvNTkvRkYvRjgvNTgvNTEvMjYvQzQvODkvREIvNTEvNEQvRDUvMTg4N18xX2l0ZW1fMTU3MjMzMl8wMS5qcDIiLCJyZXBfaWQiOiIxMjUyMjk5NDI4MDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiODM2OCIsImhlaWdodCI6Ijk2OTYiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQTcvNjMvNEIvNkQvNTkvRkYvRjgvNTgvNTEvMjYvQzQvODkvREIvNTEvNEQvRDUvMTg4N18xX2l0ZW1fMTU3MjMzMl8wMi5qcDIiLCJyZXBfaWQiOiIxMjUyMjk5NDI4MDAwMjcxMSIsImluc3RhbmNlIjoiZXUiLCJpbnN0aXR1dGlvbiI6IjMxVUtCX0xFVSIsIndpZHRoIjoiODQwOSIsImhlaWdodCI6Ijg2MjkiLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZSwibmE5MSI6bnVsbH0%3D/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-juz-leiden.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-juz-leiden.jpg",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/1572332"
   },
   {
    "id": "mushaf-kufi",
@@ -3439,7 +3988,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -3462,7 +4014,12 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00095989_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00095989_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-kufi.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-kufi.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00095989",
+   "completeness": "partial",
+   "partOf": "الأوراق 1-40 من مصحف كوفي من 198 ورقة (Cod.arab. 2569(1))",
+   "imgMaxEdge": 8553,
+   "quality": "print"
   },
   {
    "id": "mushaf-kufi-3",
@@ -3473,17 +4030,20 @@
    "copied": "القرن 9 الهجري",
    "copyist": "",
    "death": "غير معروف",
-   "folios": "40",
+   "folios": "40 (الأوراق 80-119 من 198)",
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "40",
+   "pages": "40 (الأوراق 80-119 من 198)",
    "url": "https://maktabah-zakaria.github.io/kitab/mushaf-kufi-3.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/mushaf-kufi-3.html#preview",
    "previews": [
@@ -3500,7 +4060,12 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00127699_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00127699_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-kufi-3.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-kufi-3.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00127699",
+   "completeness": "partial",
+   "partOf": "الأوراق 80-119 من مصحف كوفي من 198 ورقة (Cod.arab. 2569(3))",
+   "imgMaxEdge": 8453,
+   "quality": "print"
   },
   {
    "id": "mushaf-kufi-5",
@@ -3511,17 +4076,20 @@
    "copied": "القرن 9 الهجري",
    "copyist": "",
    "death": "غير معروف",
-   "folios": "40",
+   "folios": "40 (الأوراق 159-198 من 198)",
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "40",
+   "pages": "40 (الأوراق 159-198 من 198)",
    "url": "https://maktabah-zakaria.github.io/kitab/mushaf-kufi-5.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/mushaf-kufi-5.html#preview",
    "previews": [
@@ -3538,7 +4106,12 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00127701_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00127701_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-kufi-5.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-kufi-5.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00127701",
+   "completeness": "partial",
+   "partOf": "الأوراق 159-198 من مصحف كوفي من 198 ورقة (Cod.arab. 2569(5))",
+   "imgMaxEdge": 8486,
+   "quality": "print"
   },
   {
    "id": "mushaf-maghribi-andalusi",
@@ -3553,7 +4126,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -3576,7 +4152,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00095984_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00095984_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/mushaf-maghribi-andalusi.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mushaf-maghribi-andalusi.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00095984",
+   "imgMaxEdge": 2981,
+   "quality": "print"
   },
   {
    "id": "mushaf-walters-w552",
@@ -3587,17 +4166,20 @@
    "copied": "القرن 3 الهجري، وسط البلاد العربية",
    "copyist": "",
    "death": "غير معروف",
-   "folios": "161",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
+   "folios": "67 ورقة",
+   "kind": "CC BY-NC-SA 3.0",
+   "license": "CC BY-NC-SA 3.0 (حسب سجل النسخة في متحف والترز): يمنع الاستعمال التجاري. سياسة المتحف العامة تذكر CC0، والترخيص قيد التأكيد بجواب مكتوب — The Walters Art Museum.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "topic": "مصاحف",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "161",
+   "pages": "67 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/mushaf-walters-w552.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/mushaf-walters-w552.html#preview",
    "previews": [
@@ -3612,7 +4194,13 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W552/data/W.552/sap/W552_000040_sap.jpg",
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W552/data/W.552/sap/W552_000050_sap.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-walters-w552.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-walters-w552.jpg",
+   "source": "https://manuscripts.thewalters.org/manuscript.php?id=W.552",
+   "rights": "CC BY-NC-SA 3.0 Unported (سجل النسخة في متحف والترز)",
+   "note": "الترخيص قيد التأكيد",
+   "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
+   "imgMaxEdge": 1800,
+   "quality": "screen"
   },
   {
    "id": "mushaf-walters-w553",
@@ -3623,17 +4211,20 @@
    "copied": "القرن 3 الهجري، وسط البلاد العربية",
    "copyist": "",
    "death": "غير معروف",
-   "folios": "58",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
+   "folios": "23 ورقة",
+   "kind": "CC BY-NC-SA 3.0",
+   "license": "CC BY-NC-SA 3.0 (حسب سجل النسخة في متحف والترز): يمنع الاستعمال التجاري. سياسة المتحف العامة تذكر CC0، والترخيص قيد التأكيد بجواب مكتوب — The Walters Art Museum.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "topic": "مصاحف",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "58",
+   "pages": "23 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/mushaf-walters-w553.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/mushaf-walters-w553.html#preview",
    "previews": [
@@ -3648,7 +4239,13 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W553/data/W.553/sap/W553_000040_sap.jpg",
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W553/data/W.553/sap/W553_000050_sap.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-walters-w553.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-walters-w553.jpg",
+   "source": "https://manuscripts.thewalters.org/manuscript.php?id=W.553",
+   "rights": "CC BY-NC-SA 3.0 Unported (سجل النسخة في متحف والترز)",
+   "note": "الترخيص قيد التأكيد",
+   "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
+   "imgMaxEdge": 1800,
+   "quality": "screen"
   },
   {
    "id": "mushaf-walters-w557",
@@ -3659,17 +4256,20 @@
    "copied": "القرن 6 الهجري، إيران",
    "copyist": "",
    "death": "غير معروف",
-   "folios": "585",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
+   "folios": "285 ورقة",
+   "kind": "CC BY-NC-SA 3.0",
+   "license": "CC BY-NC-SA 3.0 (حسب سجل النسخة في متحف والترز): يمنع الاستعمال التجاري. سياسة المتحف العامة تذكر CC0، والترخيص قيد التأكيد بجواب مكتوب — The Walters Art Museum.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "topic": "مصاحف",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "585",
+   "pages": "285 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/mushaf-walters-w557.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/mushaf-walters-w557.html#preview",
    "previews": [
@@ -3684,7 +4284,13 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W557/data/W.557/sap/W557_000050_sap.jpg",
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W557/data/W.557/sap/W557_000060_sap.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-walters-w557.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-walters-w557.jpg",
+   "source": "https://manuscripts.thewalters.org/manuscript.php?id=W.557",
+   "rights": "CC BY-NC-SA 3.0 Unported (سجل النسخة في متحف والترز)",
+   "note": "الترخيص قيد التأكيد",
+   "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
+   "imgMaxEdge": 1800,
+   "quality": "screen"
   },
   {
    "id": "mushaf-walters-w563",
@@ -3695,17 +4301,20 @@
    "copied": "القرن 9 الهجري، شمال الهند",
    "copyist": "",
    "death": "غير معروف",
-   "folios": "1113",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
+   "folios": "552 ورقة",
+   "kind": "CC BY-NC-SA 3.0",
+   "license": "CC BY-NC-SA 3.0 (حسب سجل النسخة في متحف والترز): يمنع الاستعمال التجاري. سياسة المتحف العامة تذكر CC0، والترخيص قيد التأكيد بجواب مكتوب — The Walters Art Museum.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "topic": "مصاحف",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "1113",
+   "pages": "552 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/mushaf-walters-w563.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/mushaf-walters-w563.html#preview",
    "previews": [
@@ -3720,7 +4329,13 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W563/data/W.563/sap/W563_000050_sap.jpg",
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W563/data/W.563/sap/W563_000060_sap.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-walters-w563.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-mushaf-walters-w563.jpg",
+   "source": "https://manuscripts.thewalters.org/manuscript.php?id=W.563",
+   "rights": "CC BY-NC-SA 3.0 Unported (سجل النسخة في متحف والترز)",
+   "note": "الترخيص قيد التأكيد",
+   "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
+   "imgMaxEdge": 1800,
+   "quality": "screen"
   },
   {
    "id": "mustatraf-hd65",
@@ -3735,7 +4350,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -3758,7 +4376,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient65%3A0005r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient65%3A0005v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/mustatraf-hd65.webp"
+   "image": "https://maktabah-zakaria.github.io/img/mustatraf-hd65.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient65",
+   "imgMaxEdge": 3134,
+   "quality": "print"
   },
   {
    "id": "namadhij-khatt-mir-ali",
@@ -3773,7 +4394,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "دعاء",
@@ -3796,7 +4420,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00165925_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00165925_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-namadhij-khatt-mir-ali.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-namadhij-khatt-mir-ali.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00165925",
+   "imgMaxEdge": 2472,
+   "quality": "screen"
   },
   {
    "id": "nash-al-maqala-bsb342",
@@ -3811,7 +4438,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "المذهب المالكي",
@@ -3834,7 +4464,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00095499_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00095499_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/nash-al-maqala-bsb342.webp"
+   "image": "https://maktabah-zakaria.github.io/img/nash-al-maqala-bsb342.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00095499",
+   "imgMaxEdge": 4614,
+   "quality": "print"
   },
   {
    "id": "nashr-alam-hd44",
@@ -3849,7 +4482,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -3872,7 +4508,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient44%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient44%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/nashr-alam-hd44.webp"
+   "image": "https://maktabah-zakaria.github.io/img/nashr-alam-hd44.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient44",
+   "imgMaxEdge": 2408,
+   "quality": "screen"
   },
   {
    "id": "nihaya-gharib-hd157",
@@ -3887,7 +4526,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -3910,7 +4552,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient157%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient157%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/nihaya-gharib-hd157.webp"
+   "image": "https://maktabah-zakaria.github.io/img/nihaya-gharib-hd157.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient157",
+   "imgMaxEdge": 3829,
+   "quality": "print"
   },
   {
    "id": "nihayat-al-asila",
@@ -3925,7 +4570,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فروسية",
@@ -3946,7 +4594,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5655/files/images/Ar5655_583.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5655/files/images/Ar5655_656.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_5655/1/",
+   "imgMaxEdge": 4825,
+   "quality": "print"
   },
   {
    "id": "nukat-al-ziraf",
@@ -3961,7 +4612,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مواعظ",
@@ -3982,7 +4636,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3838/files/images/Ar3838_116.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3838/files/images/Ar3838_128.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-nukat-al-ziraf.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-nukat-al-ziraf.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3838/1/",
+   "imgMaxEdge": 6610,
+   "quality": "print"
   },
   {
    "id": "nukat-muqaddima-bsb1212",
@@ -3997,7 +4654,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -4020,7 +4680,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00118355_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00118355_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/nukat-muqaddima-bsb1212.webp"
+   "image": "https://maktabah-zakaria.github.io/img/nukat-muqaddima-bsb1212.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00118355",
+   "imgMaxEdge": 2521,
+   "quality": "print"
   },
   {
    "id": "or-23268-leiden",
@@ -4035,7 +4698,10 @@
    "kind": "ملك عام (PDM 1.0)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا قيود، والبيع مسموح — Universiteitsbibliotheek Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -4056,7 +4722,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8xOTMuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ3OTIiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvQzYvMTkvRDIvRTYvNUIvQTYvMUEvNDIvQTIvNzEvRDYvMjUvNEUvQkUvM0UvNkYvMTg4N18xX2l0ZW1fMjUwOTY3NF8yMTUuanAyIiwicmVwX2lkIjoiMTI1MDY4NjI3NzAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjQ4NTUiLCJoZWlnaHQiOiIzMzUxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/or-23268-leiden.webp"
+   "image": "https://maktabah-zakaria.github.io/img/or-23268-leiden.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2509674"
   },
   {
    "id": "or-278-leiden",
@@ -4071,7 +4738,10 @@
    "kind": "ملك عام (PDM 1.0)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا قيود، والبيع مسموح — Universiteitsbibliotheek Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -4092,7 +4762,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8xODUuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NzAiLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvOTYvOUIvOEEvNkMvRUYvMDQvNTIvOTgvNzgvRjMvMkEvMzAvOEIvMkQvNTYvNDkvMTg4N18xX2l0ZW1fMjAwODY4Nl8yMDcuanAyIiwicmVwX2lkIjoiMTI1MDU4Nzk2NTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjU2NzAiLCJoZWlnaHQiOiI0MjgxIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/or-278-leiden.webp"
+   "image": "https://maktabah-zakaria.github.io/img/or-278-leiden.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/2008686"
   },
   {
    "id": "qamus-arabi-latini",
@@ -4107,7 +4778,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "لغة",
@@ -4130,7 +4804,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00023899_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00023899_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/qamus-arabi-latini.webp"
+   "image": "https://maktabah-zakaria.github.io/img/qamus-arabi-latini.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00023899",
+   "imgMaxEdge": 4563,
+   "quality": "print"
   },
   {
    "id": "qamus-muhit-hd152",
@@ -4145,7 +4822,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "لغة",
@@ -4168,7 +4848,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient152%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient152%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/qamus-muhit-hd152.webp"
+   "image": "https://maktabah-zakaria.github.io/img/qamus-muhit-hd152.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient152",
+   "imgMaxEdge": 3331,
+   "quality": "print"
   },
   {
    "id": "qanun-ibn-sina-2",
@@ -4183,7 +4866,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -4206,7 +4892,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00038792_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00038792_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-qanun-ibn-sina-2.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-qanun-ibn-sina-2.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00038792",
+   "imgMaxEdge": 3624,
+   "quality": "print"
   },
   {
    "id": "qanun-ibn-sina-3",
@@ -4221,7 +4910,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -4244,7 +4936,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00117521_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00117521_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/qanun-ibn-sina-3.webp"
+   "image": "https://maktabah-zakaria.github.io/img/qanun-ibn-sina-3.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00117521",
+   "imgMaxEdge": 5277,
+   "quality": "print"
   },
   {
    "id": "qasidat-burda-hd223",
@@ -4259,7 +4954,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مدح نبوي",
@@ -4282,7 +4980,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient223%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient223%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/qasidat-burda-hd223.webp"
+   "image": "https://maktabah-zakaria.github.io/img/qasidat-burda-hd223.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient223",
+   "imgMaxEdge": 1920,
+   "quality": "screen"
   },
   {
    "id": "qawaid-shafi-hd160",
@@ -4297,7 +4998,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه شافعي",
@@ -4320,7 +5024,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient160%3A0003r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient160%3A0003v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/qawaid-shafi-hd160.webp"
+   "image": "https://maktabah-zakaria.github.io/img/qawaid-shafi-hd160.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient160",
+   "imgMaxEdge": 3183,
+   "quality": "print"
   },
   {
    "id": "qistas-al-muadala",
@@ -4335,7 +5042,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "رياضيات",
@@ -4356,7 +5066,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3927/files/images/Ar3927_420.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3927/files/images/Ar3927_472.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3927/1/",
+   "imgMaxEdge": 5089,
+   "quality": "print"
   },
   {
    "id": "qunya-zahidi-ghazmini",
@@ -4371,7 +5084,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -4394,7 +5110,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037020_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037020_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/qunya-zahidi-ghazmini.webp"
+   "image": "https://maktabah-zakaria.github.io/img/qunya-zahidi-ghazmini.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00037020",
+   "imgMaxEdge": 3306,
+   "quality": "print"
   },
   {
    "id": "quran-1-bsb",
@@ -4409,7 +5128,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4432,7 +5154,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00040328_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00040328_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-1-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-1-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00040328",
+   "imgMaxEdge": 5420,
+   "quality": "print"
   },
   {
    "id": "quran-1113-bsb",
@@ -4447,7 +5172,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4470,7 +5198,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137309_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137309_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-1113-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-1113-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00137309",
+   "imgMaxEdge": 6048,
+   "quality": "print"
   },
   {
    "id": "quran-1341-bsb",
@@ -4485,7 +5216,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4508,7 +5242,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00019160_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00019160_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-1341-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-1341-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00019160",
+   "imgMaxEdge": 4404,
+   "quality": "print"
   },
   {
    "id": "quran-2-bsb",
@@ -4523,7 +5260,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4546,7 +5286,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047627_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047627_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-2-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-2-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00047627",
+   "imgMaxEdge": 4544,
+   "quality": "print"
   },
   {
    "id": "quran-2640-bsb",
@@ -4561,7 +5304,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4584,7 +5330,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137311_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137311_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-2640-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-2640-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00137311",
+   "imgMaxEdge": 5432,
+   "quality": "print"
   },
   {
    "id": "quran-2670-bsb",
@@ -4599,7 +5348,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4622,7 +5374,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137312_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137312_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-2670-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-2670-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00137312",
+   "imgMaxEdge": 4388,
+   "quality": "print"
   },
   {
    "id": "quran-2718-bsb",
@@ -4637,7 +5392,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4660,7 +5418,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014970_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014970_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-2718-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-2718-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00014970",
+   "imgMaxEdge": 2940,
+   "quality": "print"
   },
   {
    "id": "quran-2758-bsb",
@@ -4675,7 +5436,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4698,7 +5462,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137317_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137317_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-2758-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-2758-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00137317",
+   "imgMaxEdge": 3735,
+   "quality": "print"
   },
   {
    "id": "quran-2848-bsb",
@@ -4713,7 +5480,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4736,7 +5506,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137318_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00137318_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-2848-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-2848-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00137318",
+   "imgMaxEdge": 4164,
+   "quality": "print"
   },
   {
    "id": "quran-29-bsb",
@@ -4751,7 +5524,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4774,7 +5550,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00159788_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00159788_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-29-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-29-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00159788",
+   "imgMaxEdge": 2456,
+   "quality": "screen"
   },
   {
    "id": "quran-3-bsb",
@@ -4789,7 +5568,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4812,7 +5594,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047628_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047628_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-3-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-3-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00047628",
+   "imgMaxEdge": 4437,
+   "quality": "print"
   },
   {
    "id": "quran-47-bsb",
@@ -4827,7 +5612,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4848,7 +5636,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00817/full/!600,600/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00160493_00913/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-47-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-47-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/show/bsb00160493",
+   "imgMaxEdge": 1947,
+   "quality": "screen"
   },
   {
    "id": "quran-6-bsb",
@@ -4863,7 +5654,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4886,7 +5680,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047630_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00047630_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-6-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-6-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00047630",
+   "imgMaxEdge": 5073,
+   "quality": "print"
   },
   {
    "id": "quran-69-bsb",
@@ -4901,7 +5698,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4924,7 +5724,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00081416_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00081416_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-69-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-69-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00081416",
+   "imgMaxEdge": 3624,
+   "quality": "print"
   },
   {
    "id": "quran-74-bsb",
@@ -4939,7 +5742,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -4962,7 +5768,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00081417_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00081417_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-74-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-74-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00081417",
+   "imgMaxEdge": 3056,
+   "quality": "print"
   },
   {
    "id": "quran-8-bsb",
@@ -4977,7 +5786,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -5000,7 +5812,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00052290_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00052290_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-8-bsb.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-8-bsb.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00052290",
+   "imgMaxEdge": 6632,
+   "quality": "print"
   },
   {
    "id": "quran-hd36",
@@ -5015,7 +5830,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -5038,7 +5856,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient36%3A0010.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient36%3A0011.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-hd36.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-hd36.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient36",
+   "imgMaxEdge": 2765,
+   "quality": "print"
   },
   {
    "id": "quran-maghribi-hd31",
@@ -5053,7 +5874,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مصاحف",
@@ -5076,7 +5900,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient31%3A0005r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient31%3A0005v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/quran-maghribi-hd31.webp"
+   "image": "https://maktabah-zakaria.github.io/img/quran-maghribi-hd31.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient31",
+   "imgMaxEdge": 2320,
+   "quality": "screen"
   },
   {
    "id": "qusta-al-balgham",
@@ -5091,7 +5918,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -5114,7 +5944,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022359_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022359_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-qusta-al-balgham.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-qusta-al-balgham.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00022359",
+   "imgMaxEdge": 3656,
+   "quality": "print"
   },
   {
    "id": "risala-usul-fiqh",
@@ -5129,7 +5962,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -5152,7 +5988,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00135403_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00135403_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-risala-usul-fiqh.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-risala-usul-fiqh.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00135403",
+   "imgMaxEdge": 2637,
+   "quality": "print"
   },
   {
    "id": "risalat-damanhuri-kam-wa-kain",
@@ -5167,7 +6006,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال والبيع مع ذكر المصدر. Credit: ULB Sachsen-Anhalt، مجموعة الجمعية الشرقية الألمانية (DMG)",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "لغة",
@@ -5177,7 +6019,8 @@
    "url": "https://maktabah-zakaria.github.io/kitab/risalat-damanhuri-kam-wa-kain.html",
    "preview": "",
    "previews": [],
-   "image": "https://maktabah-zakaria.github.io/img/risalat-damanhuri-kam-wa-kain.webp"
+   "image": "https://maktabah-zakaria.github.io/img/risalat-damanhuri-kam-wa-kain.webp",
+   "source": "https://opendata.uni-halle.de/handle/1981185920/105524"
   },
   {
    "id": "riyad-al-salihin-bsb128",
@@ -5192,7 +6035,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -5215,7 +6061,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00036807_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00036807_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/riyad-al-salihin-bsb128.webp"
+   "image": "https://maktabah-zakaria.github.io/img/riyad-al-salihin-bsb128.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00036807",
+   "imgMaxEdge": 4386,
+   "quality": "print"
   },
   {
    "id": "sahih-bukhari-cbl",
@@ -5230,7 +6079,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -5251,7 +6103,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4180/files/images/Ar4180_152.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4180/files/images/Ar4180_171.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-sahih-bukhari-cbl.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-sahih-bukhari-cbl.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4180/1/",
+   "imgMaxEdge": 6960,
+   "quality": "print"
   },
   {
    "id": "sahih-muslim-bsb118",
@@ -5266,7 +6121,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -5289,7 +6147,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00036806_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00036806_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sahih-muslim-bsb118.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sahih-muslim-bsb118.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00036806",
+   "imgMaxEdge": 5081,
+   "quality": "print"
   },
   {
    "id": "sawa-iq-muhriqa-hd234",
@@ -5304,7 +6165,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "عقيدة",
@@ -5327,7 +6191,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient234%3A007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient234%3A007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sawa-iq-muhriqa-hd234.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sawa-iq-muhriqa-hd234.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient234",
+   "imgMaxEdge": 2239,
+   "quality": "screen"
   },
   {
    "id": "sharh-al-jami-al-saghir",
@@ -5342,7 +6209,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -5363,7 +6233,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3316/files/images/Ar3316_196.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3316/files/images/Ar3316_220.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-sharh-al-jami-al-saghir.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-sharh-al-jami-al-saghir.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3316/1/",
+   "imgMaxEdge": 4877,
+   "quality": "print"
   },
   {
    "id": "sharh-al-muqarrib",
@@ -5378,7 +6251,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -5399,7 +6275,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4603/files/images/Ar4603_375.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4603/files/images/Ar4603_422.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4603/1/",
+   "imgMaxEdge": 6648,
+   "quality": "print"
   },
   {
    "id": "sharh-al-wiqaya-hd250",
@@ -5414,7 +6293,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه حنفي",
@@ -5437,7 +6319,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient250%3A002r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient250%3A002v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-al-wiqaya-hd250.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-al-wiqaya-hd250.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient250",
+   "imgMaxEdge": 5258,
+   "quality": "print"
   },
   {
    "id": "sharh-alfiyya-muradi-hd161",
@@ -5452,7 +6337,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -5475,7 +6363,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient161%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient161%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-alfiyya-muradi-hd161.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-alfiyya-muradi-hd161.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient161",
+   "imgMaxEdge": 3075,
+   "quality": "print"
   },
   {
    "id": "sharh-alfiyyat-ibn-malik-majhul",
@@ -5490,7 +6381,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -5513,7 +6407,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00038559_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00038559_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-alfiyyat-ibn-malik-majhul.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-alfiyyat-ibn-malik-majhul.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00038559",
+   "imgMaxEdge": 4945,
+   "quality": "print"
   },
   {
    "id": "sharh-banat-suad-hd43",
@@ -5528,7 +6425,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -5551,7 +6451,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient43%3A0005r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient43%3A0005v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-banat-suad-hd43.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-banat-suad-hd43.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient43",
+   "imgMaxEdge": 2762,
+   "quality": "print"
   },
   {
    "id": "sharh-burda-hd49",
@@ -5566,7 +6469,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مدح نبوي",
@@ -5589,7 +6495,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient49%3A0004r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient49%3A0004v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-burda-hd49.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-burda-hd49.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient49",
+   "imgMaxEdge": 2454,
+   "quality": "screen"
   },
   {
    "id": "sharh-jam-al-jawami-hd12",
@@ -5604,7 +6513,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -5627,7 +6539,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient12%3A000007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient12%3A000007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-jam-al-jawami-hd12.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-jam-al-jawami-hd12.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient12",
+   "imgMaxEdge": 3080,
+   "quality": "print"
   },
   {
    "id": "sharh-muallaqat-hd38",
@@ -5642,7 +6557,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "شعر",
@@ -5665,7 +6583,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient38%3A006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient38%3A006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-muallaqat-hd38.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-muallaqat-hd38.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient38",
+   "imgMaxEdge": 2575,
+   "quality": "print"
   },
   {
    "id": "sharh-mulhat-al-i3rab-ramli",
@@ -5680,7 +6601,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال والبيع مع ذكر المصدر. Credit: ULB Sachsen-Anhalt، مجموعة الجمعية الشرقية الألمانية (DMG)",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -5690,7 +6614,8 @@
    "url": "https://maktabah-zakaria.github.io/kitab/sharh-mulhat-al-i3rab-ramli.html",
    "preview": "",
    "previews": [],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-mulhat-al-i3rab-ramli.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-mulhat-al-i3rab-ramli.webp",
+   "source": "https://opendata.uni-halle.de/handle/1981185920/94231"
   },
   {
    "id": "sharh-shafiya-bsb1247",
@@ -5705,7 +6630,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -5728,7 +6656,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00118370_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00118370_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-shafiya-bsb1247.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-shafiya-bsb1247.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00118370",
+   "imgMaxEdge": 7670,
+   "quality": "print"
   },
   {
    "id": "sharh-shawahid-mughni-hd39",
@@ -5743,7 +6674,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "نحو",
@@ -5766,7 +6700,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient39%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient39%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-shawahid-mughni-hd39.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-shawahid-mughni-hd39.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient39",
+   "imgMaxEdge": 2725,
+   "quality": "print"
   },
   {
    "id": "sharh-wiqaya-hd165",
@@ -5781,7 +6718,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه حنفي",
@@ -5804,7 +6744,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient165%3A00006ar.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient165%3A00006av.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/sharh-wiqaya-hd165.webp"
+   "image": "https://maktabah-zakaria.github.io/img/sharh-wiqaya-hd165.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient165",
+   "imgMaxEdge": 2763,
+   "quality": "print"
   },
   {
    "id": "shifa-hd151",
@@ -5819,7 +6762,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "المذهب المالكي",
@@ -5842,7 +6788,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient151%3A002r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient151%3A002v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/shifa-hd151.webp"
+   "image": "https://maktabah-zakaria.github.io/img/shifa-hd151.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient151",
+   "imgMaxEdge": 3039,
+   "quality": "print"
   },
   {
    "id": "shifa-walters-w586",
@@ -5853,17 +6802,20 @@
    "copied": "16 شوال 1191 هـ (1777 م)، تركيا",
    "copyist": "",
    "death": "ت 544 هجرية (1149 ميلادية)",
-   "folios": "511",
-   "kind": "CC0 1.0",
-   "license": "CC0 1.0 (ملك عام): بلا قيود، والاستعمال التجاري والبيع مسموح — The Walters Art Museum.",
+   "folios": "243 ورقة",
+   "kind": "CC BY-NC-SA 3.0",
+   "license": "CC BY-NC-SA 3.0 (حسب سجل النسخة في متحف والترز): يمنع الاستعمال التجاري. سياسة المتحف العامة تذكر CC0، والترخيص قيد التأكيد بجواب مكتوب — The Walters Art Museum.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "topic": "سيرة",
    "lang": "ar",
    "lang_label": "عربي",
-   "pages": "511",
+   "pages": "243 ورقة",
    "url": "https://maktabah-zakaria.github.io/kitab/shifa-walters-w586.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/shifa-walters-w586.html#preview",
    "previews": [
@@ -5878,7 +6830,13 @@
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W586/data/W.586/sap/W586_000040_sap.jpg",
     "https://thedigitalwalters.org/Data/WaltersManuscripts/W586/data/W.586/sap/W586_000050_sap.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-shifa-walters-w586.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-shifa-walters-w586.jpg",
+   "source": "https://manuscripts.thewalters.org/manuscript.php?id=W.586",
+   "rights": "CC BY-NC-SA 3.0 Unported (سجل النسخة في متحف والترز)",
+   "note": "الترخيص قيد التأكيد",
+   "saleNote": "البيع موقوف مؤقتاً. سجل النسخة في متحف والترز يذكر رخصة CC BY-NC-SA 3.0 التي تمنع الاستعمال التجاري، بينما سياسة المتحف العامة تذكر CC0. لا نبيع النسخة حتى يصل جواب مكتوب من المتحف.",
+   "imgMaxEdge": 1800,
+   "quality": "screen"
   },
   {
    "id": "subul-al-khayrat",
@@ -5893,7 +6851,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "مواعظ",
@@ -5914,7 +6875,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3107/files/images/Ar3107_171.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3107/files/images/Ar3107_192.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/subul-al-khayrat.webp"
+   "image": "https://maktabah-zakaria.github.io/img/subul-al-khayrat.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3107/1/",
+   "imgMaxEdge": 5089,
+   "quality": "print"
   },
   {
    "id": "suluk-janadi-1",
@@ -5929,7 +6893,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -5950,7 +6917,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3110I/files/images/Ar3110_I_246.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3110I/files/images/Ar3110_I_276.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3110I/1/",
+   "imgMaxEdge": 4877,
+   "quality": "print"
   },
   {
    "id": "suluk-janadi-2",
@@ -5965,7 +6935,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -5986,7 +6959,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3110II/files/images/Ar3110_II_368.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3110II/files/images/Ar3110_II_414.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-suluk-janadi-2.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-suluk-janadi-2.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3110II/1/",
+   "imgMaxEdge": 4861,
+   "quality": "print"
   },
   {
    "id": "surrat-fatawa-hd158",
@@ -6001,7 +6977,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -6024,7 +7003,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient158%3A0002r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient158%3A0002v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/surrat-fatawa-hd158.webp"
+   "image": "https://maktabah-zakaria.github.io/img/surrat-fatawa-hd158.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient158",
+   "imgMaxEdge": 2627,
+   "quality": "print"
   },
   {
    "id": "suwar-al-aqalim",
@@ -6039,7 +7021,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "جغرافيا",
@@ -6060,7 +7045,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3007/files/images/Ar3007_376.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3007/files/images/Ar3007_423.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/suwar-al-aqalim.webp"
+   "image": "https://maktabah-zakaria.github.io/img/suwar-al-aqalim.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3007/1/",
+   "imgMaxEdge": 6644,
+   "quality": "print"
   },
   {
    "id": "suwar-al-kawakib-sufi",
@@ -6075,7 +7063,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فلك",
@@ -6096,7 +7087,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4222/files/images/Ar4222_319.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4222/files/images/Ar4222_358.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-suwar-al-kawakib-sufi.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-suwar-al-kawakib-sufi.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4222/1/",
+   "imgMaxEdge": 6194,
+   "quality": "print"
   },
   {
    "id": "tabaqat-al-shuara",
@@ -6111,7 +7105,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -6132,7 +7129,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3002/files/images/Ar3002_139.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3002/files/images/Ar3002_156.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3002/1/",
+   "imgMaxEdge": 4699,
+   "quality": "print"
   },
   {
    "id": "tadhkira-nasiriyya-hd144",
@@ -6147,7 +7147,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "طب",
@@ -6170,7 +7173,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient144%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient144%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/tadhkira-nasiriyya-hd144.webp"
+   "image": "https://maktabah-zakaria.github.io/img/tadhkira-nasiriyya-hd144.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient144",
+   "imgMaxEdge": 1532,
+   "quality": "screen"
   },
   {
    "id": "tadhkirat-al-sanhaji",
@@ -6185,7 +7191,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "آخرة",
@@ -6206,7 +7215,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3236/files/images/Ar3236_315.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3236/files/images/Ar3236_354.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-tadhkirat-al-sanhaji.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-tadhkirat-al-sanhaji.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3236/1/",
+   "imgMaxEdge": 4772,
+   "quality": "print"
   },
   {
    "id": "tafsir-gharib-al-quran",
@@ -6221,7 +7233,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تفسير",
@@ -6242,7 +7257,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3009/files/images/Ar3009_136.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3009/files/images/Ar3009_153.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3009/1/",
+   "imgMaxEdge": 6809,
+   "quality": "print"
   },
   {
    "id": "tafsir-jalalayn-hd41",
@@ -6257,7 +7275,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تفسير",
@@ -6280,7 +7301,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient41%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient41%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/tafsir-jalalayn-hd41.webp"
+   "image": "https://maktabah-zakaria.github.io/img/tafsir-jalalayn-hd41.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient41",
+   "imgMaxEdge": 2693,
+   "quality": "print"
   },
   {
    "id": "taghyir-tanqih-hd203",
@@ -6295,7 +7319,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -6318,7 +7345,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient203%3A007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient203%3A007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/taghyir-tanqih-hd203.webp"
+   "image": "https://maktabah-zakaria.github.io/img/taghyir-tanqih-hd203.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient203",
+   "imgMaxEdge": 2495,
+   "quality": "screen"
   },
   {
    "id": "tahrir-al-manqul",
@@ -6333,7 +7363,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -6354,7 +7387,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5242/files/images/Ar5242_283.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5242/files/images/Ar5242_316.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-tahrir-al-manqul.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-tahrir-al-manqul.jpg",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_5242/1/",
+   "imgMaxEdge": 6219,
+   "quality": "print"
   },
   {
    "id": "takmila-quduri-ibn-makki",
@@ -6369,7 +7405,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -6392,7 +7431,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00131570_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00131570_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-takmila-quduri-ibn-makki.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-takmila-quduri-ibn-makki.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00131570",
+   "imgMaxEdge": 2274,
+   "quality": "screen"
   },
   {
    "id": "talim-mutaallim-hd187",
@@ -6407,7 +7449,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تعليم",
@@ -6430,7 +7475,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient187%3A0006r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient187%3A0006v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/talim-mutaallim-hd187.webp"
+   "image": "https://maktabah-zakaria.github.io/img/talim-mutaallim-hd187.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient187",
+   "imgMaxEdge": 2264,
+   "quality": "screen"
   },
   {
    "id": "taqrib-taysir-hd168",
@@ -6445,7 +7493,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "حديث",
@@ -6468,7 +7519,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient168%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient168%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/taqrib-taysir-hd168.webp"
+   "image": "https://maktabah-zakaria.github.io/img/taqrib-taysir-hd168.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient168",
+   "imgMaxEdge": 1522,
+   "quality": "screen"
   },
   {
    "id": "tarikh-makin-ibn-amid",
@@ -6483,7 +7537,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -6506,7 +7563,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030225_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030225_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/tarikh-makin-ibn-amid.webp"
+   "image": "https://maktabah-zakaria.github.io/img/tarikh-makin-ibn-amid.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00030225",
+   "imgMaxEdge": 4870,
+   "quality": "print"
   },
   {
    "id": "tarikh-misr-fakhiri",
@@ -6521,7 +7581,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -6544,7 +7607,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00158190_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00158190_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/tarikh-misr-fakhiri.webp"
+   "image": "https://maktabah-zakaria.github.io/img/tarikh-misr-fakhiri.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00158190",
+   "imgMaxEdge": 2664,
+   "quality": "print"
   },
   {
    "id": "tawdih-hd136",
@@ -6559,7 +7625,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -6582,7 +7651,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient136%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient136%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/tawdih-hd136.webp"
+   "image": "https://maktabah-zakaria.github.io/img/tawdih-hd136.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient136",
+   "imgMaxEdge": 2451,
+   "quality": "screen"
   },
   {
    "id": "taysir-qiraat-hd146",
@@ -6597,7 +7669,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "قراءات",
@@ -6620,7 +7695,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient146%3A0005v.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient146%3A0006r.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/taysir-qiraat-hd146.webp"
+   "image": "https://maktabah-zakaria.github.io/img/taysir-qiraat-hd146.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient146",
+   "imgMaxEdge": 2317,
+   "quality": "screen"
   },
   {
    "id": "tuhfat-al-hukkam-hd247",
@@ -6635,7 +7713,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "المذهب المالكي",
@@ -6658,7 +7739,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient247%3A004r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient247%3A004v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/tuhfat-al-hukkam-hd247.webp"
+   "image": "https://maktabah-zakaria.github.io/img/tuhfat-al-hukkam-hd247.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient247",
+   "imgMaxEdge": 3425,
+   "quality": "print"
   },
   {
    "id": "tuhfat-sail-bsb358",
@@ -6673,7 +7757,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه شافعي",
@@ -6696,7 +7783,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00135877_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00135877_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/tuhfat-sail-bsb358.webp"
+   "image": "https://maktabah-zakaria.github.io/img/tuhfat-sail-bsb358.webp",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00135877",
+   "imgMaxEdge": 2460,
+   "quality": "screen"
   },
   {
    "id": "usul-fiqh-majhul",
@@ -6711,7 +7801,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال التجاري بشرط ذكر المصدر — The Board of Trustees, Chester Beatty Library.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -6732,7 +7825,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4397/files/images/Ar4397_372.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4397/files/images/Ar4397_418.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4397/1/",
+   "imgMaxEdge": 6096,
+   "quality": "print"
   },
   {
    "id": "uyun-al-haqaiq-cbl",
@@ -6747,7 +7843,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Out of Copyright) حسب سجل المكتبة. Credit: The Board of Trustees, Chester Beatty Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أصول الفقه",
@@ -6768,7 +7867,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_130.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/files/images/Ar4019_145.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/uyun-al-haqaiq-cbl.webp"
+   "image": "https://maktabah-zakaria.github.io/img/uyun-al-haqaiq-cbl.webp",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4019/1/LOG_0000/",
+   "imgMaxEdge": 6205,
+   "quality": "print"
   },
   {
    "id": "uyun-al-tawarikh-19",
@@ -6783,7 +7885,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -6804,7 +7909,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4257/files/images/Ar4257_413.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4257/files/images/Ar4257_464.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_4257/1/",
+   "imgMaxEdge": 7515,
+   "quality": "print"
   },
   {
    "id": "yatimah-dahr-or23b",
@@ -6819,7 +7927,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Universitaire Bibliotheken Leiden.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -6840,7 +7951,8 @@
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8zMDcuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NjM4Iiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg",
     "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMxVUtCX0xFVS9zdG9yYWdlL2FsbWEvN0MvRkMvMzEvMDIvQ0QvRjYvNTYvOEYvMDAvMTMvRDUvQUYvMEEvNTQvRDAvMDEvMTg4N18xX2l0ZW1fMzMyMTEzOF8zNDMuanAyIiwicmVwX2lkIjoiMTI1MDcwMDgzNTAwMDI3MTEiLCJpbnN0YW5jZSI6ImV1IiwiaW5zdGl0dXRpb24iOiIzMVVLQl9MRVUiLCJ3aWR0aCI6IjM1MjkiLCJoZWlnaHQiOiI0NzIwIiwid21LZXkiOm51bGwsIndtV2lkdGgiOm51bGwsIndtSGVpZ2h0IjpudWxsLCJ3bVBvc2l0aW9uIjpudWxsLCJ3bVJlcGVhdCI6ZmFsc2UsIm5hOTEiOm51bGx9/full/!600,600/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/yatimah-dahr-or23b.webp"
+   "image": "https://maktabah-zakaria.github.io/img/yatimah-dahr-or23b.webp",
+   "source": "https://digitalcollections.universiteitleiden.nl/view/item/3321138"
   },
   {
    "id": "zahr-al-kimam-hd75",
@@ -6855,7 +7967,10 @@
    "kind": "ملك عام (PD)",
    "license": "ملك عام (Public Domain Mark 1.0) حسب سجل المكتبة. Credit: Heidelberg University Library",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "أدب",
@@ -6878,7 +7993,10 @@
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient75%3A0007r.jpg/full/600,/0/default.jpg",
     "https://digi.ub.uni-heidelberg.de/iiif/2/codheidorient75%3A0007v.jpg/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/img/zahr-al-kimam-hd75.webp"
+   "image": "https://maktabah-zakaria.github.io/img/zahr-al-kimam-hd75.webp",
+   "source": "https://digi.ub.uni-heidelberg.de/diglit/codheidorient75",
+   "imgMaxEdge": 2114,
+   "quality": "screen"
   },
   {
    "id": "zahrat-al-as-halle",
@@ -6893,7 +8011,10 @@
    "kind": "CC BY 4.0",
    "license": "CC BY 4.0: يُسمح بالاستعمال والبيع مع ذكر المصدر. Credit: ULB Sachsen-Anhalt، مجموعة الجمعية الشرقية الألمانية (DMG)",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -6903,7 +8024,8 @@
    "url": "https://maktabah-zakaria.github.io/kitab/zahrat-al-as-halle.html",
    "preview": "",
    "previews": [],
-   "image": "https://maktabah-zakaria.github.io/img/zahrat-al-as-halle.webp"
+   "image": "https://maktabah-zakaria.github.io/img/zahrat-al-as-halle.webp",
+   "source": "https://opendata.uni-halle.de/handle/1981185920/105523"
   },
   {
    "id": "zubdat-al-amal-makkah",
@@ -6918,7 +8040,10 @@
    "kind": "CC BY 4.0",
    "license": "مشاع إبداعي — نسب المصنف 4.0 (CC BY 4.0): الاستعمال التجاري مسموح مع ذكر المصدر — Chester Beatty, Dublin",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "تاريخ وتراجم",
@@ -6939,7 +8064,10 @@
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3139/files/images/Ar3139_281.jpg/full/!600,600/0/default.jpg",
     "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3139/files/images/Ar3139_316.jpg/full/!600,600/0/default.jpg"
    ],
-   "image": ""
+   "image": "",
+   "source": "https://viewer.cbl.ie/viewer/image/Ar_3139/1/",
+   "imgMaxEdge": 6565,
+   "quality": "print"
   },
   {
    "id": "zubdat-al-laban-suyuti",
@@ -6954,7 +8082,10 @@
    "kind": "ملك عام (PDM)",
    "license": "ملك عام (Public Domain Mark 1.0): بلا إذن وبلا رسوم، والبيع مسموح — Bayerische Staatsbibliothek.",
    "price": 49,
-   "prices": {"entry": 49, "pack": 199},
+   "prices": {
+    "entry": 49,
+    "pack": 199
+   },
    "packReady": false,
    "sale": true,
    "topic": "فقه",
@@ -6977,7 +8108,10 @@
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00059080_00013/full/600,/0/default.jpg",
     "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00059080_00014/full/600,/0/default.jpg"
    ],
-   "image": "https://maktabah-zakaria.github.io/thumbs/auto-zubdat-al-laban-suyuti.jpg"
+   "image": "https://maktabah-zakaria.github.io/thumbs/auto-zubdat-al-laban-suyuti.jpg",
+   "source": "https://www.digitale-sammlungen.de/en/view/bsb00059080",
+   "imgMaxEdge": 3558,
+   "quality": "print"
   }
  ]
 }
