@@ -2836,3 +2836,20 @@ h1, h2, h3, h4,
   font-size: 14px;
   color: var(--ink);
 }
+
+/* توضيح السعر ومصدر الصور قبل أزرار الشراء */
+.why {
+  margin: 14px 0 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--rule-soft);
+  border-radius: 8px;
+  background: var(--panel-soft);
+}
+.why__p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: var(--ink-65);
+}
+.why__p + .why__p { margin-top: 4px; }
+.why a { color: var(--ink); text-decoration: underline; }
