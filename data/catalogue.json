@@ -1,6 +1,6 @@
 {
- "version": "8a67bbe00600",
- "updated": "2026-12-16T12:54:47Z",
+ "version": "fe0d5ea647d5",
+ "updated": "2026-12-16T13:17:33Z",
  "count": 196,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
@@ -8419,7 +8419,7 @@
    "lang": "ar",
    "lang_label": "عربي",
    "format": "pdf",
-   "fileMB": 1613,
+   "fileMB": 188,
    "source": "https://archive.org/details/BULAC.RES.MON.Fol.32",
    "url": "https://maktabah-zakaria.github.io/kitab/mafatih-al-ghayb-razi.html",
    "preview": "https://maktabah-zakaria.github.io/kitab/mafatih-al-ghayb-razi.html#preview",
@@ -8437,7 +8437,10 @@
     "https://maktabah-zakaria.github.io/img/prints/mafatih-al-ghayb-razi/10.jpg",
     "https://maktabah-zakaria.github.io/img/prints/mafatih-al-ghayb-razi/11.jpg",
     "https://maktabah-zakaria.github.io/img/prints/mafatih-al-ghayb-razi/12.jpg"
-   ]
+   ],
+   "fileBytes": 197247217,
+   "fileSha256": "84b539b9d0458f45d3696e3974ea939e2d64a6730b69adf03c829e39c010309e",
+   "deliveryNote": "ملف التسليم 188 ميغابايت، 1360 بكسل، والنسخة الكاملة بالدقة الأصلية على الطلب."
   }
  ]
 }
