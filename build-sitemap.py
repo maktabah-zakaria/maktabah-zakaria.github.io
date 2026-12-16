@@ -31,6 +31,12 @@ for f in sorted((ROOT / 'maqalat').glob('*.html')):
     rows.append('  <url><loc>%s/maqalat/%s</loc><lastmod>%s</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>'
                 % (SITE, f.name, TODAY))
 
+for f in sorted((ROOT / 'masadir').glob('*.html')):
+    if f.name == 'index.html':
+        continue
+    rows.append('  <url><loc>%s/masadir/%s</loc><lastmod>%s</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>'
+                % (SITE, f.name, TODAY))
+
 xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
        + '\n'.join(rows) + '\n</urlset>\n')
