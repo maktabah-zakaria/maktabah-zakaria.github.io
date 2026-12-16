@@ -1,7 +1,7 @@
 {
- "version": "ec08e46a45eb",
- "updated": "2026-12-16T13:39:32Z",
- "count": 204,
+ "version": "87b4c1176a81",
+ "updated": "2026-12-16T13:50:12Z",
+ "count": 205,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
   {
@@ -8792,6 +8792,50 @@
     "https://maktabah-zakaria.github.io/img/prints/al-mawahib-al-ladunniya-qastallani/10.jpg",
     "https://maktabah-zakaria.github.io/img/prints/al-mawahib-al-ladunniya-qastallani/11.jpg",
     "https://maktabah-zakaria.github.io/img/prints/al-mawahib-al-ladunniya-qastallani/12.jpg"
+   ]
+  },
+  {
+   "id": "al-mizan-sharani",
+   "title": "الميزان — طبعة 1862",
+   "author": "عبد الوهاب الشعراني",
+   "library": "مكتبة BULAC، باريس",
+   "shelf": "BULAC.RES.MON.4.159",
+   "copied": "1862",
+   "death": "ت 973 هجرية (1565 ميلادية)",
+   "folios": "516",
+   "pages": "516",
+   "kind": "ملك عام (PDM 1.0)",
+   "license": "ملك عام (Public Domain Mark 1.0): سجل النسخة في مكتبة BULAC كيقول «Domaine public». المصدر: BULAC عبر Internet Archive. ما عندناش حتى دعوى على النص.",
+   "price": 49,
+   "prices": {
+    "entry": 49
+   },
+   "packReady": true,
+   "sale": true,
+   "pullable": true,
+   "topic": "تصوف",
+   "lang": "ar",
+   "lang_label": "عربي",
+   "format": "pdf",
+   "fileMB": 1850,
+   "lightMB": 115.8,
+   "source": "https://archive.org/details/BULAC.RES.MON.4.159",
+   "url": "https://maktabah-zakaria.github.io/kitab/al-mizan-sharani.html",
+   "preview": "https://maktabah-zakaria.github.io/kitab/al-mizan-sharani.html#preview",
+   "image": "https://maktabah-zakaria.github.io/img/al-mizan-sharani.webp",
+   "previews": [
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/01.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/02.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/03.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/04.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/05.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/06.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/07.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/08.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/09.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/10.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/11.jpg",
+    "https://maktabah-zakaria.github.io/img/prints/al-mizan-sharani/12.jpg"
    ]
   }
  ]

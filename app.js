@@ -4504,10 +4504,18 @@ const BOOKS = [
     cover: "paper",
     copy: "المواهب اللدنية بالمنح المحمدية، طبعة 1865: 586 صفحة في ملف PDF واحد، 921 ميغابايت بالدقة الأصلية، ونسخة خفيفة 123.7 ميغابايت على الطلب.",
   },
+  {
+    id: "al-mizan-sharani", title: "الميزان — طبعة 1862", author: "عبد الوهاب الشعراني، ت 973 هجرية (1565 ميلادية)", authorName: "عبد الوهاب الشعراني", death: "ت 973 هجرية (1565 ميلادية)",
+    shelf: "BULAC.RES.MON.4.159", folios: "516", copied: "1862", library: "مكتبة BULAC، باريس", libName: "مكتبة BULAC", city: "باريس",
+    license: "ملك عام (Public Domain Mark 1.0): سجل النسخة في مكتبة BULAC كيقول «Domaine public». المصدر: BULAC عبر Internet Archive. ما عندناش حتى دعوى على النص.", kind: "ملك عام (PDM 1.0)", link: "https://archive.org/details/BULAC.RES.MON.4.159",
+    sale: true, price: 49, prices: { entry: 49 }, packReady: true, format: "pdf", cover: "paper",
+    copy: "الميزان، طبعة 1862: 516 صفحة، 1850 ميغابايت بالدقة الأصلية، ونسخة خفيفة 115.8 ميغابايت على الطلب.",
+  },
 ];
 
 // تصنيف كل نسخة (يُستعمل في شرائح التصفح)
 const TOPIC_MAP = {
+  "al-mizan-sharani": "تصوف",
   "irshad-al-sari-qastallani": "حديث",
   "ihya-ulum-al-din-ghazali": "تصوف",
   "al-adhkar-nawawi": "حديث",
@@ -4718,6 +4726,7 @@ BOOKS.forEach(function (book) {
 
 // صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
 const THUMBS = {
+  "al-mizan-sharani": "img/al-mizan-sharani.webp",
 
   "mafatih-al-ghayb-razi": "img/mafatih-al-ghayb-razi.webp",
   "ms-muwatta": "img/ms-muwatta.webp",
