@@ -4264,10 +4264,31 @@ const BOOKS = [
     cover: "paper",
     copy: "البداية والنهاية لابن كثير في مجلدين مصوّرين من مجموعة غاريت بمكتبة جامعة برينستون (Garrett 175H): المجلد الأول 221 ورقة بتاريخ شوال 889 هـ، والثاني 205 أوراق بملاحظة سماع في أولها. صور الصفحات، والمجلدان معاً 884 صورة.",
   },
+  {
+    id: "ms-bukh-1904Yq",
+    title: "صحيح البخاري — النصف الأول",
+    author: "محمد بن إسماعيل البخاري، ت 256 هجرية",
+    authorName: "البخاري",
+    death: "ت 256 هجرية (870 ميلادية)",
+    shelf: "Garrett 1904Yq",
+    folios: "302",
+    copied: "1400-1420 م (بيان بيع مؤرخ 823 هـ)",
+    library: "مكتبة جامعة برينستون",
+    libName: "مكتبة جامعة برينستون",
+    city: "برينستون",
+    license: "Princeton: No Known Copyright (NKC 1.0). Microfilm, first half only.",
+    kind: "Princeton: NKC 1.0",
+    link: "https://figgy.princeton.edu/concern/scanned_resources/aa217489-3c80-4821-9e4d-7ebee0afb997",
+    sale: false,
+    packReady: false,
+    cover: "paper",
+    copy: "النصف الأول من صحيح البخاري، ميكروفيلم من مجموعة غاريت (Garrett 1904Yq)، 302 ورقة في 324 صورة. صفحة تعريف مجانية بلا ملف.",
+  },
 ];
 
 // تصنيف كل نسخة (يُستعمل في شرائح التصفح)
 const TOPIC_MAP = {
+  "ms-bukh-1904Yq": "حديث",
   "bidaya-ibn-kathir-175h": "تاريخ",
   "wasit-ghazali-readable": "فقه",
   "al-fashush-ibn-mammati": "تاريخ وتراجم",
@@ -4466,6 +4487,7 @@ BOOKS.forEach(function (book) {
 
 // صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
 const THUMBS = {
+  "ms-bukh-1904Yq": "img/ms-bukh-1904Yq.webp",
   "bidaya-ibn-kathir-175h": "img/bidaya-ibn-kathir-175h.webp",
   "wasit-ghazali-readable": "img/wasit-ghazali-readable.webp",
   "muwatta-yahya-readable": "img/muwatta-yahya-readable.webp",
@@ -4660,6 +4682,7 @@ BOOKS.forEach(function (book) {
 
 /* أبعاد حقيقية لكل صورة غلاف (لتجنّب اهتزاز التخطيط قبل تحميل الصورة) */
 const THUMB_DIMS = {
+  "ms-bukh-1904Yq": [900, 556],
   "bidaya-ibn-kathir-175h": [900, 1229],
   "wasit-ghazali-readable": [900, 1276],
   "muwatta-yahya-readable": [633, 900],

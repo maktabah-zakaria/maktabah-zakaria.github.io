@@ -1,7 +1,7 @@
 {
- "version": "e22ed6632987",
- "updated": "2026-12-15T22:52:07Z",
- "count": 193,
+ "version": "93547e2ae38f",
+ "updated": "2026-12-16T10:56:09Z",
+ "count": 194,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
   {
@@ -8160,6 +8160,43 @@
    "source": "https://figgy.princeton.edu/catalog/72085476-be1a-402f-8567-f4abfaf0b83d",
    "url": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/bidaya-ibn-kathir-175h.html",
    "preview": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/bidaya-ibn-kathir-175h.html#preview"
+  },
+  {
+   "id": "ms-bukh-1904Yq",
+   "title": "صحيح البخاري — النصف الأول",
+   "author": "محمد بن إسماعيل البخاري",
+   "library": "مكتبة جامعة برينستون",
+   "shelf": "Garrett 1904Yq",
+   "copied": "1400-1420 م (بيان بيع مؤرخ 823 هـ)",
+   "copyist": "",
+   "death": "ت 256 هجرية (870 ميلادية)",
+   "folios": "302",
+   "kind": "Princeton: No Known Copyright (NKC 1.0), microfilm, first half only",
+   "license": "Princeton: No Known Copyright (NKC 1.0). Microfilm scan, first half only. No file offered.",
+   "packReady": false,
+   "sale": false,
+   "topic": "حديث",
+   "lang": "ar",
+   "lang_label": "عربي",
+   "pages": "324",
+   "source": "https://figgy.princeton.edu/concern/scanned_resources/aa217489-3c80-4821-9e4d-7ebee0afb997",
+   "url": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/ms-bukh-1904Yq.html",
+   "preview": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/ms-bukh-1904Yq.html#preview",
+   "image": "https://maktabah-zakaria-github-io.gziko893.workers.dev/img/ms-bukh-1904Yq.webp",
+   "previews": [
+    "https://iiif-cloud.princeton.edu/iiif/2/76%2Fbe%2Fc6%2F76bec683e4e8409bb8529c1021add6ae%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/72%2F76%2Fc4%2F7276c4f4d13c47368665be995ffe2d8f%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/47%2Fe9%2F58%2F47e9585ad9ce4f629f250bb2bc776cf3%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/c4%2Fd4%2F5c%2Fc4d45c2715bb45e4b61e0483bda064b7%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/18%2F62%2F8c%2F18628cb9642844ef84f9a5191274a5f7%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/4d%2F3d%2Ffb%2F4d3dfb4980cc4eeca284ba5d38abb2ba%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/33%2Fdc%2F30%2F33dc3087faa0460ba45922845ef5e823%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/57%2F44%2Ff2%2F5744f2ff6b814ae48c2d9d96541430ab%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/8d%2Fda%2F17%2F8dda178dbbf247f3ae08e20df5eea3bb%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/fe%2F2f%2Fff%2Ffe2fff71168b49329f7703a7895127a2%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/48%2Ffe%2F71%2F48fe718ff3634be78c6f6b35f373d3ce%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/cd%2F44%2F6c%2Fcd446c7aec45412e9204c457832c4678%2Fintermediate_file/full/600,/0/default.jpg"
+   ]
   }
  ]
 }
