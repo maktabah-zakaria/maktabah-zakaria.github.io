@@ -1,0 +1,658 @@
+{
+ "ahadith-al-kahhal": {
+  "images": 32,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3806/manifest"
+ },
+ "ajayib-makhluqat-qazwini": {
+  "images": 444,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00045957/manifest"
+ },
+ "akhbar-al-nisa": {
+  "images": 226,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3016/manifest"
+ },
+ "akhbar-nawahi-misr-abu-makarim": {
+  "images": 452,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00064866/manifest"
+ },
+ "al-aqsam-wa-al-khisal": {
+  "images": 98,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5115/manifest"
+ },
+ "al-badi-ibn-khalawayh": {
+  "images": 236,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3051/manifest"
+ },
+ "al-fihrist": {
+  "images": 268,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3315/manifest"
+ },
+ "al-iqtirah-ibn-jamaa": {
+  "images": 152,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3149/manifest"
+ },
+ "al-mughni-ibn-qudama": {
+  "images": 364,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3043/manifest"
+ },
+ "al-nashr-ibn-al-jazari": {
+  "images": 892,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3141/manifest"
+ },
+ "al-rawd-al-unuf": {
+  "images": 390,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3294/manifest"
+ },
+ "al-riaya-al-kubra": {
+  "images": 568,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3541/manifest"
+ },
+ "al-shifa-iyad": {
+  "images": 123,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4203/manifest"
+ },
+ "al-tali-al-said": {
+  "images": 478,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3102/manifest"
+ },
+ "al-wafiya-hd130": {
+  "images": 563,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient130/manifest"
+ },
+ "al-wasit-ghazali": {
+  "images": 299,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037551/manifest"
+ },
+ "al-wujuh-wa-al-nazair": {
+  "images": 110,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3334/manifest"
+ },
+ "alam-al-nas-hd70": {
+  "images": 538,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient70/manifest"
+ },
+ "anh-al-manaih": {
+  "images": 164,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3310/manifest"
+ },
+ "anwar-muqtabasa": {
+  "images": 142,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3968/manifest"
+ },
+ "anwar-tanzil-hd180": {
+  "images": 997,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient180/manifest"
+ },
+ "asrar-dabusi-hd261": {
+  "images": 745,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient261/manifest"
+ },
+ "athar-al-bilad-qazwini": {
+  "images": 380,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4163/manifest"
+ },
+ "banat-suad": {
+  "images": 57,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4204/manifest"
+ },
+ "barusaa-razi-ibn-sahl": {
+  "images": 78,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00154556/manifest"
+ },
+ "bayzara-cbl-3831": {
+  "images": 326,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3831/manifest"
+ },
+ "burhan-karmani-bsb": {
+  "images": 153,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00118354/manifest"
+ },
+ "dalail-al-khayrat-cbl": {
+  "images": 214,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4223/manifest"
+ },
+ "diwan-ablah": {
+  "images": 172,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00111893/manifest"
+ },
+ "diwan-dawawin-hd186": {
+  "images": 733,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient186/manifest"
+ },
+ "diwan-ibn-nubata-2": {
+  "images": 234,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3813/manifest"
+ },
+ "diwan-ibn-shajir": {
+  "images": 594,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00038407/manifest"
+ },
+ "diwan-khafaji-hd266": {
+  "images": 547,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient266/manifest"
+ },
+ "dustur-risala-shihabiyya": {
+  "images": 110,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00005546/manifest"
+ },
+ "fadl-mubin-bsb": {
+  "images": 231,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00093571/manifest"
+ },
+ "faraid-ashnahiya-bsb367": {
+  "images": 280,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00107201/manifest"
+ },
+ "fath-al-mutaal": {
+  "images": 258,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3113/manifest"
+ },
+ "fath-al-qarib-hd47": {
+  "images": 417,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient47/manifest"
+ },
+ "fath-al-yanbu-hd119": {
+  "images": 323,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient119/manifest"
+ },
+ "futuh-ibn-atham-cbl": {
+  "images": 736,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3272/manifest"
+ },
+ "ghayat-al-amaniyyat-hummayat": {
+  "images": 72,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00154623/manifest"
+ },
+ "hashiya-mughni-hd51": {
+  "images": 1503,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient51/manifest"
+ },
+ "hilyat-al-abrar": {
+  "images": 574,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3049/manifest"
+ },
+ "hisn-hasin-hd198": {
+  "images": 211,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient198/manifest"
+ },
+ "intikhab-samaat-silafi": {
+  "images": 30,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3764/manifest"
+ },
+ "iqna-hd37": {
+  "images": 1061,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient37/manifest"
+ },
+ "ithaf-akhissa-hd125": {
+  "images": 179,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient125/manifest"
+ },
+ "ithaf-fudala-hd139": {
+  "images": 377,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient139/manifest"
+ },
+ "jami-al-fatawa-hd122": {
+  "images": 173,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient122/manifest"
+ },
+ "jawahir-jadda": {
+  "images": 84,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3722/manifest"
+ },
+ "jowhara-sunniyya-ayni": {
+  "images": 114,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00154581/manifest"
+ },
+ "kafi-arud-hd48": {
+  "images": 33,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient48/manifest"
+ },
+ "kalila-dimna-1310": {
+  "images": 267,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00045958/manifest"
+ },
+ "kalila-dimna-musawwara": {
+  "images": 249,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00077202/manifest"
+ },
+ "kashf-mujawaza-hd243": {
+  "images": 67,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient243/manifest"
+ },
+ "kawakib-durriya-busiri-cbl": {
+  "images": 74,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4177/manifest"
+ },
+ "kawakib-durriya-cbl-4169": {
+  "images": 70,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4169/manifest"
+ },
+ "khulasat-fatawa-hd162": {
+  "images": 809,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient162/manifest"
+ },
+ "kifayat-arib-bsb": {
+  "images": 89,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00135838/manifest"
+ },
+ "kinnat-murad-hd42": {
+  "images": 153,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient42/manifest"
+ },
+ "kitab-al-ilm-abu-khaythama": {
+  "images": 36,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3491/manifest"
+ },
+ "labab-al-arbain-armawi-cbl": {
+  "images": 324,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3751/manifest"
+ },
+ "mabariq-azhar-hd175": {
+  "images": 343,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient175/manifest"
+ },
+ "majmu-khafaji": {
+  "images": 401,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00028170/manifest"
+ },
+ "majmu-riyadi": {
+  "images": 452,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036526/manifest"
+ },
+ "majmu-shiir-maqamat": {
+  "images": 395,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047870/manifest"
+ },
+ "majmua-shiriyya-yusuf": {
+  "images": 77,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00008709/manifest"
+ },
+ "majmuat-aghaani-arabiyya": {
+  "images": 282,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047872/manifest"
+ },
+ "manahil-safa-bsb380": {
+  "images": 836,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00008708/manifest"
+ },
+ "maqamat-hariri-hd35": {
+  "images": 536,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient35/manifest"
+ },
+ "maqsura-hd45": {
+  "images": 113,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient45/manifest"
+ },
+ "masabih-sunna": {
+  "images": 632,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4326/manifest"
+ },
+ "minhat-al-suluk-hd138": {
+  "images": 424,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient138/manifest"
+ },
+ "mudawwana-sahnun": {
+  "images": 158,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4835/manifest"
+ },
+ "mujaz-qanun-hd171": {
+  "images": 307,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient171/manifest"
+ },
+ "mukatabat-qadi-fadil": {
+  "images": 300,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00052291/manifest"
+ },
+ "mukhtar-fatwa-hd190": {
+  "images": 209,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient190/manifest"
+ },
+ "mukhtasar-sihah-hd114": {
+  "images": 484,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient114/manifest"
+ },
+ "muqaddima-ajurrumiyya-hd32": {
+  "images": 65,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient32/manifest"
+ },
+ "mushaf-2647": {
+  "images": 621,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00014878/manifest"
+ },
+ "mushaf-ishrun-juz": {
+  "images": 133,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037517/manifest"
+ },
+ "mushaf-kufi": {
+  "images": 403,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00095989/manifest"
+ },
+ "mushaf-kufi-3": {
+  "images": 80,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00127699/manifest"
+ },
+ "mushaf-kufi-5": {
+  "images": 79,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00127701/manifest"
+ },
+ "mushaf-maghribi-andalusi": {
+  "images": 451,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00095984/manifest"
+ },
+ "mustatraf-hd65": {
+  "images": 361,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient65/manifest"
+ },
+ "namadhij-khatt-mir-ali": {
+  "images": 31,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00165925/manifest"
+ },
+ "nash-al-maqala-bsb342": {
+  "images": 407,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00095499/manifest"
+ },
+ "nashr-alam-hd44": {
+  "images": 113,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient44/manifest"
+ },
+ "nihaya-gharib-hd157": {
+  "images": 665,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient157/manifest"
+ },
+ "nihayat-al-asila": {
+  "images": 656,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5655/manifest"
+ },
+ "nukat-al-ziraf": {
+  "images": 130,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3838/manifest"
+ },
+ "nukat-muqaddima-bsb1212": {
+  "images": 548,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00118355/manifest"
+ },
+ "qamus-arabi-latini": {
+  "images": 339,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00023899/manifest"
+ },
+ "qamus-muhit-hd152": {
+  "images": 1151,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient152/manifest"
+ },
+ "qanun-ibn-sina-2": {
+  "images": 697,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00038792/manifest"
+ },
+ "qanun-ibn-sina-3": {
+  "images": 482,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00117521/manifest"
+ },
+ "qasidat-burda-hd223": {
+  "images": 115,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient223/manifest"
+ },
+ "qawaid-shafi-hd160": {
+  "images": 345,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient160/manifest"
+ },
+ "qistas-al-muadala": {
+  "images": 472,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3927/manifest"
+ },
+ "qunya-zahidi-ghazmini": {
+  "images": 508,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037020/manifest"
+ },
+ "quran-1-bsb": {
+  "images": 271,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00040328/manifest"
+ },
+ "quran-1113-bsb": {
+  "images": 379,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00137309/manifest"
+ },
+ "quran-1341-bsb": {
+  "images": 3,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00019160/manifest"
+ },
+ "quran-2-bsb": {
+  "images": 237,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047627/manifest"
+ },
+ "quran-2640-bsb": {
+  "images": 657,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00137311/manifest"
+ },
+ "quran-2670-bsb": {
+  "images": 73,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00137312/manifest"
+ },
+ "quran-2718-bsb": {
+  "images": 631,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00014970/manifest"
+ },
+ "quran-2758-bsb": {
+  "images": 471,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00137317/manifest"
+ },
+ "quran-2848-bsb": {
+  "images": 489,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00137318/manifest"
+ },
+ "quran-29-bsb": {
+  "images": 885,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00159788/manifest"
+ },
+ "quran-3-bsb": {
+  "images": 256,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047628/manifest"
+ },
+ "quran-6-bsb": {
+  "images": 571,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047630/manifest"
+ },
+ "quran-69-bsb": {
+  "images": 41,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00081416/manifest"
+ },
+ "quran-74-bsb": {
+  "images": 41,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00081417/manifest"
+ },
+ "quran-8-bsb": {
+  "images": 470,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00052290/manifest"
+ },
+ "quran-hd36": {
+  "images": 721,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient36/manifest"
+ },
+ "quran-maghribi-hd31": {
+  "images": 523,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient31/manifest"
+ },
+ "qusta-al-balgham": {
+  "images": 295,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00022359/manifest"
+ },
+ "risala-usul-fiqh": {
+  "images": 46,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00135403/manifest"
+ },
+ "riyad-al-salihin-bsb128": {
+  "images": 457,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036807/manifest"
+ },
+ "sahih-bukhari-cbl": {
+  "images": 171,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4180/manifest"
+ },
+ "sahih-muslim-bsb118": {
+  "images": 1037,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00036806/manifest"
+ },
+ "sawa-iq-muhriqa-hd234": {
+  "images": 457,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient234/manifest"
+ },
+ "sharh-al-jami-al-saghir": {
+  "images": 220,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3316/manifest"
+ },
+ "sharh-al-muqarrib": {
+  "images": 422,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4603/manifest"
+ },
+ "sharh-al-wiqaya-hd250": {
+  "images": 571,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient250/manifest"
+ },
+ "sharh-alfiyya-muradi-hd161": {
+  "images": 501,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient161/manifest"
+ },
+ "sharh-alfiyyat-ibn-malik-majhul": {
+  "images": 522,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00038559/manifest"
+ },
+ "sharh-banat-suad-hd43": {
+  "images": 189,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient43/manifest"
+ },
+ "sharh-burda-hd49": {
+  "images": 61,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient49/manifest"
+ },
+ "sharh-jam-al-jawami-hd12": {
+  "images": 537,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient12/manifest"
+ },
+ "sharh-muallaqat-hd38": {
+  "images": 259,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient38/manifest"
+ },
+ "sharh-shafiya-bsb1247": {
+  "images": 289,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00118370/manifest"
+ },
+ "sharh-shawahid-mughni-hd39": {
+  "images": 663,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient39/manifest"
+ },
+ "sharh-wiqaya-hd165": {
+  "images": 613,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient165/manifest"
+ },
+ "shifa-hd151": {
+  "images": 544,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient151/manifest"
+ },
+ "subul-al-khayrat": {
+  "images": 192,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3107/manifest"
+ },
+ "surrat-fatawa-hd158": {
+  "images": 671,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient158/manifest"
+ },
+ "suwar-al-aqalim": {
+  "images": 423,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3007/manifest"
+ },
+ "suwar-al-kawakib-sufi": {
+  "images": 358,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4222/manifest"
+ },
+ "tabaqat-al-shuara": {
+  "images": 156,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3002/manifest"
+ },
+ "tadhkira-nasiriyya-hd144": {
+  "images": 185,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient144/manifest"
+ },
+ "tadhkirat-al-sanhaji": {
+  "images": 354,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3236/manifest"
+ },
+ "tafsir-gharib-al-quran": {
+  "images": 153,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3009/manifest"
+ },
+ "tafsir-jalalayn-hd41": {
+  "images": 790,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient41/manifest"
+ },
+ "taghyir-tanqih-hd203": {
+  "images": 498,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient203/manifest"
+ },
+ "tahrir-al-manqul": {
+  "images": 106,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_5242/manifest"
+ },
+ "takmila-quduri-ibn-makki": {
+  "images": 348,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00131570/manifest"
+ },
+ "talim-mutaallim-hd187": {
+  "images": 59,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient187/manifest"
+ },
+ "taqrib-taysir-hd168": {
+  "images": 169,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient168/manifest"
+ },
+ "tarikh-makin-ibn-amid": {
+  "images": 287,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00030225/manifest"
+ },
+ "tarikh-misr-fakhiri": {
+  "images": 510,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00158190/manifest"
+ },
+ "tawdih-hd136": {
+  "images": 517,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient136/manifest"
+ },
+ "taysir-qiraat-hd146": {
+  "images": 172,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient146/manifest"
+ },
+ "tuhfat-al-hukkam-hd247": {
+  "images": 498,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient247/manifest"
+ },
+ "tuhfat-sail-bsb358": {
+  "images": 105,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00135877/manifest"
+ },
+ "usul-fiqh-majhul": {
+  "images": 418,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4397/manifest"
+ },
+ "uyun-al-haqaiq-cbl": {
+  "images": 152,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4019/manifest"
+ },
+ "uyun-al-tawarikh-19": {
+  "images": 464,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_4257/manifest"
+ },
+ "zahr-al-kimam-hd75": {
+  "images": 361,
+  "manifest": "https://digi.ub.uni-heidelberg.de/diglit/iiif/codheidorient75/manifest"
+ },
+ "zubdat-al-amal-makkah": {
+  "images": 316,
+  "manifest": "https://viewer.cbl.ie/viewer/api/v1/records/Ar_3139/manifest"
+ },
+ "zubdat-al-laban-suyuti": {
+  "images": 32,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00059080/manifest"
+ },
+ "husn-maqsid-bsb": {
+  "images": 29,
+  "manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00135410/manifest"
+ }
+}
