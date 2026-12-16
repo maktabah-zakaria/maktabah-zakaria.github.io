@@ -15,7 +15,7 @@ blocks = re.findall(r'\n    id: "([^"]+)"', src[a:b])
 
 STATIC = [('/', '1.0', 'weekly'), ('/about.html', '0.6', 'monthly'),
           ('/contact.html', '0.6', 'monthly'), ('/faq.html', '0.6', 'monthly'),
-          ('/terms.html', '0.5', 'monthly'), ('/archive.html', '0.8', 'weekly')]
+          ('/terms.html', '0.5', 'monthly'), ('/privacy.html', '0.4', 'yearly'), ('/archive.html', '0.8', 'weekly')]
 
 rows = []
 for path, prio, freq in STATIC:
