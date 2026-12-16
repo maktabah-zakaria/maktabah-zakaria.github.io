@@ -1,6 +1,6 @@
 {
- "version": "82c01f2e2775",
- "updated": "2026-12-16T11:07:05Z",
+ "version": "7406a3a3f27a",
+ "updated": "2026-12-16T12:28:01Z",
  "count": 194,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
@@ -8305,7 +8305,8 @@
    "pages": 792,
    "fileMB": 4.2,
    "format": "text-pdf",
-   "pullable": true
+   "pullable": true,
+   "image": "https://maktabah-zakaria.github.io/img/muwatta-yahya-readable.webp"
   },
   {
    "id": "wasit-ghazali-readable",
@@ -8322,7 +8323,8 @@
    "pages": 1790,
    "fileMB": 8.0,
    "format": "text-pdf",
-   "pullable": true
+   "pullable": true,
+   "image": "https://maktabah-zakaria.github.io/img/wasit-ghazali-readable.webp"
   },
   {
    "id": "bidaya-ibn-kathir-175h",
@@ -8352,7 +8354,8 @@
    "source": "https://figgy.princeton.edu/catalog/72085476-be1a-402f-8567-f4abfaf0b83d",
    "url": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/bidaya-ibn-kathir-175h.html",
    "preview": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/bidaya-ibn-kathir-175h.html#preview",
-   "pullable": true
+   "pullable": true,
+   "image": "https://maktabah-zakaria.github.io/img/bidaya-ibn-kathir-175h.webp"
   },
   {
    "id": "ms-bukh-1904Yq",
