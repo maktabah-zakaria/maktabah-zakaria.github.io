@@ -1,6 +1,6 @@
 {
- "version": "43452daf1f70",
- "updated": "2026-12-16T12:32:57Z",
+ "version": "f0eb145d926a",
+ "updated": "2026-12-16T12:36:02Z",
  "count": 195,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
@@ -8336,15 +8336,11 @@
    "copyist": "",
    "death": "ت 774 هجرية (1373 ميلادية)",
    "folios": "221 + 205 ورقة",
-   "kind": "Princeton: no permission required",
-   "license": "مكتبة جامعة برينستون: لا رسوم على الاستعمال ولا إذن مسبق، والنسبة مطلوبة: Islamic Manuscripts, Garrett no. 175H, Special Collections, Princeton University Library.",
-   "price": 49,
-   "prices": {
-    "entry": 49,
-    "pack": 79
-   },
-   "packReady": true,
-   "sale": true,
+   "kind": "Princeton: Copyright Not Evaluated (CNE 1.0)",
+   "license": "Copyright Not Evaluated (CNE 1.0): مكتبة جامعة برينستون ما قيّماتش وضع الحقوق ديال هاد النسخة، فما كنعرضوهاش للبيع. النسبة: Islamic Manuscripts, Garrett no. 175H, Special Collections, Princeton University Library.",
+   "price": null,
+   "packReady": false,
+   "sale": false,
    "topic": "تاريخ",
    "lang": "ar",
    "lang_label": "عربي",
@@ -8355,7 +8351,8 @@
    "url": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/bidaya-ibn-kathir-175h.html",
    "preview": "https://maktabah-zakaria-github-io.gziko893.workers.dev/kitab/bidaya-ibn-kathir-175h.html#preview",
    "pullable": true,
-   "image": "https://maktabah-zakaria.github.io/img/bidaya-ibn-kathir-175h.webp"
+   "image": "https://maktabah-zakaria.github.io/img/bidaya-ibn-kathir-175h.webp",
+   "saleNote": "البيع موقوف: سجل المكتبة يقول Copyright Not Evaluated، أي أن المكتبة لم تقيّم وضع الحقوق، فلا نبيعها حتى نتأكد من شروطها."
   },
   {
    "id": "ms-bukh-1904Yq",
@@ -8406,13 +8403,10 @@
    "death": "ت 179 هجرية (795 ميلادية)",
    "folios": "104",
    "kind": "Princeton: Copyright Not Evaluated (CNE 1.0)",
-   "license": "Princeton: Copyright Not Evaluated (CNE 1.0). Credit: Islamic Manuscripts, Garrett no. 686H, Special Collections, Princeton University Library.",
-   "price": 49,
-   "prices": {
-    "entry": 49
-   },
+   "license": "Copyright Not Evaluated (CNE 1.0): مكتبة جامعة برينستون ما قيّماتش وضع الحقوق ديال هاد النسخة، فما كنعرضوهاش للبيع. النسبة: Islamic Manuscripts, Garrett no. 686H, Special Collections, Princeton University Library.",
+   "price": null,
    "packReady": false,
-   "sale": true,
+   "sale": false,
    "pullable": true,
    "topic": "حديث",
    "lang": "ar",
@@ -8435,7 +8429,8 @@
     "https://iiif-cloud.princeton.edu/iiif/2/26%2F10%2Fe5%2F2610e501de8f44b895b6d6fb7e473e14%2Fintermediate_file/full/600,/0/default.jpg",
     "https://iiif-cloud.princeton.edu/iiif/2/13%2F5f%2Ffe%2F135ffe04f80d4229942d012153506044%2Fintermediate_file/full/600,/0/default.jpg",
     "https://iiif-cloud.princeton.edu/iiif/2/a3%2F74%2F91%2Fa37491b9c4804e5d8383e722005a2f3c%2Fintermediate_file/full/600,/0/default.jpg"
-   ]
+   ],
+   "saleNote": "مجانية للعرض والمعاينة: سجل المكتبة يقول Copyright Not Evaluated، أي أن المكتبة لم تقيّم وضع الحقوق، فلا نبيعها."
   }
  ]
 }
