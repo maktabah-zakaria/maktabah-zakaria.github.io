@@ -1,7 +1,7 @@
 {
- "version": "7406a3a3f27a",
- "updated": "2026-12-16T12:28:01Z",
- "count": 194,
+ "version": "43452daf1f70",
+ "updated": "2026-12-16T12:32:57Z",
+ "count": 195,
  "site": "https://maktabah-zakaria.github.io",
  "books": [
   {
@@ -8394,6 +8394,48 @@
     "https://iiif-cloud.princeton.edu/iiif/2/cd%2F44%2F6c%2Fcd446c7aec45412e9204c457832c4678%2Fintermediate_file/full/600,/0/default.jpg"
    ],
    "pullable": true
+  },
+  {
+   "id": "ms-muwatta",
+   "title": "الموطأ — مالك بن أنس",
+   "author": "مالك بن أنس",
+   "library": "مكتبة جامعة برينستون",
+   "shelf": "Garrett 686H",
+   "copied": "بلا تاريخ في فهرس المكتبة",
+   "copyist": "",
+   "death": "ت 179 هجرية (795 ميلادية)",
+   "folios": "104",
+   "kind": "Princeton: Copyright Not Evaluated (CNE 1.0)",
+   "license": "Princeton: Copyright Not Evaluated (CNE 1.0). Credit: Islamic Manuscripts, Garrett no. 686H, Special Collections, Princeton University Library.",
+   "price": 49,
+   "prices": {
+    "entry": 49
+   },
+   "packReady": false,
+   "sale": true,
+   "pullable": true,
+   "topic": "حديث",
+   "lang": "ar",
+   "lang_label": "عربي",
+   "pages": "223",
+   "source": "https://figgy.princeton.edu/concern/scanned_resources/bc05b2dc-9dc4-4613-b1f1-9a99f2c17db5",
+   "url": "https://maktabah-zakaria.github.io/kitab/ms-muwatta.html",
+   "preview": "https://maktabah-zakaria.github.io/kitab/ms-muwatta.html#preview",
+   "image": "https://maktabah-zakaria.github.io/img/ms-muwatta.webp",
+   "previews": [
+    "https://iiif-cloud.princeton.edu/iiif/2/8d%2Fd4%2F46%2F8dd446e579654755889a8523b1c5a05f%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/f0%2F8e%2Fd4%2Ff08ed401b4ba4f37963a599d13931842%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/b7%2Fc4%2F54%2Fb7c454c3f1b641a7a20e81f43bc8c905%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/e1%2F53%2Fba%2Fe153bac165e441bb9e0ab79ce980bae5%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/2f%2F51%2Fa6%2F2f51a6046c9a405192597238ebe3fd16%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/0f%2F23%2Ffe%2F0f23fe2166aa4edaabc48916a8b9ea6d%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/f6%2F26%2F51%2Ff62651ba19454d559ea58611e91c648e%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/4e%2F06%2Fdd%2F4e06dd9a0f684cf7bc73c5facd98a268%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/69%2Fbb%2Fb8%2F69bbb81f4ce242fdb87734a3c103b296%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/26%2F10%2Fe5%2F2610e501de8f44b895b6d6fb7e473e14%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/13%2F5f%2Ffe%2F135ffe04f80d4229942d012153506044%2Fintermediate_file/full/600,/0/default.jpg",
+    "https://iiif-cloud.princeton.edu/iiif/2/a3%2F74%2F91%2Fa37491b9c4804e5d8383e722005a2f3c%2Fintermediate_file/full/600,/0/default.jpg"
+   ]
   }
  ]
 }

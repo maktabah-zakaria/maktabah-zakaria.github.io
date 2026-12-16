@@ -4284,10 +4284,34 @@ const BOOKS = [
     cover: "paper",
     copy: "النصف الأول من صحيح البخاري، ميكروفيلم من مجموعة غاريت (Garrett 1904Yq)، 302 ورقة في 324 صورة. صفحة تعريف مجانية بلا ملف.",
   },
+  {
+    id: "ms-muwatta",
+    title: "الموطأ — مالك بن أنس",
+    author: "مالك بن أنس، ت 179 هجرية",
+    authorName: "مالك بن أنس",
+    death: "ت 179 هجرية (795 ميلادية)",
+    shelf: "Garrett 686H",
+    folios: "104",
+    copied: "بلا تاريخ في فهرس المكتبة",
+    library: "مكتبة جامعة برينستون",
+    libName: "مكتبة جامعة برينستون",
+    city: "برينستون",
+    license: "Princeton: Copyright Not Evaluated (CNE 1.0)",
+    kind: "Princeton: CNE 1.0",
+    link: "https://figgy.princeton.edu/concern/scanned_resources/bc05b2dc-9dc4-4613-b1f1-9a99f2c17db5",
+    sale: true,
+    price: 49,
+    prices: { entry: 49 },
+    packReady: false,
+    format: "pdf",
+    cover: "paper",
+    copy: "الموطأ لمالك بن أنس، نسخة غاريت 686H بمكتبة جامعة برينستون: 104 ورقات في 223 صورة. ومعها النسخة المقروءة برواية يحيى بن يحيى.",
+  },
 ];
 
 // تصنيف كل نسخة (يُستعمل في شرائح التصفح)
 const TOPIC_MAP = {
+  "ms-muwatta": "حديث",
   "ms-bukh-1904Yq": "حديث",
   "bidaya-ibn-kathir-175h": "تاريخ",
   "wasit-ghazali-readable": "فقه",
@@ -4487,6 +4511,7 @@ BOOKS.forEach(function (book) {
 
 // صور أغلفة حقيقية محفوظة محلياً (مصغّرة) لمن تحققت صورته
 const THUMBS = {
+  "ms-muwatta": "img/ms-muwatta.webp",
   "ms-bukh-1904Yq": "img/ms-bukh-1904Yq.webp",
   "bidaya-ibn-kathir-175h": "img/bidaya-ibn-kathir-175h.webp",
   "wasit-ghazali-readable": "img/wasit-ghazali-readable.webp",
@@ -4682,6 +4707,7 @@ BOOKS.forEach(function (book) {
 
 /* أبعاد حقيقية لكل صورة غلاف (لتجنّب اهتزاز التخطيط قبل تحميل الصورة) */
 const THUMB_DIMS = {
+  "ms-muwatta": [900, 1212],
   "ms-bukh-1904Yq": [900, 556],
   "bidaya-ibn-kathir-175h": [900, 1229],
   "wasit-ghazali-readable": [900, 1276],
