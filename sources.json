@@ -1,6 +1,6 @@
 {
-  "total": 196,
-  "sale": 178,
+  "total": 204,
+  "sale": 186,
   "free": 18,
   "libraries": [
     {
@@ -20,6 +20,10 @@
       "count": 10
     },
     {
+      "name": "مكتبة BULAC",
+      "count": 9
+    },
+    {
       "name": "متحف والترز",
       "count": 8
     },
@@ -34,10 +38,6 @@
     {
       "name": "ويكي مصدر",
       "count": 2
-    },
-    {
-      "name": "مكتبة BULAC",
-      "count": 1
     }
   ]
 }
