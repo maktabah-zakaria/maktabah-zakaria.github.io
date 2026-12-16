@@ -2,7 +2,7 @@
    إلا كان المتصفح كيقبل مشاركة الملفات (navigator.share + canShare)، كيشارك صورة البطاقة مباشرة.
    إلا لا: كيحل واتساب برابط الصفحة ونص قصير، وكيبين البطاقة باش تتحفظ بالضغط المطوّل. */
 (function () {
-  var SITE = "https://maktabah-zakaria-github-io.gziko893.workers.dev";
+  var SITE = "https://maktabah-zakaria.github.io";
 
   function absolute(u) {
     try { return new URL(u, location.href).href; } catch (e) { return u; }

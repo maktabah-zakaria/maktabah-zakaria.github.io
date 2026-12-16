@@ -6,7 +6,7 @@
 import json, pathlib, re, subprocess, html, collections
 
 ROOT = pathlib.Path(__file__).parent
-SITE = 'https://maktabah-zakaria-github-io.gziko893.workers.dev'
+SITE = 'https://maktabah-zakaria.github.io'
 STORE = 'مكتبة زكرياء'
 WA = '212713147521'
 

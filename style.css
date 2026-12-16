@@ -2878,3 +2878,8 @@ h1, h2, h3, h4,
   .shelf__item img { height: 250px; }
   .shelf__item:nth-child(n+5) { display: none; }
 }
+
+/* seo:crumbs */
+.crumbs{font-size:13px;opacity:.72;margin:0 0 10px;line-height:1.6}
+.crumbs a{color:inherit}
+/* /seo:crumbs */

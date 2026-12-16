@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maktabah-zakaria-github-io.gziko893.workers.dev/sitemap.xml
+Sitemap: https://maktabah-zakaria.github.io/sitemap.xml
