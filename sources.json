@@ -1,6 +1,6 @@
 {
-  "total": 195,
-  "sale": 177,
+  "total": 196,
+  "sale": 178,
   "free": 18,
   "libraries": [
     {
@@ -34,6 +34,10 @@
     {
       "name": "ويكي مصدر",
       "count": 2
+    },
+    {
+      "name": "مكتبة BULAC",
+      "count": 1
     }
   ]
 }
